@@ -13,10 +13,10 @@
       "mythology": "以天文學家愛德蒙·哈雷命名；其回歸曾出現在歷史記錄與民間傳說。"
     },
     "image": {
-      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halley_860412.jpg",
-      "alt": "1986 年 4 月 12 日拍攝的哈雷彗星真實天空照片",
-      "credit": "Ph. Malburet，1986 年 4 月 12 日實際攝影；公有領域。照片顏色受拍攝與顯示條件影響，並非保證肉眼所見色彩。",
-      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Halley_860412.jpg"
+      "src": "https://solarviews.com/raw/comet/haltail.gif",
+      "alt": "1986 年 3 月 5 日在茂納凱亞天文台拍攝的哈雷彗星，彗頭位於右下，長長的淡藍色彗尾向左上延伸",
+      "credit": "NASA/JPL；1986-03-05 茂納凱亞天文台實際長曝光觀測，無濾鏡；影像色彩不等於肉眼所見",
+      "catalogUrl": "https://solarviews.com/cap/comet/haltail.htm"
     },
     "related": [
       {
@@ -35,9 +35,9 @@
         "url": "https://science.nasa.gov/solar-system/comets/"
       },
       {
-        "publisher": "Wikimedia Commons / Ph. Malburet",
-        "title": "Halley 860412 (actual photograph, 12 April 1986)",
-        "url": "https://commons.wikimedia.org/wiki/File:Halley_860412.jpg"
+        "publisher": "NASA/JPL via SolarViews",
+        "title": "Ion Tail - Halley's Comet (March 5, 1986)",
+        "url": "https://solarviews.com/cap/comet/haltail.htm"
       }
     ]
   },
