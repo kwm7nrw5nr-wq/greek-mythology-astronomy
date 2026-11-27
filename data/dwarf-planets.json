@@ -95,11 +95,11 @@
       "mythology": "名稱來自夏威夷神話的生育女神，不屬希臘神話。"
     },
     "image": {
-      "src": "image/astronomy/haumea-concept.svg",
-      "alt": "妊神星的原創科學概念示意圖，非實際攝影",
-      "credit": "本站原創科學概念示意圖（非實拍；顏色與表面細節僅供理解）",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Haumea_with_rings_%2837641832331%29.jpg",
+      "alt": "妊神星與環系統的科學藝術示意圖，非實際攝影",
+      "credit": "Kevin Gill，2017；CC BY 2.0；科學藝術示意圖，非實拍",
       "imageId": null,
-      "catalogUrl": null
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Haumea_with_rings_(37641832331).jpg"
     },
     "related": [
       {
@@ -135,11 +135,11 @@
       "mythology": "名稱來自拉帕努伊文化中的創造神，不屬希臘神話。"
     },
     "image": {
-      "src": "image/astronomy/makemake-concept.svg",
-      "alt": "鳥神星的原創科學概念示意圖，非實際攝影",
-      "credit": "本站原創科學概念示意圖（非實拍；顏色與表面細節僅供理解）",
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/makemakemoon100mile-jpg.webp",
+      "alt": "鳥神星及其衛星 MK2 的 NASA／ESA 科學藝術示意圖，非實際攝影",
+      "credit": "NASA／ESA／A. Parker (SWRI)；2016 年藝術示意圖，非實拍",
       "imageId": null,
-      "catalogUrl": null
+      "catalogUrl": "https://science.nasa.gov/image-detail/makemakemoon100mile/"
     },
     "related": [
       {
@@ -175,11 +175,11 @@
       "mythology": "名稱來自希臘不和女神厄里斯。"
     },
     "image": {
-      "src": "image/astronomy/eris-concept.svg",
-      "alt": "鬩神星的原創科學概念示意圖，非實際攝影",
-      "credit": "本站原創科學概念示意圖（非實拍；顏色與表面細節僅供理解）",
-      "imageId": null,
-      "catalogUrl": null
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/2/245_PIA17307.jpg",
+      "alt": "鬩神星及其衛星 Dysnomia 的 NASA／JPL 科學藝術示意圖，非實際攝影",
+      "credit": "NASA／JPL-Caltech；PIA17307；藝術示意圖，非實拍",
+      "imageId": "PIA17307",
+      "catalogUrl": "https://science.nasa.gov/resource/eris-and-dysnomia-artist-concept/"
     },
     "related": [
       {
