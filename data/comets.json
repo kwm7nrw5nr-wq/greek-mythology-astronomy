@@ -13,9 +13,10 @@
       "mythology": "以天文學家愛德蒙·哈雷命名；其回歸曾出現在歷史記錄與民間傳說。"
     },
     "image": {
-      "src": "image/astronomy/comet-halley-concept.svg",
-      "alt": "哈雷彗星的原創彗星概念示意圖，非實拍",
-      "credit": "本站原創彗星概念示意圖（非實拍；不代表該彗星實際形狀）"
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Halley_1986_by_ESO_gpo_1386002-cc.jpg",
+      "alt": "1986 年 ESO 拉西拉天文台拍攝的哈雷彗星彩色合成觀測影像，呈現彗髮與彗尾",
+      "credit": "ESO（1986 年實際觀測；三張不同色彩濾鏡的曝光合成；CC BY 3.0）",
+      "catalogUrl": "https://www.eso.org/public/images/halley_gpo_1386002-cc/"
     },
     "related": [
       {
@@ -32,6 +33,11 @@
         "publisher": "NASA",
         "title": "Comets",
         "url": "https://science.nasa.gov/solar-system/comets/"
+      },
+      {
+        "publisher": "ESO",
+        "title": "Comet Halley from La Silla in 1986",
+        "url": "https://www.eso.org/public/images/halley_gpo_1386002-cc/"
       }
     ]
   },
