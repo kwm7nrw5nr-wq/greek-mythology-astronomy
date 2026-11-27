@@ -13,10 +13,10 @@
       "mythology": "以天文學家愛德蒙·哈雷命名；其回歸曾出現在歷史記錄與民間傳說。"
     },
     "image": {
-      "src": "https://solarviews.com/raw/comet/haltail.gif",
-      "alt": "1986 年 3 月 5 日在茂納凱亞天文台拍攝的哈雷彗星，彗頭位於右下，長長的淡藍色彗尾向左上延伸",
-      "credit": "NASA/JPL；1986-03-05 茂納凱亞天文台實際長曝光觀測，無濾鏡；影像色彩不等於肉眼所見",
-      "catalogUrl": "https://solarviews.com/cap/comet/haltail.htm"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet%20Halley.jpg",
+      "alt": "1986 年柯伊伯機載天文台拍攝的哈雷彗星與銀河",
+      "credit": "NASA／柯伊伯機載天文台，1986 年 4 月 8–9 日；公有領域",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Comet%20Halley.jpg"
     },
     "related": [
       {
@@ -55,9 +55,10 @@
       "mythology": "以共同發現者艾倫·海爾與湯瑪斯·波普命名。"
     },
     "image": {
-      "src": "image/astronomy/comet-hale-bopp-concept.svg",
-      "alt": "海爾－波普彗星的原創彗星概念示意圖，非實拍",
-      "credit": "本站原創彗星概念示意圖（非實拍；不代表該彗星實際形狀）"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet%20Hale-Bopp.jpg",
+      "alt": "1997 年海爾－波普彗星實拍，具有明顯的藍色離子尾與塵埃尾",
+      "credit": "Mkfairdpm，1997 年 4 月；CC BY-SA 3.0／GFDL",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Comet%20Hale-Bopp.jpg"
     },
     "related": [
       {
@@ -91,9 +92,10 @@
       "mythology": "以發現者克里姆·丘留莫夫與斯韋特蘭娜·格拉西緬科命名。"
     },
     "image": {
-      "src": "image/astronomy/comet-67p-concept.svg",
-      "alt": "丘留莫夫－格拉西緬科彗星的原創彗星概念示意圖，非實拍",
-      "credit": "本站原創彗星概念示意圖（非實拍；不代表該彗星實際形狀）"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet%2067P%20Churyumov%E2%80%93Gerasimenko%20(Rosetta).png",
+      "alt": "羅塞塔號於 2014 年 8 月 19 日拍攝的 67P 雙葉形彗核",
+      "credit": "ESA／Rosetta／NAVCAM；CC BY-SA 3.0 IGO",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Comet%2067P%20Churyumov%E2%80%93Gerasimenko%20(Rosetta).png"
     },
     "related": [
       {
@@ -127,9 +129,10 @@
       "mythology": "名稱來自發現它的 NEOWISE 太空望遠鏡計畫。"
     },
     "image": {
-      "src": "image/astronomy/comet-neowise-concept.svg",
-      "alt": "NEOWISE 彗星的原創彗星概念示意圖，非實拍",
-      "credit": "本站原創彗星概念示意圖（非實拍；不代表該彗星實際形狀）"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet%20NEOWISE%202020.jpg",
+      "alt": "2020 年 7 月 19 日在美國加州拍攝的 NEOWISE 彗星",
+      "credit": "Benjamin Inouye；CC BY 4.0",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Comet%20NEOWISE%202020.jpg"
     },
     "related": [
       {
@@ -159,13 +162,14 @@
       "parentBody": "sun"
     },
     "description": {
-      "science": "1994 年彗星碎片撞擊木星，讓天文學家得以觀察行星大氣受到撞擊的過程。",
+      "science": "1992 年接近木星時受潮汐力撕裂，主要碎片於 1994 年 7 月陸續撞入木星；這顆彗星已消失，不再是獨立存在的天體。",
       "mythology": "以發現者舒梅克夫婦與大衛·李維命名。"
     },
     "image": {
-      "src": "image/astronomy/comet-shoemaker-levy-9-concept.svg",
-      "alt": "舒梅克－李維九號彗星的原創彗星概念示意圖，非實拍",
-      "credit": "本站原創彗星概念示意圖（非實拍；不代表該彗星實際形狀）"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet%20Shoemaker-Levy%209%20from%20Hubble.jpg",
+      "alt": "哈伯太空望遠鏡於 1994 年拍攝的舒梅克－李維九號彗星碎片列車",
+      "credit": "NASA／JPL／HST，1994 年；公有領域",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Comet%20Shoemaker-Levy%209%20from%20Hubble.jpg"
     },
     "related": [
       {
@@ -199,9 +203,10 @@
       "mythology": "以推算其週期軌道的天文學家約翰·恩克命名。"
     },
     "image": {
-      "src": "image/astronomy/comet-encke-concept.svg",
-      "alt": "恩克彗星的原創彗星概念示意圖，非實拍",
-      "credit": "本站原創彗星概念示意圖（非實拍；不代表該彗星實際形狀）"
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Comet%20Encke.jpg",
+      "alt": "1994 年 1 月 5 日基特峰 Spacewatch 望遠鏡拍攝的恩克彗星",
+      "credit": "Jim Scotti／Spacewatch／NASA，1994 年；公有領域",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Comet%20Encke.jpg"
     },
     "related": [
       {
