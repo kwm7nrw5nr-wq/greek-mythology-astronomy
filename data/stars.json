@@ -61,11 +61,10 @@
       "mythology": "Proxima 在拉丁文中意為「最近的」；Centauri 指半人馬座。它不是以單一希臘神祇命名，而是依所在星座及其鄰近性命名。"
     },
     "image": {
-      "src": "https://cdn.eso.org/images/screen/eso1629i.jpg",
-      "alt": "ESO 星野觀測影像：南門二系統附近的比鄰星，恆星呈微弱光點",
-      "credit": "ESO／Digitized Sky Survey 2；Davide De Martin、Mahdi Zamani（星野實拍；比鄰星為微弱光點，並非表面特寫）",
-      "catalogUrl": "https://www.eso.org/public/images/eso1629i/",
-      "fallbackSrc": "image/astronomy/proxima-centauri-diagram.svg"
+      "src": "image/astronomy/proxima-centauri-diagram.svg",
+      "alt": "比鄰星紅矮星概念示意圖，非實際攝影",
+      "credit": "本站原創紅矮星概念示意圖（非實際攝影；顏色為示意）。ESO 星野實拍可由下方來源連結查看。",
+      "catalogUrl": "https://www.eso.org/public/images/eso1629i/"
     },
     "related": [
       {
