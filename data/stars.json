@@ -29,6 +29,10 @@
       {
         "label": "希臘神話",
         "url": "mythology.html"
+      },
+      {
+        "label": "恆星光譜百科：G 型與 V 級",
+        "url": "stellar-spectra.html#type-g"
       }
     ],
     "sources": [
@@ -37,6 +41,7 @@
         "title": "Sun Facts",
         "url": "https://science.nasa.gov/sun/facts/"
       }
-    ]
+    ],
+    "spectralType": "G2V"
   }
 ]
