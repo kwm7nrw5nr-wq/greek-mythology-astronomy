@@ -16,11 +16,12 @@
       "mythology": "名稱來自因紐特傳統中的海洋女神賽德娜（Sedna），並非希臘神話角色。"
     },
     "image": {
-      "src": "image/astronomy/sedna-concept.svg",
-      "alt": "賽德娜的原創科學概念示意圖，非實拍",
-      "credit": "本站原創科學概念示意圖（非實拍）",
-      "imageId": null,
-      "catalogUrl": null
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Artist%27s_conception_of_Sedna.jpg",
+      "fallbackSrc": "image/astronomy/sedna-concept.svg",
+      "alt": "NASA/JPL-Caltech 的賽德娜藝術概念圖，非實際表面攝影",
+      "credit": "NASA/JPL-Caltech/R. Hurt (SSC-Caltech)；藝術概念圖，非實拍",
+      "imageId": "PIA05566",
+      "catalogUrl": "https://science.nasa.gov/photojournal/artists-concept-of-sedna/"
     },
     "related": [
       {
@@ -37,6 +38,11 @@
         "publisher": "NASA",
         "title": "Sedna overview",
         "url": "https://science.nasa.gov/solar-system/"
+      },
+      {
+        "publisher": "NASA/JPL-Caltech",
+        "title": "Artist's Concept of Sedna (PIA05566)",
+        "url": "https://science.nasa.gov/photojournal/artists-concept-of-sedna/"
       }
     ]
   }
