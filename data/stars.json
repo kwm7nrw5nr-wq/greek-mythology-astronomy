@@ -43,5 +43,185 @@
       }
     ],
     "spectralType": "G2V"
+  },
+  {
+    "id": "proxima-centauri",
+    "name": "比鄰星",
+    "englishName": "Proxima Centauri",
+    "designation": "Alpha Centauri C · V645 Centauri",
+    "category": "star",
+    "spectralType": "M5.5Ve",
+    "physical": {
+      "parentBody": null,
+      "diameterKm": 200000,
+      "orbitalPeriodDays": null
+    },
+    "description": {
+      "science": "比鄰星是目前已知距離太陽最近的恆星，約 4.25 光年遠，屬於會發生閃焰的低質量紅矮星。它與南門二 A、B 組成疏鬆的三合星系統；已發現系外行星。",
+      "mythology": "Proxima 在拉丁文中意為「最近的」；Centauri 指半人馬座。它不是以單一希臘神祇命名，而是依所在星座及其鄰近性命名。"
+    },
+    "image": {
+      "src": "image/astronomy/proxima-centauri-diagram.svg",
+      "alt": "比鄰星的概念示意圖，非恆星表面實拍",
+      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
+      "catalogUrl": "https://science.nasa.gov/asset/hubble/proxima-centauri/"
+    },
+    "related": [
+      {
+        "label": "恆星光譜百科",
+        "url": "stellar-spectra.html#type-m"
+      },
+      {
+        "label": "恆星圖鑑",
+        "url": "stars.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "恆星系統與恆星科學資料",
+        "url": "https://science.nasa.gov/asset/hubble/proxima-centauri/"
+      },
+      {
+        "publisher": "近鄰恆星列表",
+        "title": "Nearby Stars and Spectral Types",
+        "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
+      }
+    ]
+  },
+  {
+    "id": "alpha-centauri-a",
+    "name": "南門二 A",
+    "englishName": "Alpha Centauri A",
+    "designation": "Rigil Kentaurus · α Cen A",
+    "category": "star",
+    "spectralType": "G2V",
+    "physical": {
+      "parentBody": null,
+      "diameterKm": 1694000,
+      "orbitalPeriodDays": null
+    },
+    "description": {
+      "science": "南門二 A 是與太陽光譜型相同的 G2V 主序星，質量略大、光度也較高。它與較冷的南門二 B 互相繞行，並與遙遠的比鄰星構成三合星系統。",
+      "mythology": "「南門二」是中國傳統星官名稱；Alpha Centauri 屬半人馬座，該星座在希臘星空傳統中常描繪為半人馬。Rigil Kentaurus 一名源自阿拉伯語，意為半人馬的腳。"
+    },
+    "image": {
+      "src": "image/astronomy/alpha-centauri-a-diagram.svg",
+      "alt": "南門二 A的概念示意圖，非恆星表面實拍",
+      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
+      "catalogUrl": "https://science.nasa.gov/svs/alpha-centauri-stellar-system/"
+    },
+    "related": [
+      {
+        "label": "恆星光譜百科",
+        "url": "stellar-spectra.html#type-g"
+      },
+      {
+        "label": "恆星圖鑑",
+        "url": "stars.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "恆星系統與恆星科學資料",
+        "url": "https://science.nasa.gov/svs/alpha-centauri-stellar-system/"
+      },
+      {
+        "publisher": "近鄰恆星列表",
+        "title": "Nearby Stars and Spectral Types",
+        "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
+      }
+    ]
+  },
+  {
+    "id": "alpha-centauri-b",
+    "name": "南門二 B",
+    "englishName": "Alpha Centauri B",
+    "designation": "Toliman · α Cen B",
+    "category": "star",
+    "spectralType": "K1V",
+    "physical": {
+      "parentBody": null,
+      "diameterKm": 1202000,
+      "orbitalPeriodDays": null
+    },
+    "description": {
+      "science": "南門二 B 是比太陽稍小、稍冷的 K1V 橙色主序星。它與南門二 A 組成雙星；兩者肉眼通常無法分辨成兩個光點。",
+      "mythology": "南門二 A、B 同屬中國傳統的「南門二」，西方星座則歸於半人馬座；Toliman 是這個恆星系統相關的傳統名稱之一。"
+    },
+    "image": {
+      "src": "image/astronomy/alpha-centauri-b-diagram.svg",
+      "alt": "南門二 B的概念示意圖，非恆星表面實拍",
+      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
+      "catalogUrl": "https://science.nasa.gov/svs/alpha-centauri-stellar-system/"
+    },
+    "related": [
+      {
+        "label": "恆星光譜百科",
+        "url": "stellar-spectra.html#type-k"
+      },
+      {
+        "label": "恆星圖鑑",
+        "url": "stars.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "恆星系統與恆星科學資料",
+        "url": "https://science.nasa.gov/svs/alpha-centauri-stellar-system/"
+      },
+      {
+        "publisher": "近鄰恆星列表",
+        "title": "Nearby Stars and Spectral Types",
+        "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
+      }
+    ]
+  },
+  {
+    "id": "barnards-star",
+    "name": "巴納德星",
+    "englishName": "Barnard's Star",
+    "designation": "GJ 699 · BD+04°3561",
+    "category": "star",
+    "spectralType": "M4Ve",
+    "physical": {
+      "parentBody": null,
+      "diameterKm": 278000,
+      "orbitalPeriodDays": null
+    },
+    "description": {
+      "science": "巴納德星位於蛇夫座，是距離太陽約 5.96 光年的低質量紅矮星，以極大的自行運動著稱。它非常暗，無法用肉眼直接看見；目前已發現多顆近距離繞行的系外行星。",
+      "mythology": "巴納德星以研究其自行運動的天文學家愛德華·愛默生·巴納德命名；所在的蛇夫座在希臘傳統中與持蛇者及醫神阿斯克勒庇俄斯的形象相關。"
+    },
+    "image": {
+      "src": "image/astronomy/barnards-star-diagram.svg",
+      "alt": "巴納德星的概念示意圖，非恆星表面實拍",
+      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
+      "catalogUrl": "https://science.nasa.gov/universe/stars/"
+    },
+    "related": [
+      {
+        "label": "恆星光譜百科",
+        "url": "stellar-spectra.html#type-m"
+      },
+      {
+        "label": "恆星圖鑑",
+        "url": "stars.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "恆星系統與恆星科學資料",
+        "url": "https://science.nasa.gov/universe/stars/"
+      },
+      {
+        "publisher": "近鄰恆星列表",
+        "title": "Nearby Stars and Spectral Types",
+        "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
+      }
+    ]
   }
 ]
