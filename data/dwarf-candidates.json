@@ -63,12 +63,12 @@
       "mythology": "名稱取自中國神話中的水神共工；衛星相柳則以與共工相關的九頭蛇形神怪命名。"
     },
     "image": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/225088_Gonggong_and_Xiangliu_by_Hubble_%282010%29.png",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Artist%E2%80%99s_rendering_of_2007_OR10_%28ann19021a%29.jpg",
       "fallbackSrc": "image/astronomy/gonggong-concept.svg",
-      "alt": "哈伯太空望遠鏡觀測共工星與衛星相柳的影像，天體呈微小光點，非清晰表面照片",
-      "credit": "NASA/STScI；Wesley Fraser、Gábor Marton 等；哈伯望遠鏡觀測影像（非表面細節照片）",
+      "alt": "共工星（舊稱 2007 OR10）的天文藝術概念圖，非真實表面照片",
+      "credit": "NASA／藝術概念圖（原標題 2007 OR10；非實拍）",
       "imageId": null,
-      "catalogUrl": "https://commons.wikimedia.org/wiki/File:225088_Gonggong_and_Xiangliu_by_Hubble_(2010).png"
+      "catalogUrl": "https://commons.wikimedia.org/wiki/Category:225088_Gonggong"
     },
     "related": [
       {
@@ -95,6 +95,11 @@
         "publisher": "NASA/STScI",
         "title": "Hubble observation of Gonggong and Xiangliu",
         "url": "https://commons.wikimedia.org/wiki/File:225088_Gonggong_and_Xiangliu_by_Hubble_(2010).png"
+      },
+      {
+        "publisher": "Wikimedia Commons",
+        "title": "Artist’s rendering of 2007 OR10 (ann19021a)",
+        "url": "https://commons.wikimedia.org/wiki/Category:225088_Gonggong"
       }
     ]
   },
