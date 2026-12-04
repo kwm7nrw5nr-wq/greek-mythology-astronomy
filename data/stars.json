@@ -48,7 +48,7 @@
     "id": "proxima-centauri",
     "name": "比鄰星",
     "englishName": "Proxima Centauri",
-    "designation": "Alpha Centauri C · V645 Centauri",
+    "designation": "南門二 C · Alpha Centauri C · V645 Centauri",
     "category": "star",
     "spectralType": "M5.5Ve",
     "physical": {
@@ -57,14 +57,15 @@
       "orbitalPeriodDays": null
     },
     "description": {
-      "science": "比鄰星是目前已知距離太陽最近的恆星，約 4.25 光年遠，屬於會發生閃焰的低質量紅矮星。它與南門二 A、B 組成疏鬆的三合星系統；已發現系外行星。",
+      "science": "比鄰星又稱南門二 C（Alpha Centauri C），是目前已知距離太陽最近的恆星，約 4.25 光年遠，屬於會發生閃焰的低質量紅矮星。它與南門二 A、B 組成疏鬆的三合星系統；已發現系外行星。",
       "mythology": "Proxima 在拉丁文中意為「最近的」；Centauri 指半人馬座。它不是以單一希臘神祇命名，而是依所在星座及其鄰近性命名。"
     },
     "image": {
-      "src": "image/astronomy/proxima-centauri-diagram.svg",
-      "alt": "比鄰星紅矮星概念示意圖，非實際攝影",
-      "credit": "本站原創紅矮星概念示意圖（非實際攝影；顏色為示意）。ESO 星野實拍可由下方來源連結查看。",
-      "catalogUrl": "https://www.eso.org/public/images/eso1629i/"
+      "src": "https://cdn.eso.org/images/screen/eso1629e.jpg",
+      "fallbackSrc": "image/astronomy/proxima-centauri-diagram.svg",
+      "alt": "ESO 藝術想像圖：紅矮星比鄰星及其行星比鄰星 b，並非實際攝影",
+      "credit": "ESO/M. Kornmesser（藝術想像圖，非實拍；畫面包含比鄰星 b 與背景的南門二 A/B）",
+      "catalogUrl": "https://www.eso.org/public/images/eso1629e/"
     },
     "related": [
       {
@@ -87,6 +88,12 @@
         "title": "Nearby Stars and Spectral Types",
         "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
       }
+    ],
+    "aliases": [
+      "南門二C",
+      "南門二 C",
+      "Alpha Centauri C",
+      "半人馬座α星C"
     ]
   },
   {
