@@ -219,11 +219,11 @@
       "mythology": "名稱源自北歐神話中月亮的擬人化神祇 Máni，與太陽神格 Sól 為手足。"
     },
     "image": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1ni%20(artist%20impression).png",
-      "alt": "瑪尼星公開天文藝術示意圖，非實際表面攝影",
-      "credit": "Wikimedia Commons 收錄的藝術概念圖（非實拍；詳細作者與授權請見原始檔案頁）",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2002%20MS4.jpg",
+      "alt": "瑪尼星 2002 MS4 的 Celestia 太空場景模擬圖，非真實表面照片",
+      "credit": "Exoplanet Expert／Celestia 模擬圖，CC BY-SA 4.0；非實拍",
       "imageId": null,
-      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Máni_(artist_impression).png"
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:2002_MS4.jpg"
     },
     "related": [
       {
@@ -244,8 +244,8 @@
       },
       {
         "publisher": "Wikimedia Commons",
-        "title": "Máni (artist impression).png",
-        "url": "https://commons.wikimedia.org/wiki/File:Máni_(artist_impression).png"
+        "title": "2002 MS4.jpg（CC BY-SA 4.0）",
+        "url": "https://commons.wikimedia.org/wiki/File:2002_MS4.jpg"
       }
     ]
   },
@@ -266,11 +266,11 @@
       "mythology": "名稱源自羅馬神話的海水女神 Salacia；衛星 Actaea 的名字也來自希臘羅馬神話傳統。"
     },
     "image": {
-      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Salacia%20(artist%20impression).png",
-      "alt": "薩拉西亞星公開天文藝術示意圖，非實際表面攝影",
-      "credit": "Wikimedia Commons 收錄的藝術概念圖（非實拍；詳細作者與授權請見原始檔案頁）",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/120347%20Salacia%20(Celestia%20Rendering).png",
+      "alt": "薩拉西亞星 Celestia 模擬渲染圖，非真實表面照片",
+      "credit": "SpaceDude777／Celestia 藝術模擬圖，CC BY-SA 4.0；非實拍",
       "imageId": null,
-      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Salacia_(artist_impression).png"
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:120347_Salacia_(Celestia_Rendering).png"
     },
     "related": [
       {
@@ -291,8 +291,8 @@
       },
       {
         "publisher": "Wikimedia Commons",
-        "title": "Salacia (artist impression).png",
-        "url": "https://commons.wikimedia.org/wiki/File:Salacia_(artist_impression).png"
+        "title": "120347 Salacia (Celestia Rendering).png（CC BY-SA 4.0）",
+        "url": "https://commons.wikimedia.org/wiki/File:120347_Salacia_(Celestia_Rendering).png"
       }
     ]
   }
