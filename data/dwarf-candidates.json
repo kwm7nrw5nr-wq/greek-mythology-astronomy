@@ -154,5 +154,131 @@
         "url": "https://www.esa.int/ESA_Multimedia/Images/2023/01/Artist_impression_of_Quaoar_and_its_ring"
       }
     ]
+  },
+  {
+    "id": "orcus",
+    "name": "亡神星",
+    "englishName": "Orcus",
+    "designation": "90482 Orcus",
+    "category": "dwarf-candidate",
+    "physical": {
+      "parentBody": "sun",
+      "diameterKm": null,
+      "orbitalPeriodDays": null,
+      "discoveryYear": 2004
+    },
+    "description": {
+      "science": "位於柯伊伯帶的冥王星族天體，與海王星呈 3:2 軌道共振，已知衛星為 Vanth。它是矮行星候選天體，尚非 IAU 正式列出的五顆矮行星之一。",
+      "mythology": "名稱取自羅馬與伊特魯里亞傳統中的冥界神祇 Orcus。"
+    },
+    "image": {
+      "src": null,
+      "alt": "",
+      "credit": "尚待確認可公開使用的清晰正式天文藝術圖或觀測影像",
+      "imageId": null,
+      "catalogUrl": null
+    },
+    "related": [
+      {
+        "label": "正式矮行星",
+        "url": "dwarf-planets.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "IAU Minor Planet Center",
+        "title": "Minor Planet Center",
+        "url": "https://minorplanetcenter.net/"
+      },
+      {
+        "publisher": "NASA/JPL",
+        "title": "Small-Body Database",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      }
+    ]
+  },
+  {
+    "id": "mani",
+    "name": "瑪尼星",
+    "englishName": "Máni",
+    "designation": "307261 Máni（原 2002 MS4）",
+    "category": "dwarf-candidate",
+    "physical": {
+      "parentBody": "sun",
+      "diameterKm": null,
+      "orbitalPeriodDays": null,
+      "discoveryYear": 2002
+    },
+    "description": {
+      "science": "大型海王星外天體，原暫定編號為 2002 MS4。曾經由恆星掩星觀測研究其大小與形狀，仍屬矮行星候選天體。",
+      "mythology": "名稱源自北歐神話中月亮的擬人化神祇 Máni，與太陽神格 Sól 為手足。"
+    },
+    "image": {
+      "src": null,
+      "alt": "",
+      "credit": "尚待確認可公開使用的清晰正式天文藝術圖或觀測影像",
+      "imageId": null,
+      "catalogUrl": null
+    },
+    "related": [
+      {
+        "label": "正式矮行星",
+        "url": "dwarf-planets.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "IAU Minor Planet Center",
+        "title": "Minor Planet Center",
+        "url": "https://minorplanetcenter.net/"
+      },
+      {
+        "publisher": "NASA/JPL",
+        "title": "Small-Body Database",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      }
+    ]
+  },
+  {
+    "id": "salacia",
+    "name": "薩拉西亞星",
+    "englishName": "Salacia",
+    "designation": "120347 Salacia",
+    "category": "dwarf-candidate",
+    "physical": {
+      "parentBody": "sun",
+      "diameterKm": null,
+      "orbitalPeriodDays": null,
+      "discoveryYear": 2004
+    },
+    "description": {
+      "science": "大型海王星外天體，已知衛星為 Actaea。天文學家藉由衛星軌道與熱輻射等資料研究其物理性質，仍屬矮行星候選天體。",
+      "mythology": "名稱源自羅馬神話的海水女神 Salacia；衛星 Actaea 的名字也來自希臘羅馬神話傳統。"
+    },
+    "image": {
+      "src": null,
+      "alt": "",
+      "credit": "尚待確認可公開使用的清晰正式天文藝術圖或觀測影像",
+      "imageId": null,
+      "catalogUrl": null
+    },
+    "related": [
+      {
+        "label": "正式矮行星",
+        "url": "dwarf-planets.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "IAU Minor Planet Center",
+        "title": "Minor Planet Center",
+        "url": "https://minorplanetcenter.net/"
+      },
+      {
+        "publisher": "NASA/JPL",
+        "title": "Small-Body Database",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      }
+    ]
   }
 ]
