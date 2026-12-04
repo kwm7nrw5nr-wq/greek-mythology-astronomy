@@ -61,10 +61,11 @@
       "mythology": "Proxima 在拉丁文中意為「最近的」；Centauri 指半人馬座。它不是以單一希臘神祇命名，而是依所在星座及其鄰近性命名。"
     },
     "image": {
-      "src": "image/astronomy/proxima-centauri-diagram.svg",
-      "alt": "比鄰星的概念示意圖，非恆星表面實拍",
-      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
-      "catalogUrl": "https://science.nasa.gov/asset/hubble/proxima-centauri/"
+      "src": "https://cdn.eso.org/images/screen/eso1629i.jpg",
+      "alt": "ESO 星野觀測影像：南門二系統附近的比鄰星，恆星呈微弱光點",
+      "credit": "ESO／Digitized Sky Survey 2；Davide De Martin、Mahdi Zamani（星野實拍；比鄰星為微弱光點，並非表面特寫）",
+      "catalogUrl": "https://www.eso.org/public/images/eso1629i/",
+      "fallbackSrc": "image/astronomy/proxima-centauri-diagram.svg"
     },
     "related": [
       {
@@ -106,10 +107,11 @@
       "mythology": "「南門二」是中國傳統星官名稱；Alpha Centauri 屬半人馬座，該星座在希臘星空傳統中常描繪為半人馬。Rigil Kentaurus 一名源自阿拉伯語，意為半人馬的腳。"
     },
     "image": {
-      "src": "image/astronomy/alpha-centauri-a-diagram.svg",
-      "alt": "南門二 A的概念示意圖，非恆星表面實拍",
-      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
-      "catalogUrl": "https://science.nasa.gov/svs/alpha-centauri-stellar-system/"
+      "src": "https://cdn.esahubble.org/archives/images/screen/potw1635a.jpg",
+      "alt": "哈伯太空望遠鏡拍攝南門二雙星：A 在左，B 在右",
+      "credit": "ESA/Hubble & NASA（哈伯太空望遠鏡實拍；南門二 A 在左、B 在右，兩張卡片共用雙星影像）",
+      "catalogUrl": "https://esahubble.org/images/potw1635a/",
+      "fallbackSrc": "image/astronomy/alpha-centauri-a-diagram.svg"
     },
     "related": [
       {
@@ -151,10 +153,11 @@
       "mythology": "南門二 A、B 同屬中國傳統的「南門二」，西方星座則歸於半人馬座；Toliman 是這個恆星系統相關的傳統名稱之一。"
     },
     "image": {
-      "src": "image/astronomy/alpha-centauri-b-diagram.svg",
-      "alt": "南門二 B的概念示意圖，非恆星表面實拍",
-      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
-      "catalogUrl": "https://science.nasa.gov/svs/alpha-centauri-stellar-system/"
+      "src": "https://cdn.esahubble.org/archives/images/screen/potw1635a.jpg",
+      "alt": "哈伯太空望遠鏡拍攝南門二雙星：A 在左，B 在右",
+      "credit": "ESA/Hubble & NASA（哈伯太空望遠鏡實拍；南門二 A 在左、B 在右，兩張卡片共用雙星影像）",
+      "catalogUrl": "https://esahubble.org/images/potw1635a/",
+      "fallbackSrc": "image/astronomy/alpha-centauri-b-diagram.svg"
     },
     "related": [
       {
@@ -196,10 +199,11 @@
       "mythology": "巴納德星以研究其自行運動的天文學家愛德華·愛默生·巴納德命名；所在的蛇夫座在希臘傳統中與持蛇者及醫神阿斯克勒庇俄斯的形象相關。"
     },
     "image": {
-      "src": "image/astronomy/barnards-star-diagram.svg",
-      "alt": "巴納德星的概念示意圖，非恆星表面實拍",
-      "credit": "本站原創恆星顏色概念示意圖（非實際攝影；顏色不代表精確光譜）",
-      "catalogUrl": "https://science.nasa.gov/universe/stars/"
+      "src": "https://cdn.eso.org/images/screen/eso1837d.jpg",
+      "alt": "ESO 多次星野觀測合成圖，顯示巴納德星隨時間移動的位置",
+      "credit": "ESO／Digitized Sky Survey 2；Davide De Martin（多次觀測合成的星野影像，以不同顏色呈現巴納德星的自行運動）",
+      "catalogUrl": "https://www.eso.org/public/images/eso1837d/",
+      "fallbackSrc": "image/astronomy/barnards-star-diagram.svg"
     },
     "related": [
       {
