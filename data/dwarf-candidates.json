@@ -63,11 +63,12 @@
       "mythology": "名稱取自中國神話中的水神共工；衛星相柳則以與共工相關的九頭蛇形神怪命名。"
     },
     "image": {
-      "src": "image/astronomy/gonggong-concept.svg",
-      "alt": "共工星與衛星相柳的本站原創概念示意圖，非實際攝影",
-      "credit": "本站原創概念示意圖；非實拍、非精確表面地圖",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/225088_Gonggong_and_Xiangliu_by_Hubble_%282010%29.png",
+      "fallbackSrc": "image/astronomy/gonggong-concept.svg",
+      "alt": "哈伯太空望遠鏡觀測共工星與衛星相柳的影像，天體呈微小光點，非清晰表面照片",
+      "credit": "NASA/STScI；Wesley Fraser、Gábor Marton 等；哈伯望遠鏡觀測影像（非表面細節照片）",
       "imageId": null,
-      "catalogUrl": null
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:225088_Gonggong_and_Xiangliu_by_Hubble_(2010).png"
     },
     "related": [
       {
@@ -89,6 +90,11 @@
         "publisher": "NASA",
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/"
+      },
+      {
+        "publisher": "NASA/STScI",
+        "title": "Hubble observation of Gonggong and Xiangliu",
+        "url": "https://commons.wikimedia.org/wiki/File:225088_Gonggong_and_Xiangliu_by_Hubble_(2010).png"
       }
     ]
   },
@@ -109,11 +115,12 @@
       "mythology": "名稱源自北美通瓦族（Tongva）傳統中的創造神 Quaoar；其衛星 Weywot 也源自相關神話。"
     },
     "image": {
-      "src": "image/astronomy/quaoar-concept.svg",
-      "alt": "創神星、衛星與環系統的本站原創概念示意圖，非實際攝影",
-      "credit": "本站原創概念示意圖；非實拍、環的尺度與外觀不按比例",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Artist_impression_of_Quaoar_and_its_ring_ESA24681885.jpeg",
+      "fallbackSrc": "image/astronomy/quaoar-concept.svg",
+      "alt": "ESA 發布的創神星、行星環與衛星 Weywot 藝術概念圖，非實拍",
+      "credit": "ESA／ATG；CC BY-SA 3.0 IGO；官方藝術概念圖（非實拍）",
       "imageId": null,
-      "catalogUrl": null
+      "catalogUrl": "https://www.esa.int/ESA_Multimedia/Images/2023/01/Artist_impression_of_Quaoar_and_its_ring"
     },
     "related": [
       {
@@ -135,6 +142,11 @@
         "publisher": "IAU",
         "title": "IAU Minor Planet Center",
         "url": "https://minorplanetcenter.net/"
+      },
+      {
+        "publisher": "ESA",
+        "title": "Artist impression of Quaoar and its ring",
+        "url": "https://www.esa.int/ESA_Multimedia/Images/2023/01/Artist_impression_of_Quaoar_and_its_ring"
       }
     ]
   }
