@@ -45,5 +45,97 @@
         "url": "https://science.nasa.gov/photojournal/artists-concept-of-sedna/"
       }
     ]
+  },
+  {
+    "id": "gonggong",
+    "name": "共工星",
+    "englishName": "Gonggong",
+    "designation": "225088 Gonggong",
+    "category": "dwarf-candidate",
+    "physical": {
+      "parentBody": "sun",
+      "diameterKm": null,
+      "orbitalPeriodDays": null,
+      "discoveryYear": 2007
+    },
+    "description": {
+      "science": "大型海王星外天體，表面呈偏紅色，具有已知衛星相柳（Xiangliu）。它是矮行星候選天體，尚未列入 IAU 正式認定的五顆矮行星名單。",
+      "mythology": "名稱取自中國神話中的水神共工；衛星相柳則以與共工相關的九頭蛇形神怪命名。"
+    },
+    "image": {
+      "src": "image/astronomy/gonggong-concept.svg",
+      "alt": "共工星與衛星相柳的本站原創概念示意圖，非實際攝影",
+      "credit": "本站原創概念示意圖；非實拍、非精確表面地圖",
+      "imageId": null,
+      "catalogUrl": null
+    },
+    "related": [
+      {
+        "label": "賽德娜",
+        "url": "dwarf-candidates.html#sedna"
+      },
+      {
+        "label": "正式矮行星",
+        "url": "dwarf-planets.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "IAU",
+        "title": "IAU Minor Planet Center",
+        "url": "https://minorplanetcenter.net/"
+      },
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/"
+      }
+    ]
+  },
+  {
+    "id": "quaoar",
+    "name": "創神星",
+    "englishName": "Quaoar",
+    "designation": "50000 Quaoar",
+    "category": "dwarf-candidate",
+    "physical": {
+      "parentBody": "sun",
+      "diameterKm": null,
+      "orbitalPeriodDays": null,
+      "discoveryYear": 2002
+    },
+    "description": {
+      "science": "大型柯伊伯帶天體，擁有衛星 Weywot。觀測發現它具有環系統，其中部分環結構位於傳統洛希極限之外，對行星環形成與維持的研究具有重要意義。它仍屬矮行星候選天體。",
+      "mythology": "名稱源自北美通瓦族（Tongva）傳統中的創造神 Quaoar；其衛星 Weywot 也源自相關神話。"
+    },
+    "image": {
+      "src": "image/astronomy/quaoar-concept.svg",
+      "alt": "創神星、衛星與環系統的本站原創概念示意圖，非實際攝影",
+      "credit": "本站原創概念示意圖；非實拍、環的尺度與外觀不按比例",
+      "imageId": null,
+      "catalogUrl": null
+    },
+    "related": [
+      {
+        "label": "共工星",
+        "url": "dwarf-candidates.html#gonggong"
+      },
+      {
+        "label": "正式矮行星",
+        "url": "dwarf-planets.html"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "Nature",
+        "title": "A dense ring of the trans-Neptunian object Quaoar outside its Roche limit",
+        "url": "https://doi.org/10.1038/s41586-022-05629-6"
+      },
+      {
+        "publisher": "IAU",
+        "title": "IAU Minor Planet Center",
+        "url": "https://minorplanetcenter.net/"
+      }
+    ]
   }
 ]
