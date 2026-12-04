@@ -172,11 +172,11 @@
       "mythology": "名稱取自羅馬與伊特魯里亞傳統中的冥界神祇 Orcus。"
     },
     "image": {
-      "src": null,
-      "alt": "",
-      "credit": "尚待確認可公開使用的清晰正式天文藝術圖或觀測影像",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Orcus%20and%20its%20moon%20Vanth.jpg",
+      "alt": "亡神星公開天文藝術示意圖，非實際表面攝影",
+      "credit": "Exoplanet Expert／Celestia 模擬圖，CC BY-SA 4.0（非官方實拍）",
       "imageId": null,
-      "catalogUrl": null
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Orcus_and_its_moon_Vanth.jpg"
     },
     "related": [
       {
@@ -194,6 +194,11 @@
         "publisher": "NASA/JPL",
         "title": "Small-Body Database",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      },
+      {
+        "publisher": "Wikimedia Commons",
+        "title": "Orcus and its moon Vanth.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Orcus_and_its_moon_Vanth.jpg"
       }
     ]
   },
@@ -214,11 +219,11 @@
       "mythology": "名稱源自北歐神話中月亮的擬人化神祇 Máni，與太陽神格 Sól 為手足。"
     },
     "image": {
-      "src": null,
-      "alt": "",
-      "credit": "尚待確認可公開使用的清晰正式天文藝術圖或觀測影像",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A1ni%20(artist%20impression).png",
+      "alt": "瑪尼星公開天文藝術示意圖，非實際表面攝影",
+      "credit": "Wikimedia Commons 收錄的藝術概念圖（非實拍；詳細作者與授權請見原始檔案頁）",
       "imageId": null,
-      "catalogUrl": null
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Máni_(artist_impression).png"
     },
     "related": [
       {
@@ -236,6 +241,11 @@
         "publisher": "NASA/JPL",
         "title": "Small-Body Database",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      },
+      {
+        "publisher": "Wikimedia Commons",
+        "title": "Máni (artist impression).png",
+        "url": "https://commons.wikimedia.org/wiki/File:Máni_(artist_impression).png"
       }
     ]
   },
@@ -256,11 +266,11 @@
       "mythology": "名稱源自羅馬神話的海水女神 Salacia；衛星 Actaea 的名字也來自希臘羅馬神話傳統。"
     },
     "image": {
-      "src": null,
-      "alt": "",
-      "credit": "尚待確認可公開使用的清晰正式天文藝術圖或觀測影像",
+      "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Salacia%20(artist%20impression).png",
+      "alt": "薩拉西亞星公開天文藝術示意圖，非實際表面攝影",
+      "credit": "Wikimedia Commons 收錄的藝術概念圖（非實拍；詳細作者與授權請見原始檔案頁）",
       "imageId": null,
-      "catalogUrl": null
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Salacia_(artist_impression).png"
     },
     "related": [
       {
@@ -278,6 +288,11 @@
         "publisher": "NASA/JPL",
         "title": "Small-Body Database",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html"
+      },
+      {
+        "publisher": "Wikimedia Commons",
+        "title": "Salacia (artist impression).png",
+        "url": "https://commons.wikimedia.org/wiki/File:Salacia_(artist_impression).png"
       }
     ]
   }
