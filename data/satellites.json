@@ -1088,10 +1088,10 @@
       "mythology": "冥河女神斯堤克斯，象徵冥界之河。"
     },
     "image": {
-      "src": "image/astronomy/styx-concept.svg",
-      "alt": "斯堤克斯的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
+      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 斯堤克斯；圖中亦有其他冥王星衛星",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "imageId": "PIA20033",
       "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
     },
     "related": [
@@ -1134,10 +1134,10 @@
       "mythology": "名稱源自希臘黑夜女神倪克斯（Nyx），拼法 Nix 用以區別小行星 Nyx。"
     },
     "image": {
-      "src": "image/astronomy/nix-concept.svg",
-      "alt": "尼克斯的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
+      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 尼克斯；圖中亦有其他冥王星衛星",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "imageId": "PIA20033",
       "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
     },
     "related": [
@@ -1180,10 +1180,10 @@
       "mythology": "名稱源自守衛冥界入口的三頭犬刻耳柏洛斯。"
     },
     "image": {
-      "src": "image/astronomy/kerberos-concept.svg",
-      "alt": "刻耳柏洛斯的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
+      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 刻耳柏洛斯；圖中亦有其他冥王星衛星",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "imageId": "PIA20033",
       "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
     },
     "related": [
@@ -1222,10 +1222,10 @@
       "mythology": "名稱源自希臘神話中的多頭蛇許德拉。"
     },
     "image": {
-      "src": "image/astronomy/hydra-concept.svg",
-      "alt": "許德拉的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
+      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 許德拉；圖中亦有其他冥王星衛星",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "imageId": "PIA20033",
       "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
     },
     "related": [
@@ -1264,10 +1264,9 @@
       "mythology": "名稱源自夏威夷神話中的女神 Hiʻiaka，不屬希臘神話。"
     },
     "image": {
-      "src": "image/astronomy/hiiaka-concept.svg",
-      "alt": "希伊阿卡的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": null,
+      "alt": "希伊阿卡 尚無已核實可直接使用的獨立影像",
+      "credit": "尚未選定經核實的影像",
       "catalogUrl": "https://science.nasa.gov/dwarf-planets/haumea/"
     },
     "related": [
@@ -1306,10 +1305,9 @@
       "mythology": "名稱源自夏威夷神話中的海洋女神 Nāmaka，不屬希臘神話。"
     },
     "image": {
-      "src": "image/astronomy/namaka-concept.svg",
-      "alt": "娜瑪卡的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": null,
+      "alt": "娜瑪卡 尚無已核實可直接使用的獨立影像",
+      "credit": "尚未選定經核實的影像",
       "catalogUrl": "https://science.nasa.gov/dwarf-planets/haumea/"
     },
     "related": [
@@ -1348,10 +1346,9 @@
       "mythology": "尚未獲正式神話名稱；MK 2 為常見暱稱。"
     },
     "image": {
-      "src": "image/astronomy/mk2-concept.svg",
-      "alt": "MK 2的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": null,
+      "alt": "MK 2 尚無已核實可直接使用的獨立影像",
+      "credit": "尚未選定經核實的影像",
       "catalogUrl": "https://science.nasa.gov/dwarf-planets/makemake/"
     },
     "related": [
@@ -1390,10 +1387,9 @@
       "mythology": "名稱來自希臘神話中的失序女神狄斯諾米亞，為厄里斯之女。"
     },
     "image": {
-      "src": "image/astronomy/dysnomia-concept.svg",
-      "alt": "狄斯諾米亞的科學藝術示意圖，非實際觀測影像",
-      "credit": "本站原創科學藝術示意圖（非實際觀測影像）",
-      "licenseNote": "示意圖不代表已確認的地形、顏色或表面細節。",
+      "src": null,
+      "alt": "狄斯諾米亞 尚無已核實可直接使用的獨立影像",
+      "credit": "尚未選定經核實的影像",
       "catalogUrl": "https://science.nasa.gov/dwarf-planets/eris/"
     },
     "related": [
