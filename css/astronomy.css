@@ -45,3 +45,6 @@
 .astro-detail .astro-related .astro-pill:hover{background:rgba(135,165,245,.26);border-color:#b3c4ff}
 .astro-detail .astro-related .astro-pill:focus-visible{outline:3px solid #a8bcff;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.astro-detail .astro-related .astro-pill{transition:none}}
+
+/* 詳細資料中的相關通道不是全站導覽列：覆蓋 style.css 的 nav 固定定位 */
+.astro-detail nav.astro-related{position:static;top:auto;left:auto;width:100%;display:block;box-sizing:border-box;backdrop-filter:none;z-index:auto}
