@@ -35,3 +35,12 @@
 .astro-detail .astro-related .astro-links{padding:8px 0}
 .astro-image-credit{margin-top:16px;font-size:12px!important;color:#bbc9e7}
 @media(max-width:650px){.astro-main .astro-tools{grid-template-columns:1fr}.astro-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 冥王星小衛星：從 NASA 合成觀測圖分別取景，非人工重繪。 */
+.astro-moon-crop{display:block;position:relative;width:100%;height:190px;overflow:hidden;background:#080e22;flex-shrink:0}
+.astro-card .astro-moon-crop img{position:absolute;top:50%;width:300%;max-width:none;height:auto;min-height:190px;object-fit:fill;transform:translateY(-50%)}
+.astro-moon-crop-styx img{left:10%}
+.astro-moon-crop-nix img{left:-52%}
+.astro-moon-crop-kerberos img{left:-136%}
+.astro-moon-crop-hydra img{left:-202%}
+@media(max-width:550px){.astro-moon-crop{height:220px}}

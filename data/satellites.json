@@ -1089,10 +1089,11 @@
     },
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 斯堤克斯；圖中亦有其他冥王星衛星",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "alt": "NASA 新視野號實拍合成圖中 斯堤克斯（Styx）的局部放大特寫",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
       "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
+      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
+      "cropFocus": "styx"
     },
     "related": [
       {
@@ -1135,10 +1136,11 @@
     },
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 尼克斯；圖中亦有其他冥王星衛星",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "alt": "NASA 新視野號實拍合成圖中 尼克斯（Nix）的局部放大特寫",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
       "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
+      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
+      "cropFocus": "nix"
     },
     "related": [
       {
@@ -1181,10 +1183,11 @@
     },
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 刻耳柏洛斯；圖中亦有其他冥王星衛星",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "alt": "NASA 新視野號實拍合成圖中 刻耳柏洛斯（Kerberos）的局部放大特寫",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
       "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
+      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
+      "cropFocus": "kerberos"
     },
     "related": [
       {
@@ -1223,10 +1226,11 @@
     },
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號拍攝的冥王星衛星合成觀測圖，包含 許德拉；圖中亦有其他冥王星衛星",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（四顆衛星共用官方合成圖）",
+      "alt": "NASA 新視野號實拍合成圖中 許德拉（Hydra）的局部放大特寫",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
       "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/"
+      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
+      "cropFocus": "hydra"
     },
     "related": [
       {
