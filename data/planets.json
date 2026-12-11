@@ -23,6 +23,10 @@
     },
     "related": [
       {
+        "label": "神話對應：赫耳墨斯",
+        "url": "olympians.html#hermes"
+      },
+      {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
       },
@@ -62,6 +66,10 @@
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA00104"
     },
     "related": [
+      {
+        "label": "神話對應：阿芙蘿黛蒂",
+        "url": "olympians.html#aphrodite"
+      },
       {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
@@ -103,6 +111,10 @@
     },
     "related": [
       {
+        "label": "大地神話：蓋亞（名稱並非直接對應）",
+        "url": "primordial.html#gaia"
+      },
+      {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
       },
@@ -142,6 +154,10 @@
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA04591"
     },
     "related": [
+      {
+        "label": "神話對應：阿瑞斯",
+        "url": "olympians.html#ares"
+      },
       {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
@@ -183,6 +199,10 @@
     },
     "related": [
       {
+        "label": "神話對應：宙斯",
+        "url": "olympians.html#zeus"
+      },
+      {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
       },
@@ -222,6 +242,10 @@
       "catalogUrl": "https://science.nasa.gov/photojournal/saturn-in-full-view/"
     },
     "related": [
+      {
+        "label": "神話對應：克洛諾斯",
+        "url": "titans.html#cronus"
+      },
       {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
@@ -263,6 +287,10 @@
     },
     "related": [
       {
+        "label": "神話對應：烏拉諾斯",
+        "url": "primordial.html#ouranos"
+      },
+      {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
       },
@@ -302,6 +330,10 @@
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA01492"
     },
     "related": [
+      {
+        "label": "神話對應：波塞頓",
+        "url": "olympians.html#poseidon"
+      },
       {
         "label": "天然衛星圖鑑",
         "url": "satellites.html"
