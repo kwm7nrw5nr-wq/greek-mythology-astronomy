@@ -1088,12 +1088,10 @@
       "mythology": "冥河女神斯堤克斯，象徵冥界之河。"
     },
     "image": {
-      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號實拍合成圖中 斯堤克斯（Styx）的局部放大特寫",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
-      "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
-      "cropFocus": "styx"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/styx-moon.jpg?fit=clip&h=1024&w=1024",
+      "alt": "NASA 新視野號拍攝的冥王星衛星 斯堤克斯（Styx）獨立影像",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方獨立觀測影像）",
+      "catalogUrl": "https://science.nasa.gov/dwarf-planets/pluto/moons/"
     },
     "related": [
       {
@@ -1135,12 +1133,10 @@
       "mythology": "名稱源自希臘黑夜女神倪克斯（Nyx），拼法 Nix 用以區別小行星 Nyx。"
     },
     "image": {
-      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號實拍合成圖中 尼克斯（Nix）的局部放大特寫",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
-      "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
-      "cropFocus": "nix"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/nix1.jpg?fit=clip&h=1024&w=1024",
+      "alt": "NASA 新視野號拍攝的冥王星衛星 尼克斯（Nix）獨立影像",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方獨立觀測影像）",
+      "catalogUrl": "https://science.nasa.gov/dwarf-planets/pluto/moons/"
     },
     "related": [
       {
@@ -1182,12 +1178,10 @@
       "mythology": "名稱源自守衛冥界入口的三頭犬刻耳柏洛斯。"
     },
     "image": {
-      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號實拍合成圖中 刻耳柏洛斯（Kerberos）的局部放大特寫",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
-      "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
-      "cropFocus": "kerberos"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/nh-kerberos_deconvolved_8x_subsampled_01.png?fit=clip&h=821&w=1024",
+      "alt": "NASA 新視野號拍攝的冥王星衛星 刻耳柏洛斯（Kerberos）獨立影像",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方獨立觀測影像）",
+      "catalogUrl": "https://science.nasa.gov/dwarf-planets/pluto/moons/"
     },
     "related": [
       {
@@ -1225,12 +1219,10 @@
       "mythology": "名稱源自希臘神話中的多頭蛇許德拉。"
     },
     "image": {
-      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia20/pia20033/PIA20033.jpg?fit=clip&w=1200",
-      "alt": "NASA 新視野號實拍合成圖中 許德拉（Hydra）的局部放大特寫",
-      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方合成圖局部放大，非獨立原始照片）",
-      "imageId": "PIA20033",
-      "catalogUrl": "https://science.nasa.gov/photojournal/family-portrait-of-plutos-moons/",
-      "cropFocus": "hydra"
+      "src": "https://science.nasa.gov/wp-content/uploads/2017/11/pluto-moon-hydra-16x9-1.jpg?w=711",
+      "alt": "NASA 新視野號拍攝的冥王星衛星 許德拉（Hydra）獨立影像",
+      "credit": "NASA/JHUAPL/SwRI · New Horizons（官方獨立觀測影像）",
+      "catalogUrl": "https://science.nasa.gov/dwarf-planets/pluto/moons/"
     },
     "related": [
       {
