@@ -8,7 +8,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 4879,
-      "orbitalPeriodDays": 88
+      "orbitalPeriodDays": 88,
+      "catalogSatelliteCount": 0
     },
     "description": {
       "science": "太陽系最小的行星，表面遍布撞擊坑。",
@@ -52,7 +53,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 12104,
-      "orbitalPeriodDays": 225
+      "orbitalPeriodDays": 225,
+      "catalogSatelliteCount": 0
     },
     "description": {
       "science": "濃厚二氧化碳大氣造成強烈溫室效應。",
@@ -96,7 +98,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 12742,
-      "orbitalPeriodDays": 365.26
+      "orbitalPeriodDays": 365.26,
+      "catalogSatelliteCount": 1
     },
     "description": {
       "science": "目前已知唯一擁有生命的行星，表面有大量液態水。",
@@ -144,7 +147,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 6779,
-      "orbitalPeriodDays": 687
+      "orbitalPeriodDays": 687,
+      "catalogSatelliteCount": 2
     },
     "description": {
       "science": "紅色岩質行星，具有巨大火山、峽谷與極冠。",
@@ -196,7 +200,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 139820,
-      "orbitalPeriodDays": 4333
+      "orbitalPeriodDays": 4333,
+      "catalogSatelliteCount": 4
     },
     "description": {
       "science": "太陽系最大行星，擁有大紅斑與眾多衛星。",
@@ -256,7 +261,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 116460,
-      "orbitalPeriodDays": 10759
+      "orbitalPeriodDays": 10759,
+      "catalogSatelliteCount": 9
     },
     "description": {
       "science": "以明亮的冰質行星環聞名的氣態巨行星。",
@@ -336,7 +342,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 50724,
-      "orbitalPeriodDays": 30687
+      "orbitalPeriodDays": 30687,
+      "catalogSatelliteCount": 2
     },
     "description": {
       "science": "自轉軸傾角極大，呈現特殊的側躺自轉。",
@@ -388,7 +395,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 49244,
-      "orbitalPeriodDays": 60190
+      "orbitalPeriodDays": 60190,
+      "catalogSatelliteCount": 2
     },
     "description": {
       "science": "遙遠的冰巨行星，具有高速大氣風暴。",

@@ -8,7 +8,8 @@
     "physical": {
       "parentBody": null,
       "diameterKm": 1392700,
-      "orbitalPeriodDays": null
+      "orbitalPeriodDays": null,
+      "catalogPlanetCount": 8
     },
     "description": {
       "science": "太陽是太陽系中心的 G2V 型主序恆星，透過核心的氫核融合釋放能量；地球上的光與熱主要來自太陽。",

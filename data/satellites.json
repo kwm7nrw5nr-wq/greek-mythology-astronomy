@@ -1065,5 +1065,333 @@
         "url": "https://planetarynames.wr.usgs.gov/Page/Planets"
       }
     ]
+  },
+  {
+    "id": "styx",
+    "name": "斯堤克斯",
+    "englishName": "Styx",
+    "designation": "Pluto V",
+    "aliases": [
+      "Styx",
+      "Pluto V"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "pluto",
+      "diameterKm": 16,
+      "orbitalPeriodDays": 20.16,
+      "discoveryYear": 2012,
+      "discoverer": null
+    },
+    "description": {
+      "science": "冥王星的小型衛星，2012 年由哈伯太空望遠鏡觀測發現。",
+      "mythology": "冥河女神斯堤克斯，象徵冥界之河。"
+    },
+    "image": {
+      "src": null,
+      "alt": "斯堤克斯：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：冥王星",
+        "url": "dwarf-planets.html#pluto"
+      },
+      {
+        "label": "神話來源",
+        "url": "descendants.html#styx"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
+  },
+  {
+    "id": "nix",
+    "name": "尼克斯",
+    "englishName": "Nix",
+    "designation": "Pluto II",
+    "aliases": [
+      "Nix",
+      "Pluto II"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "pluto",
+      "diameterKm": 40,
+      "orbitalPeriodDays": 24.85,
+      "discoveryYear": 2005,
+      "discoverer": null
+    },
+    "description": {
+      "science": "冥王星的小型衛星，2005 年由哈伯太空望遠鏡發現。",
+      "mythology": "名稱源自希臘黑夜女神倪克斯（Nyx），拼法 Nix 用以區別小行星 Nyx。"
+    },
+    "image": {
+      "src": null,
+      "alt": "尼克斯：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：冥王星",
+        "url": "dwarf-planets.html#pluto"
+      },
+      {
+        "label": "神話來源",
+        "url": "primordial.html#nyx"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
+  },
+  {
+    "id": "kerberos",
+    "name": "刻耳柏洛斯",
+    "englishName": "Kerberos",
+    "designation": "Pluto IV",
+    "aliases": [
+      "Kerberos",
+      "Pluto IV"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "pluto",
+      "diameterKm": 19,
+      "orbitalPeriodDays": 32.17,
+      "discoveryYear": 2011,
+      "discoverer": null
+    },
+    "description": {
+      "science": "冥王星的小型衛星，2011 年由哈伯太空望遠鏡發現。",
+      "mythology": "名稱源自守衛冥界入口的三頭犬刻耳柏洛斯。"
+    },
+    "image": {
+      "src": null,
+      "alt": "刻耳柏洛斯：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：冥王星",
+        "url": "dwarf-planets.html#pluto"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
+  },
+  {
+    "id": "hydra",
+    "name": "許德拉",
+    "englishName": "Hydra",
+    "designation": "Pluto III",
+    "aliases": [
+      "Hydra",
+      "Pluto III"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "pluto",
+      "diameterKm": 51,
+      "orbitalPeriodDays": 38.2,
+      "discoveryYear": 2005,
+      "discoverer": null
+    },
+    "description": {
+      "science": "冥王星的小型衛星，2005 年由哈伯太空望遠鏡發現。",
+      "mythology": "名稱源自希臘神話中的多頭蛇許德拉。"
+    },
+    "image": {
+      "src": null,
+      "alt": "許德拉：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：冥王星",
+        "url": "dwarf-planets.html#pluto"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
+  },
+  {
+    "id": "hiiaka",
+    "name": "希伊阿卡",
+    "englishName": "Hiʻiaka",
+    "designation": "Haumea I",
+    "aliases": [
+      "Hiʻiaka",
+      "Haumea I"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "haumea",
+      "diameterKm": 310,
+      "orbitalPeriodDays": 49.46,
+      "discoveryYear": 2005,
+      "discoverer": null
+    },
+    "description": {
+      "science": "妊神星較大的已知衛星。",
+      "mythology": "名稱源自夏威夷神話中的女神 Hiʻiaka，不屬希臘神話。"
+    },
+    "image": {
+      "src": null,
+      "alt": "希伊阿卡：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：妊神星",
+        "url": "dwarf-planets.html#haumea"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
+  },
+  {
+    "id": "namaka",
+    "name": "娜瑪卡",
+    "englishName": "Namaka",
+    "designation": "Haumea II",
+    "aliases": [
+      "Namaka",
+      "Haumea II"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "haumea",
+      "diameterKm": 170,
+      "orbitalPeriodDays": 18.28,
+      "discoveryYear": 2005,
+      "discoverer": null
+    },
+    "description": {
+      "science": "妊神星較小的已知衛星。",
+      "mythology": "名稱源自夏威夷神話中的海洋女神 Nāmaka，不屬希臘神話。"
+    },
+    "image": {
+      "src": null,
+      "alt": "娜瑪卡：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：妊神星",
+        "url": "dwarf-planets.html#haumea"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
+  },
+  {
+    "id": "mk2",
+    "name": "MK 2",
+    "englishName": "S/2015 (136472) 1",
+    "designation": "S/2015 (136472) 1",
+    "aliases": [
+      "S/2015 (136472) 1",
+      "S/2015 (136472) 1"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "makemake",
+      "diameterKm": null,
+      "orbitalPeriodDays": null,
+      "discoveryYear": 2015,
+      "discoverer": null
+    },
+    "description": {
+      "science": "鳥神星目前已知的天然衛星，2015 年由哈伯太空望遠鏡觀測發現。",
+      "mythology": "尚未獲正式神話名稱；MK 2 為常見暱稱。"
+    },
+    "image": {
+      "src": null,
+      "alt": "MK 2：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：鳥神星",
+        "url": "dwarf-planets.html#makemake"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
+  },
+  {
+    "id": "dysnomia",
+    "name": "狄斯諾米亞",
+    "englishName": "Dysnomia",
+    "designation": "Eris I",
+    "aliases": [
+      "Dysnomia",
+      "Eris I"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "eris",
+      "diameterKm": null,
+      "orbitalPeriodDays": 15.79,
+      "discoveryYear": 2005,
+      "discoverer": null
+    },
+    "description": {
+      "science": "鬩神星的已知天然衛星，2005 年發現。",
+      "mythology": "名稱來自希臘神話中的失序女神狄斯諾米亞，為厄里斯之女。"
+    },
+    "image": {
+      "src": null,
+      "alt": "狄斯諾米亞：目前未提供經核實的官方實拍圖片",
+      "credit": "官方實拍影像待核實"
+    },
+    "related": [
+      {
+        "label": "母天體：鬩神星",
+        "url": "dwarf-planets.html#eris"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Solar System Exploration",
+        "url": "https://science.nasa.gov/solar-system/moons/"
+      }
+    ]
   }
 ]

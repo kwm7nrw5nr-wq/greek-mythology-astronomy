@@ -8,7 +8,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 940,
-      "orbitalPeriodDays": 1682
+      "orbitalPeriodDays": 1682,
+      "catalogSatelliteCount": 0
     },
     "description": {
       "science": "位於火星與木星之間的小行星帶，曾由曙光號探測。",
@@ -48,7 +49,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 2377,
-      "orbitalPeriodDays": 90560
+      "orbitalPeriodDays": 90560,
+      "catalogSatelliteCount": 5
     },
     "description": {
       "science": "位於海王星外側，具有心形明亮地形與衛星卡戎。",
@@ -69,6 +71,26 @@
       {
         "label": "天然衛星",
         "url": "satellites.html"
+      },
+      {
+        "label": "衛星：卡戎",
+        "url": "satellites.html#charon"
+      },
+      {
+        "label": "衛星：斯堤克斯",
+        "url": "satellites.html#styx"
+      },
+      {
+        "label": "衛星：尼克斯",
+        "url": "satellites.html#nix"
+      },
+      {
+        "label": "衛星：刻耳柏洛斯",
+        "url": "satellites.html#kerberos"
+      },
+      {
+        "label": "衛星：許德拉",
+        "url": "satellites.html#hydra"
       }
     ],
     "sources": [
@@ -88,7 +110,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 1595,
-      "orbitalPeriodDays": 103000
+      "orbitalPeriodDays": 103000,
+      "catalogSatelliteCount": 2
     },
     "description": {
       "science": "自轉迅速，形狀顯著拉長，擁有環系統。",
@@ -109,6 +132,14 @@
       {
         "label": "天然衛星",
         "url": "satellites.html"
+      },
+      {
+        "label": "衛星：希伊阿卡",
+        "url": "satellites.html#hiiaka"
+      },
+      {
+        "label": "衛星：娜瑪卡",
+        "url": "satellites.html#namaka"
       }
     ],
     "sources": [
@@ -128,7 +159,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 1430,
-      "orbitalPeriodDays": 112000
+      "orbitalPeriodDays": 112000,
+      "catalogSatelliteCount": 1
     },
     "description": {
       "science": "柯伊伯帶中的大型冰質天體。",
@@ -149,6 +181,10 @@
       {
         "label": "天然衛星",
         "url": "satellites.html"
+      },
+      {
+        "label": "衛星：MK 2",
+        "url": "satellites.html#mk2"
       }
     ],
     "sources": [
@@ -168,7 +204,8 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": 2326,
-      "orbitalPeriodDays": 204000
+      "orbitalPeriodDays": 204000,
+      "catalogSatelliteCount": 1
     },
     "description": {
       "science": "海王星外的大型矮行星，公轉軌道非常遙遠。",
@@ -189,6 +226,10 @@
       {
         "label": "天然衛星",
         "url": "satellites.html"
+      },
+      {
+        "label": "衛星：狄斯諾米亞",
+        "url": "satellites.html#dysnomia"
       }
     ],
     "sources": [
