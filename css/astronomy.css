@@ -8,12 +8,12 @@
 .astro-tools label{display:grid;gap:7px;font-size:14px;color:#dbe3ff}
 .astro-tools input,.astro-tools select{width:100%;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid rgba(195,205,255,.28);background:#121a35;color:white;font:inherit}
 .astro-tools :is(input,select,button):focus-visible,.astro-card:focus-visible,.astro-detail a:focus-visible{outline:3px solid #a8bcff;outline-offset:3px}
-.astro-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
-.astro-card{display:block;min-width:0;width:100%;padding:0;border:1px solid rgba(190,204,255,.24);border-radius:18px;overflow:hidden;background:#10162c;color:#fff;text-align:left;cursor:pointer;transition:border-color .2s,transform .2s}
+.astro-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.astro-card{display:flex;flex-direction:column;min-width:0;width:100%;height:100%;padding:0;border:1px solid rgba(190,204,255,.24);border-radius:18px;overflow:hidden;background:#10162c;color:#fff;text-align:left;cursor:pointer;transition:border-color .2s,transform .2s}
 .astro-card:hover{transform:translateY(-3px);border-color:#a9bbff}
 .astro-card[aria-expanded="true"]{border-color:#b3c4ff;box-shadow:0 0 0 1px #b3c4ff}
 .astro-card img{display:block;width:100%;height:190px;object-fit:contain;object-position:center;background:#080e22}
-.astro-card-info{display:grid;gap:4px;padding:15px}
+.astro-card-info{display:grid;align-content:start;gap:4px;padding:15px;flex:1}
 .astro-card-name{font-weight:700;font-size:20px}.astro-card-sub{color:#bbc8e9;font-size:13px}.astro-card-summary{font-size:14px;color:#e1e5f5;line-height:1.6}
 .astro-detail{grid-column:1/-1;border:1px solid rgba(178,198,255,.32);border-radius:18px;padding:24px;background:linear-gradient(145deg,#121d3b,#0b1024);scroll-margin-top:100px}
 .astro-detail h3{font-size:26px;margin:0 0 15px}.astro-detail h4{font-size:17px;margin:20px 0 6px}
@@ -29,7 +29,7 @@
 /* 多類型天體圖鑑 */
 .astro-main .astro-catalog{width:100%;max-width:none;min-height:0;background:none}
 .astro-image-placeholder{height:190px;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle at 50% 30%,#253960,#0b1025);color:#cbd7f5;font-size:14px}
-.astro-card .astro-image-placeholder{width:100%}
+.astro-card .astro-image-placeholder{width:100%;box-sizing:border-box;flex-shrink:0}
 .astro-detail .astro-related{border:1px solid rgba(185,202,255,.22);border-radius:12px;padding:10px 14px;margin-top:18px}
 .astro-detail .astro-related summary{cursor:pointer;border:0;padding:4px 0}
 .astro-detail .astro-related .astro-links{padding:8px 0}

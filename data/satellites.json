@@ -1017,10 +1017,13 @@
       "mythology": "名稱取自希臘神話中能變換形態的海神普羅透斯。依國際天文聯合會行星命名資料，他是大洋泰坦俄刻阿諾斯與忒堤斯之子。"
     },
     "image": {
-      "src": null,
-      "alt": "普羅透斯（Proteus）的航海家二號觀測影像，請見 NASA 官方頁面",
-      "credit": "NASA/JPL；請由官方來源查看實際影像",
-      "catalogUrl": "https://science.nasa.gov/neptune/moons/proteus/"
+      "src": "https://photojournal.jpl.nasa.gov/jpeg/PIA00055.jpg",
+      "fallbackSrc": "https://commons.wikimedia.org/wiki/Special:FilePath/PIA00055.jpg",
+      "alt": "NASA 航海家二號拍攝的海衛八普羅透斯（Proteus）實際影像",
+      "credit": "NASA/JPL · Voyager 2",
+      "imageId": "PIA00055",
+      "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA00055",
+      "sourceUrl": "https://science.nasa.gov/neptune/moons/proteus/"
     },
     "related": [
       {
@@ -1041,6 +1044,11 @@
       }
     ],
     "sources": [
+      {
+        "publisher": "NASA/JPL",
+        "title": "PIA00055 · 1989N1 (Proteus)",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA00055"
+      },
       {
         "publisher": "NASA",
         "title": "Proteus",
