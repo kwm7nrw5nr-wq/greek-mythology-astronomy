@@ -993,5 +993,69 @@
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA19954"
       }
     ]
+  },
+  {
+    "id": "proteus",
+    "name": "普羅透斯",
+    "englishName": "Proteus",
+    "designation": "Neptune VIII",
+    "aliases": [
+      "海衛八",
+      "S/1989 N 1",
+      "1989 N1"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "neptune",
+      "diameterKm": 420,
+      "orbitalPeriodDays": 1.122,
+      "discoveryYear": 1989,
+      "discoverer": "航海家二號（Voyager 2）影像團隊"
+    },
+    "description": {
+      "science": "海王星第二大衛星，也是最大的內側衛星。外形不規則，表面非常暗且布滿撞擊坑；最大撞擊坑名為 Pharos。約每 27 小時繞海王星一圈，1989 年由航海家二號發現。",
+      "mythology": "名稱取自希臘神話中能變換形態的海神普羅透斯。依國際天文聯合會行星命名資料，他是大洋泰坦俄刻阿諾斯與忒堤斯之子。"
+    },
+    "image": {
+      "src": null,
+      "alt": "普羅透斯（Proteus）的航海家二號觀測影像，請見 NASA 官方頁面",
+      "credit": "NASA/JPL；請由官方來源查看實際影像",
+      "catalogUrl": "https://science.nasa.gov/neptune/moons/proteus/"
+    },
+    "related": [
+      {
+        "label": "母天體：海王星",
+        "url": "planets.html#neptune"
+      },
+      {
+        "label": "俄刻阿諾斯（父親）",
+        "url": "titans.html#oceanus"
+      },
+      {
+        "label": "忒堤斯（母親）",
+        "url": "titans.html#tethys"
+      },
+      {
+        "label": "海衛一：崔頓",
+        "url": "satellites.html#triton"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Proteus",
+        "url": "https://science.nasa.gov/neptune/moons/proteus/"
+      },
+      {
+        "publisher": "NASA PDS",
+        "title": "Proteus Information Page",
+        "url": "https://arcnav.psi.edu/urn:nasa:pds:context:target:satellite.neptune.proteus"
+      },
+      {
+        "publisher": "IAU/USGS",
+        "title": "Gazetteer of Planetary Nomenclature",
+        "url": "https://planetarynames.wr.usgs.gov/Page/Planets"
+      }
+    ]
   }
 ]
