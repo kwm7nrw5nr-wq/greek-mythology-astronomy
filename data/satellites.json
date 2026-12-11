@@ -1264,10 +1264,10 @@
       "mythology": "名稱源自夏威夷神話中的女神 Hiʻiaka，不屬希臘神話。"
     },
     "image": {
-      "src": null,
-      "alt": "希伊阿卡 尚無已核實可直接使用的獨立影像",
-      "credit": "尚未選定經核實的影像",
-      "catalogUrl": "https://science.nasa.gov/dwarf-planets/haumea/"
+      "src": "https://science.nasa.gov/wp-content/uploads/2024/03/haumea-30jun2015-22-28ok2-final-16x9-1.jpg",
+      "alt": "哈伯望遠鏡拍攝的妊神星及兩顆衛星 Hiʻiaka、Namaka；希伊阿卡 是其中一顆光點",
+      "credit": "NASA/ESA/D. Ragozzine · Hubble（兩顆衛星共用觀測影像）",
+      "catalogUrl": "https://science.nasa.gov/image-detail/haumea-30jun2015-22-28ok2-final-16x9/"
     },
     "related": [
       {
@@ -1305,10 +1305,10 @@
       "mythology": "名稱源自夏威夷神話中的海洋女神 Nāmaka，不屬希臘神話。"
     },
     "image": {
-      "src": null,
-      "alt": "娜瑪卡 尚無已核實可直接使用的獨立影像",
-      "credit": "尚未選定經核實的影像",
-      "catalogUrl": "https://science.nasa.gov/dwarf-planets/haumea/"
+      "src": "https://science.nasa.gov/wp-content/uploads/2024/03/haumea-30jun2015-22-28ok2-final-16x9-1.jpg",
+      "alt": "哈伯望遠鏡拍攝的妊神星及兩顆衛星 Hiʻiaka、Namaka；娜瑪卡 是其中一顆光點",
+      "credit": "NASA/ESA/D. Ragozzine · Hubble（兩顆衛星共用觀測影像）",
+      "catalogUrl": "https://science.nasa.gov/image-detail/haumea-30jun2015-22-28ok2-final-16x9/"
     },
     "related": [
       {
@@ -1346,10 +1346,10 @@
       "mythology": "尚未獲正式神話名稱；MK 2 為常見暱稱。"
     },
     "image": {
-      "src": null,
-      "alt": "MK 2 尚無已核實可直接使用的獨立影像",
-      "credit": "尚未選定經核實的影像",
-      "catalogUrl": "https://science.nasa.gov/dwarf-planets/makemake/"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2016/04/STScI-01EVVGVYAB4FNVA7DK2JDQ8CYX.tif?fit=clip&h=1000&w=1000",
+      "alt": "NASA/ESA 發布的鳥神星及其衛星 MK 2 官方藝術概念圖，非實拍",
+      "credit": "NASA/ESA/A. Parker · 官方藝術概念圖（非實拍）",
+      "catalogUrl": "https://science.nasa.gov/asset/hubble/artists-concept-of-makemake-and-its-newly-discovered-moon/"
     },
     "related": [
       {
@@ -1387,10 +1387,10 @@
       "mythology": "名稱來自希臘神話中的失序女神狄斯諾米亞，為厄里斯之女。"
     },
     "image": {
-      "src": null,
-      "alt": "狄斯諾米亞 尚無已核實可直接使用的獨立影像",
-      "credit": "尚未選定經核實的影像",
-      "catalogUrl": "https://science.nasa.gov/dwarf-planets/eris/"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2007/06/STScI-01EVVJ1GPJA3JVTY3YK7VFGMAV.jpg?fit=clip&h=600&w=800",
+      "alt": "NASA/ESA 官方藝術概念圖，標出鬩神星 Eris 與衛星 Dysnomia，非實拍",
+      "credit": "NASA/ESA/Adolph Schaller · 官方藝術概念圖（非實拍）",
+      "catalogUrl": "https://science.nasa.gov/asset/hubble/artists-view-of-eris-and-dysnomia-annotated/"
     },
     "related": [
       {
