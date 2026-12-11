@@ -36,11 +36,12 @@
 .astro-image-credit{margin-top:16px;font-size:12px!important;color:#bbc9e7}
 @media(max-width:650px){.astro-main .astro-tools{grid-template-columns:1fr}.astro-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* 冥王星小衛星：從 NASA 合成觀測圖分別取景，非人工重繪。 */
-.astro-moon-crop{display:block;position:relative;width:100%;height:190px;overflow:hidden;background:#080e22;flex-shrink:0}
-.astro-card .astro-moon-crop img{position:absolute;top:50%;width:300%;max-width:none;height:auto;min-height:190px;object-fit:fill;transform:translateY(-50%)}
-.astro-moon-crop-styx img{left:10%}
-.astro-moon-crop-nix img{left:-52%}
-.astro-moon-crop-kerberos img{left:-136%}
-.astro-moon-crop-hydra img{left:-202%}
-@media(max-width:550px){.astro-moon-crop{height:220px}}
+
+/* 相關通道以可直接點選的膠囊呈現 */
+.astro-detail .astro-related{border:1px solid rgba(185,202,255,.22);border-radius:12px;padding:14px 16px;margin-top:20px}
+.astro-detail .astro-related h4{margin:0 0 12px;font-size:16px}
+.astro-detail .astro-related .astro-links{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0}
+.astro-detail .astro-related .astro-pill{display:inline-flex;align-items:center;min-height:38px;padding:8px 14px;border:1px solid rgba(185,202,255,.42);border-radius:999px;background:rgba(115,145,230,.12);color:#e3ebff;text-decoration:none;font-size:14px;line-height:1.35;transition:background .18s,border-color .18s}
+.astro-detail .astro-related .astro-pill:hover{background:rgba(135,165,245,.26);border-color:#b3c4ff}
+.astro-detail .astro-related .astro-pill:focus-visible{outline:3px solid #a8bcff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.astro-detail .astro-related .astro-pill{transition:none}}

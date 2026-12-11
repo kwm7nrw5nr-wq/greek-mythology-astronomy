@@ -11,12 +11,11 @@
     "category": "satellite",
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07763/PIA07763.jpg",
-      "fallbackSrc": "image/astronomy/rhea.svg",
       "alt": "NASA 卡西尼號觀測影像：瑞亞（Rhea）",
       "credit": "NASA/JPL/Space Science Institute",
       "sourceUrl": "https://science.nasa.gov/photojournal/?search=PIA07763",
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA07763",
-      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若圖片無法載入，會顯示本站示意圖。",
+      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若影像無法載入，會顯示提示文字。",
       "imageId": "PIA07763"
     },
     "physical": {
@@ -71,12 +70,11 @@
     "category": "satellite",
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia11/pia11690/PIA11690.jpg",
-      "fallbackSrc": "image/astronomy/iapetus.svg",
       "alt": "NASA 卡西尼號觀測影像：伊阿佩托斯（Iapetus）",
       "credit": "NASA/JPL/Space Science Institute",
       "sourceUrl": "https://science.nasa.gov/photojournal/?search=PIA11690",
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA11690",
-      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若圖片無法載入，會顯示本站示意圖。",
+      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若影像無法載入，會顯示提示文字。",
       "imageId": "PIA11690"
     },
     "physical": {
@@ -135,12 +133,11 @@
     "category": "satellite",
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia07/pia07761/PIA07761.jpg",
-      "fallbackSrc": "image/astronomy/hyperion.svg",
       "alt": "NASA 卡西尼號觀測影像：許珀里翁（Hyperion）",
       "credit": "NASA/JPL/Space Science Institute",
       "sourceUrl": "https://science.nasa.gov/photojournal/?search=PIA07761",
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA07761",
-      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若圖片無法載入，會顯示本站示意圖。",
+      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若影像無法載入，會顯示提示文字。",
       "imageId": "PIA07761"
     },
     "physical": {
@@ -199,12 +196,11 @@
     "category": "satellite",
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia10/pia10460/PIA10460.jpg",
-      "fallbackSrc": "image/astronomy/tethys.svg",
       "alt": "NASA 卡西尼號觀測影像：忒堤斯（Tethys）",
       "credit": "NASA/JPL/Space Science Institute",
       "sourceUrl": "https://science.nasa.gov/photojournal/?search=PIA10460",
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA10460",
-      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若圖片無法載入，會顯示本站示意圖。",
+      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若影像無法載入，會顯示提示文字。",
       "imageId": "PIA10460"
     },
     "physical": {
@@ -259,12 +255,11 @@
     "category": "satellite",
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia06/pia06073/PIA06073.jpg",
-      "fallbackSrc": "image/astronomy/phoebe.svg",
       "alt": "NASA 卡西尼號觀測影像：福柏（Phoebe）",
       "credit": "NASA/JPL/Space Science Institute",
       "sourceUrl": "https://science.nasa.gov/photojournal/?search=PIA06073",
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA06073",
-      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若圖片無法載入，會顯示本站示意圖。",
+      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若影像無法載入，會顯示提示文字。",
       "imageId": "PIA06073"
     },
     "physical": {
@@ -319,12 +314,11 @@
     "category": "satellite",
     "image": {
       "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia14/pia14602/PIA14602.jpg",
-      "fallbackSrc": "image/astronomy/titan.svg",
       "alt": "NASA 卡西尼號觀測影像：泰坦（Titan）",
       "credit": "NASA/JPL/Space Science Institute",
       "sourceUrl": "https://science.nasa.gov/photojournal/?search=PIA14602",
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA14602",
-      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若圖片無法載入，會顯示本站示意圖。",
+      "licenseNote": "NASA/JPL 卡西尼號任務影像；請保留來源署名。若影像無法載入，會顯示提示文字。",
       "imageId": "PIA14602"
     },
     "physical": {
@@ -984,6 +978,26 @@
       {
         "label": "哈帝斯（冥界關聯）",
         "url": "olympians.html#hades"
+      },
+      {
+        "type": "astronomy",
+        "label": "斯堤克斯（同系衛星）",
+        "url": "satellites.html#styx"
+      },
+      {
+        "type": "astronomy",
+        "label": "尼克斯（同系衛星）",
+        "url": "satellites.html#nix"
+      },
+      {
+        "type": "astronomy",
+        "label": "刻耳柏洛斯（同系衛星）",
+        "url": "satellites.html#kerberos"
+      },
+      {
+        "type": "astronomy",
+        "label": "許德拉（同系衛星）",
+        "url": "satellites.html#hydra"
       }
     ],
     "sources": [
@@ -1018,7 +1032,6 @@
     },
     "image": {
       "src": "https://photojournal.jpl.nasa.gov/jpeg/PIA00055.jpg",
-      "fallbackSrc": "https://commons.wikimedia.org/wiki/Special:FilePath/PIA00055.jpg",
       "alt": "NASA 航海家二號拍攝的海衛八普羅透斯（Proteus）實際影像",
       "credit": "NASA/JPL · Voyager 2",
       "imageId": "PIA00055",
@@ -1101,6 +1114,26 @@
       {
         "label": "神話來源",
         "url": "descendants.html#styx"
+      },
+      {
+        "type": "astronomy",
+        "label": "尼克斯（同系衛星）",
+        "url": "satellites.html#nix"
+      },
+      {
+        "type": "astronomy",
+        "label": "刻耳柏洛斯（同系衛星）",
+        "url": "satellites.html#kerberos"
+      },
+      {
+        "type": "astronomy",
+        "label": "許德拉（同系衛星）",
+        "url": "satellites.html#hydra"
+      },
+      {
+        "type": "astronomy",
+        "label": "卡戎（同系衛星）",
+        "url": "satellites.html#charon"
       }
     ],
     "sources": [
@@ -1146,6 +1179,26 @@
       {
         "label": "神話來源",
         "url": "primordial.html#nyx"
+      },
+      {
+        "type": "astronomy",
+        "label": "斯堤克斯（同系衛星）",
+        "url": "satellites.html#styx"
+      },
+      {
+        "type": "astronomy",
+        "label": "刻耳柏洛斯（同系衛星）",
+        "url": "satellites.html#kerberos"
+      },
+      {
+        "type": "astronomy",
+        "label": "許德拉（同系衛星）",
+        "url": "satellites.html#hydra"
+      },
+      {
+        "type": "astronomy",
+        "label": "卡戎（同系衛星）",
+        "url": "satellites.html#charon"
       }
     ],
     "sources": [
@@ -1187,6 +1240,26 @@
       {
         "label": "母天體：冥王星",
         "url": "dwarf-planets.html#pluto"
+      },
+      {
+        "type": "astronomy",
+        "label": "斯堤克斯（同系衛星）",
+        "url": "satellites.html#styx"
+      },
+      {
+        "type": "astronomy",
+        "label": "尼克斯（同系衛星）",
+        "url": "satellites.html#nix"
+      },
+      {
+        "type": "astronomy",
+        "label": "許德拉（同系衛星）",
+        "url": "satellites.html#hydra"
+      },
+      {
+        "type": "astronomy",
+        "label": "卡戎（同系衛星）",
+        "url": "satellites.html#charon"
       }
     ],
     "sources": [
@@ -1228,6 +1301,26 @@
       {
         "label": "母天體：冥王星",
         "url": "dwarf-planets.html#pluto"
+      },
+      {
+        "type": "astronomy",
+        "label": "斯堤克斯（同系衛星）",
+        "url": "satellites.html#styx"
+      },
+      {
+        "type": "astronomy",
+        "label": "尼克斯（同系衛星）",
+        "url": "satellites.html#nix"
+      },
+      {
+        "type": "astronomy",
+        "label": "刻耳柏洛斯（同系衛星）",
+        "url": "satellites.html#kerberos"
+      },
+      {
+        "type": "astronomy",
+        "label": "卡戎（同系衛星）",
+        "url": "satellites.html#charon"
       }
     ],
     "sources": [
@@ -1269,6 +1362,11 @@
       {
         "label": "母天體：妊神星",
         "url": "dwarf-planets.html#haumea"
+      },
+      {
+        "type": "astronomy",
+        "label": "娜瑪卡（同系衛星）",
+        "url": "satellites.html#namaka"
       }
     ],
     "sources": [
@@ -1310,6 +1408,11 @@
       {
         "label": "母天體：妊神星",
         "url": "dwarf-planets.html#haumea"
+      },
+      {
+        "type": "astronomy",
+        "label": "希伊阿卡（同系衛星）",
+        "url": "satellites.html#hiiaka"
       }
     ],
     "sources": [
