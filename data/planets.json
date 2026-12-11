@@ -121,6 +121,10 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "衛星：月球",
+        "url": "satellites.html#moon"
       }
     ],
     "sources": [
@@ -165,6 +169,14 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "衛星：福波斯",
+        "url": "satellites.html#phobos"
+      },
+      {
+        "label": "衛星：得摩斯",
+        "url": "satellites.html#deimos"
       }
     ],
     "sources": [
@@ -209,6 +221,22 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "衛星：伊娥",
+        "url": "satellites.html#io"
+      },
+      {
+        "label": "衛星：歐羅巴",
+        "url": "satellites.html#europa"
+      },
+      {
+        "label": "衛星：蓋尼米德",
+        "url": "satellites.html#ganymede"
+      },
+      {
+        "label": "衛星：卡利斯托",
+        "url": "satellites.html#callisto"
       }
     ],
     "sources": [
@@ -253,6 +281,42 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "衛星：瑞亞",
+        "url": "satellites.html#rhea"
+      },
+      {
+        "label": "衛星：伊阿佩托斯",
+        "url": "satellites.html#iapetus"
+      },
+      {
+        "label": "衛星：許珀里翁",
+        "url": "satellites.html#hyperion"
+      },
+      {
+        "label": "衛星：忒堤斯",
+        "url": "satellites.html#tethys"
+      },
+      {
+        "label": "衛星：福柏",
+        "url": "satellites.html#phoebe"
+      },
+      {
+        "label": "衛星：泰坦",
+        "url": "satellites.html#titan"
+      },
+      {
+        "label": "衛星：恩克拉多斯",
+        "url": "satellites.html#enceladus"
+      },
+      {
+        "label": "衛星：米瑪斯",
+        "url": "satellites.html#mimas"
+      },
+      {
+        "label": "衛星：狄俄涅",
+        "url": "satellites.html#dione"
       }
     ],
     "sources": [
@@ -297,6 +361,14 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "衛星：米蘭達",
+        "url": "satellites.html#miranda"
+      },
+      {
+        "label": "衛星：泰坦妮亞",
+        "url": "satellites.html#titania"
       }
     ],
     "sources": [
@@ -341,6 +413,10 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "衛星：崔頓",
+        "url": "satellites.html#triton"
       }
     ],
     "sources": [

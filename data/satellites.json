@@ -39,7 +39,11 @@
       {
         "type": "astronomy",
         "label": "土星",
-        "url": "planets.html"
+        "url": "planets.html#saturn"
+      },
+      {
+        "label": "克洛諾斯（伴侶）",
+        "url": "titans.html#cronus"
       }
     ],
     "sources": [
@@ -95,7 +99,15 @@
       {
         "type": "astronomy",
         "label": "土星",
-        "url": "planets.html"
+        "url": "planets.html#saturn"
+      },
+      {
+        "label": "阿特拉斯（兒子）",
+        "url": "descendants.html#atlas"
+      },
+      {
+        "label": "普羅米修斯（兒子）",
+        "url": "descendants.html#prometheus"
       }
     ],
     "sources": [
@@ -151,7 +163,15 @@
       {
         "type": "astronomy",
         "label": "土星",
-        "url": "planets.html"
+        "url": "planets.html#saturn"
+      },
+      {
+        "label": "赫利俄斯（兒子）",
+        "url": "descendants.html#helios"
+      },
+      {
+        "label": "塞勒涅（女兒）",
+        "url": "descendants.html#selene"
       }
     ],
     "sources": [
@@ -207,7 +227,11 @@
       {
         "type": "astronomy",
         "label": "土星",
-        "url": "planets.html"
+        "url": "planets.html#saturn"
+      },
+      {
+        "label": "俄刻阿諾斯（伴侶）",
+        "url": "titans.html#oceanus"
       }
     ],
     "sources": [
@@ -263,7 +287,11 @@
       {
         "type": "astronomy",
         "label": "土星",
-        "url": "planets.html"
+        "url": "planets.html#saturn"
+      },
+      {
+        "label": "勒托（女兒）",
+        "url": "descendants.html#leto"
       }
     ],
     "sources": [
@@ -314,7 +342,11 @@
       {
         "type": "astronomy",
         "label": "土星",
-        "url": "planets.html"
+        "url": "planets.html#saturn"
+      },
+      {
+        "label": "泰坦神族",
+        "url": "titans.html"
       }
     ],
     "sources": [
@@ -362,6 +394,14 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#earth"
+      },
+      {
+        "label": "塞勒涅（神話關聯）",
+        "url": "descendants.html#selene"
+      },
+      {
+        "label": "阿耳忒彌斯（神話關聯）",
+        "url": "olympians.html#artemis"
       }
     ],
     "sources": [
@@ -404,6 +444,10 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#mars"
+      },
+      {
+        "label": "阿瑞斯（父親）",
+        "url": "olympians.html#ares"
       }
     ],
     "sources": [
@@ -446,6 +490,10 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#mars"
+      },
+      {
+        "label": "阿瑞斯（父親）",
+        "url": "olympians.html#ares"
       }
     ],
     "sources": [
@@ -488,6 +536,10 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#jupiter"
+      },
+      {
+        "label": "宙斯（神話人物）",
+        "url": "olympians.html#zeus"
       }
     ],
     "sources": [
@@ -530,6 +582,10 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#jupiter"
+      },
+      {
+        "label": "宙斯（神話人物）",
+        "url": "olympians.html#zeus"
       }
     ],
     "sources": [
@@ -572,6 +628,10 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#jupiter"
+      },
+      {
+        "label": "宙斯（神話人物）",
+        "url": "olympians.html#zeus"
       }
     ],
     "sources": [
@@ -614,6 +674,14 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#jupiter"
+      },
+      {
+        "label": "宙斯（神話人物）",
+        "url": "olympians.html#zeus"
+      },
+      {
+        "label": "阿耳忒彌斯（神話關聯）",
+        "url": "olympians.html#artemis"
       }
     ],
     "sources": [
@@ -866,6 +934,10 @@
       {
         "label": "母天體圖鑑",
         "url": "planets.html#neptune"
+      },
+      {
+        "label": "波塞頓（父親）",
+        "url": "olympians.html#poseidon"
       }
     ],
     "sources": [
@@ -908,6 +980,10 @@
       {
         "label": "母天體圖鑑",
         "url": "dwarf-planets.html#pluto"
+      },
+      {
+        "label": "哈帝斯（冥界關聯）",
+        "url": "olympians.html#hades"
       }
     ],
     "sources": [
