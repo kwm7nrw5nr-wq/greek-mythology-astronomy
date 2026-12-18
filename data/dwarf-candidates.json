@@ -8,7 +8,7 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": null,
-      "orbitalPeriodDays": null,
+      "orbitalPeriodDays": 4604342,
       "discoveryYear": 2003
     },
     "description": {
@@ -59,7 +59,7 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": null,
-      "orbitalPeriodDays": null,
+      "orbitalPeriodDays": 201253,
       "discoveryYear": 2007
     },
     "description": {
@@ -120,7 +120,7 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": null,
-      "orbitalPeriodDays": null,
+      "orbitalPeriodDays": 104462,
       "discoveryYear": 2002
     },
     "description": {
@@ -180,7 +180,7 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": null,
-      "orbitalPeriodDays": null,
+      "orbitalPeriodDays": 89121,
       "discoveryYear": 2004
     },
     "description": {
@@ -235,7 +235,7 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": null,
-      "orbitalPeriodDays": null,
+      "orbitalPeriodDays": 98983,
       "discoveryYear": 2002
     },
     "description": {
@@ -290,7 +290,7 @@
     "physical": {
       "parentBody": "sun",
       "diameterKm": null,
-      "orbitalPeriodDays": null,
+      "orbitalPeriodDays": 100809,
       "discoveryYear": 2004
     },
     "description": {
