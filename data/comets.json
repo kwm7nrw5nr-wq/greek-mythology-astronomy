@@ -21,7 +21,7 @@
     "related": [
       {
         "label": "太陽",
-        "url": "stars.html"
+        "url": "stars.html#sun"
       },
       {
         "label": "行星",
@@ -63,7 +63,7 @@
     "related": [
       {
         "label": "太陽",
-        "url": "stars.html"
+        "url": "stars.html#sun"
       },
       {
         "label": "行星",
@@ -100,7 +100,7 @@
     "related": [
       {
         "label": "太陽",
-        "url": "stars.html"
+        "url": "stars.html#sun"
       },
       {
         "label": "行星",
@@ -137,7 +137,7 @@
     "related": [
       {
         "label": "太陽",
-        "url": "stars.html"
+        "url": "stars.html#sun"
       },
       {
         "label": "行星",
@@ -174,11 +174,15 @@
     "related": [
       {
         "label": "太陽",
-        "url": "stars.html"
+        "url": "stars.html#sun"
       },
       {
         "label": "行星",
         "url": "planets.html"
+      },
+      {
+        "label": "木星（撞擊事件）",
+        "url": "planets.html#jupiter"
       }
     ],
     "sources": [
@@ -211,7 +215,7 @@
     "related": [
       {
         "label": "太陽",
-        "url": "stars.html"
+        "url": "stars.html#sun"
       },
       {
         "label": "行星",

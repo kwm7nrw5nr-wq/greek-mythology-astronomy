@@ -34,6 +34,22 @@
       {
         "label": "恆星光譜百科：G 型與 V 級",
         "url": "stellar-spectra.html#type-g"
+      },
+      {
+        "label": "赫利俄斯（希臘太陽神）",
+        "url": "descendants.html#helios"
+      },
+      {
+        "label": "阿波羅（太陽意象）",
+        "url": "olympians.html#apollo"
+      },
+      {
+        "label": "彗星圖鑑",
+        "url": "comets.html"
+      },
+      {
+        "label": "矮行星圖鑑",
+        "url": "dwarf-planets.html"
       }
     ],
     "sources": [
@@ -76,6 +92,18 @@
       {
         "label": "恆星圖鑑",
         "url": "stars.html"
+      },
+      {
+        "label": "太陽（比較）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "南門二 A（同一恆星系）",
+        "url": "stars.html#alpha-centauri-a"
+      },
+      {
+        "label": "南門二 B（同一恆星系）",
+        "url": "stars.html#alpha-centauri-b"
       }
     ],
     "sources": [
@@ -128,6 +156,18 @@
       {
         "label": "恆星圖鑑",
         "url": "stars.html"
+      },
+      {
+        "label": "太陽（比較）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "比鄰星（同一恆星系）",
+        "url": "stars.html#proxima-centauri"
+      },
+      {
+        "label": "南門二 B（同一恆星系）",
+        "url": "stars.html#alpha-centauri-b"
       }
     ],
     "sources": [
@@ -174,6 +214,18 @@
       {
         "label": "恆星圖鑑",
         "url": "stars.html"
+      },
+      {
+        "label": "太陽（比較）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "比鄰星（同一恆星系）",
+        "url": "stars.html#proxima-centauri"
+      },
+      {
+        "label": "南門二 A（同一恆星系）",
+        "url": "stars.html#alpha-centauri-a"
       }
     ],
     "sources": [
@@ -220,6 +272,10 @@
       {
         "label": "恆星圖鑑",
         "url": "stars.html"
+      },
+      {
+        "label": "太陽（比較）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [

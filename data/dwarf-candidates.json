@@ -31,6 +31,10 @@
       {
         "label": "彗星圖鑑",
         "url": "comets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -78,6 +82,10 @@
       {
         "label": "正式矮行星",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -135,6 +143,14 @@
       {
         "label": "正式矮行星",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "賽德娜（同類候選天體）",
+        "url": "dwarf-candidates.html#sedna"
       }
     ],
     "sources": [
@@ -182,6 +198,14 @@
       {
         "label": "正式矮行星",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "賽德娜（同類候選天體）",
+        "url": "dwarf-candidates.html#sedna"
       }
     ],
     "sources": [
@@ -229,6 +253,14 @@
       {
         "label": "正式矮行星",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "賽德娜（同類候選天體）",
+        "url": "dwarf-candidates.html#sedna"
       }
     ],
     "sources": [
@@ -276,6 +308,14 @@
       {
         "label": "正式矮行星",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "賽德娜（同類候選天體）",
+        "url": "dwarf-candidates.html#sedna"
       }
     ],
     "sources": [

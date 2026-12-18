@@ -34,6 +34,10 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -79,6 +83,10 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -128,6 +136,10 @@
       {
         "label": "衛星：月球",
         "url": "satellites.html#moon"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -181,6 +193,10 @@
       {
         "label": "衛星：得摩斯",
         "url": "satellites.html#deimos"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -242,6 +258,10 @@
       {
         "label": "衛星：卡利斯托",
         "url": "satellites.html#callisto"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -323,6 +343,10 @@
       {
         "label": "衛星：狄俄涅",
         "url": "satellites.html#dione"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -376,6 +400,10 @@
       {
         "label": "衛星：泰坦妮亞",
         "url": "satellites.html#titania"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [
@@ -429,6 +457,10 @@
       {
         "label": "衛星：普羅透斯",
         "url": "satellites.html#proteus"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
       }
     ],
     "sources": [

@@ -30,6 +30,18 @@
       {
         "label": "天然衛星",
         "url": "satellites.html"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "矮行星候選天體",
+        "url": "dwarf-candidates.html"
+      },
+      {
+        "label": "得墨忒耳（神話對應）",
+        "url": "olympians.html#demeter"
       }
     ],
     "sources": [
@@ -91,6 +103,18 @@
       {
         "label": "衛星：許德拉",
         "url": "satellites.html#hydra"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "矮行星候選天體",
+        "url": "dwarf-candidates.html"
+      },
+      {
+        "label": "哈得斯（神話對應）",
+        "url": "olympians.html#hades"
       }
     ],
     "sources": [
@@ -140,6 +164,14 @@
       {
         "label": "衛星：娜瑪卡",
         "url": "satellites.html#namaka"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "矮行星候選天體",
+        "url": "dwarf-candidates.html"
       }
     ],
     "sources": [
@@ -185,6 +217,14 @@
       {
         "label": "衛星：MK 2",
         "url": "satellites.html#mk2"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "矮行星候選天體",
+        "url": "dwarf-candidates.html"
       }
     ],
     "sources": [
@@ -230,6 +270,18 @@
       {
         "label": "衛星：狄斯諾米亞",
         "url": "satellites.html#dysnomia"
+      },
+      {
+        "label": "太陽（太陽系中心）",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "矮行星候選天體",
+        "url": "dwarf-candidates.html"
+      },
+      {
+        "label": "厄里斯相關：黑夜女神倪克斯",
+        "url": "primordial.html#nyx"
       }
     ],
     "sources": [
