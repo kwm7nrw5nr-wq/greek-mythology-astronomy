@@ -1,0 +1,352 @@
+[
+  {
+    "id": "local-group",
+    "name": "本星系群",
+    "englishName": "Local Group",
+    "designation": "橫跨約 1,000 萬光年",
+    "category": "structures",
+    "physical": {
+      "kind": "星系群",
+      "scale": "橫跨約 1,000 萬光年"
+    },
+    "description": {
+      "science": "銀河系、仙女座星系和三角座星系與眾多矮星系共同組成本星系群。拉遠視角，才能看清這些鄰居之間的空間。",
+      "mythology": "「本」以我們所在的銀河系為出發點。群內還能分辨出環繞主要星系的衛星星系。"
+    },
+    "related": [
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "三角座星系",
+        "url": "galaxies.html#m33"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      },
+      {
+        "label": "本地空洞",
+        "url": "structures.html#local-void"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Our Place in the Universe",
+        "publisher": "assets.science.NASA",
+        "url": "https://assets.science.nasa.gov/content/dam/science/astro/programs/exep/resources/presentations/files/CitiBank4_URS.pdf#page=68"
+      },
+      {
+        "title": "Messier 31 (The Andromeda Galaxy)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/"
+      },
+      {
+        "title": "Messier 33 (The Triangulum Galaxy)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    },
+    "aliases": [
+      "本銀河群"
+    ]
+  },
+  {
+    "id": "virgo",
+    "name": "室女座星系團",
+    "englishName": "Virgo Cluster",
+    "designation": "核心距離約 5,400 萬光年",
+    "category": "structures",
+    "physical": {
+      "kind": "星系團",
+      "scale": "核心距離約 5,400 萬光年"
+    },
+    "description": {
+      "science": "成員多達上千座星系，星系之間充滿高溫稀薄氣體。巨大的橢圓星系 M87 位於核心區。",
+      "mythology": "名稱指向室女座一帶。同樣位於室女座方向的角宿一，卻只是銀河系內的一顆近星。"
+    },
+    "related": [
+      {
+        "label": "室女座 A",
+        "url": "galaxies.html#m87"
+      },
+      {
+        "label": "角宿一",
+        "url": "stars.html#spica"
+      },
+      {
+        "label": "本星系群",
+        "url": "structures.html#local-group"
+      },
+      {
+        "label": "拉尼亞凱亞超星系團",
+        "url": "structures.html#laniakea"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 87",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    }
+  },
+  {
+    "id": "laniakea",
+    "name": "拉尼亞凱亞超星系團",
+    "englishName": "Laniakea",
+    "designation": "橫跨約 5 億光年",
+    "category": "structures",
+    "physical": {
+      "kind": "超星系團",
+      "scale": "橫跨約 5 億光年"
+    },
+    "description": {
+      "science": "研究者從星系運動中扣除宇宙膨脹的效應，依剩下的流向劃分區域。銀河系位在這片流域的一側，邊界會隨觀測與模型調整。",
+      "mythology": "夏威夷語名稱意為遼闊的天空。圖中的金色曲線用來表示匯流的概念，並非一層可見的外殼。"
+    },
+    "related": [
+      {
+        "label": "巨引源",
+        "url": "structures.html#great-attractor"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      },
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "本地空洞",
+        "url": "structures.html#local-void"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Laniakea supercluster of galaxies",
+        "publisher": "nature.com",
+        "url": "https://www.nature.com/articles/nature13674"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    }
+  },
+  {
+    "id": "great-attractor",
+    "name": "巨引源",
+    "englishName": "Great Attractor",
+    "designation": "約數億光年尺度的流場",
+    "category": "structures",
+    "physical": {
+      "kind": "質量集中區",
+      "scale": "約數億光年尺度的流場"
+    },
+    "description": {
+      "science": "附近星系的運動顯示，矩尺座星系團一帶有大量物質。銀河系盤面遮住部分視線，讓這個方向的觀測特別困難。",
+      "mythology": "「巨引源」形容從星系運動推知的重力吸引效應，相關質量分布在廣大區域內。"
+    },
+    "related": [
+      {
+        "label": "拉尼亞凱亞超星系團",
+        "url": "structures.html#laniakea"
+      },
+      {
+        "label": "本地空洞",
+        "url": "structures.html#local-void"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble Focuses on \"the Great Attractor\"",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-focuses-on-the-great-attractor/"
+      },
+      {
+        "title": "The Laniakea supercluster of galaxies",
+        "publisher": "nature.com",
+        "url": "https://www.nature.com/articles/nature13674"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    }
+  },
+  {
+    "id": "local-void",
+    "name": "本地空洞",
+    "englishName": "Local Void",
+    "designation": "緊鄰本星系群",
+    "category": "structures",
+    "physical": {
+      "kind": "宇宙空洞",
+      "scale": "緊鄰本星系群"
+    },
+    "description": {
+      "science": "銀河系附近有一大片星系稀少的空間。觀測星系向外的相對運動，可以推測這片區域的形狀。",
+      "mythology": "宇宙學中的空洞指物質密度低於平均的區域，裡面仍可能有星系。"
+    },
+    "related": [
+      {
+        "label": "本星系群",
+        "url": "structures.html#local-group"
+      },
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "巨引源",
+        "url": "structures.html#great-attractor"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cosmicflows-3: Cosmography of the Local Void",
+        "publisher": "iopscience.iop.org",
+        "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ab2597"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    },
+    "aliases": [
+      "本地空洞",
+      "本空洞"
+    ]
+  },
+  {
+    "id": "sloan-wall",
+    "name": "史隆長城",
+    "englishName": "Sloan Great Wall",
+    "designation": "延伸約 13.7 億光年",
+    "category": "structures",
+    "physical": {
+      "kind": "星系長城",
+      "scale": "延伸約 13.7 億光年"
+    },
+    "description": {
+      "science": "把大量星系的天空方向和紅移放進三維地圖，會浮現一道延伸極遠的密集區。採用不同的密度標準，量出的長度也會改變。",
+      "mythology": "得名自史隆數位巡天計畫。長城描述它在星系分布圖上的形狀，各部分仍可分別演化。"
+    },
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "拉尼亞凱亞超星系團",
+        "url": "structures.html#laniakea"
+      }
+    ],
+    "sources": [
+      {
+        "title": "A Map of the Universe",
+        "publisher": "arxiv.org",
+        "url": "https://arxiv.org/abs/astro-ph/0310571"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    },
+    "aliases": [
+      "斯隆長城"
+    ]
+  },
+  {
+    "id": "cosmic-web",
+    "name": "宇宙網",
+    "englishName": "Cosmic Web",
+    "designation": "跨越多個尺度",
+    "category": "structures",
+    "physical": {
+      "kind": "大尺度結構",
+      "scale": "跨越多個尺度"
+    },
+    "description": {
+      "science": "星系團常聚集在物質絲狀結構交會的地方，絲與片之間則有廣大的空洞。地圖用演算法示意這種分布，無法對應每一座真實星系。",
+      "mythology": "網的比喻把星系團看成節點，把物質密集的長條區域看成絲線。"
+    },
+    "related": [
+      {
+        "label": "史隆長城",
+        "url": "structures.html#sloan-wall"
+      },
+      {
+        "label": "本地空洞",
+        "url": "structures.html#local-void"
+      },
+      {
+        "label": "拉尼亞凱亞超星系團",
+        "url": "structures.html#laniakea"
+      },
+      {
+        "label": "可觀測宇宙",
+        "url": "structures.html#observable"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mapping the Cosmic Web",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-highlights/mapping-the-cosmic-web/"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    }
+  },
+  {
+    "id": "observable",
+    "name": "可觀測宇宙",
+    "englishName": "Observable Universe",
+    "designation": "今日共動直徑約 930 億光年",
+    "category": "structures",
+    "physical": {
+      "kind": "觀測範圍",
+      "scale": "今日共動直徑約 930 億光年"
+    },
+    "description": {
+      "science": "在標準宇宙學模型下，今天的共動半徑約為 465 億光年。光在途中傳播時空間也在膨脹，因此這個距離不能直接當成宇宙年齡。",
+      "mythology": "圖中的圓周標出以觀測者為中心的粒子視界。換一個觀測位置，可觀測的範圍也會隨之改變。"
+    },
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "史隆長城",
+        "url": "structures.html#sloan-wall"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cosmic Evolution",
+        "publisher": "fire.biol.wwu.edu",
+        "url": "https://fire.biol.wwu.edu/alles/Cosmic_Evolution.pdf#page=11"
+      },
+      {
+        "title": "Mapping the Cosmic Web",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-highlights/mapping-the-cosmic-web/"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    }
+  }
+]

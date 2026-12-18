@@ -1,0 +1,301 @@
+[
+  {
+    "id": "m45",
+    "name": "昴星團",
+    "englishName": "Pleiades",
+    "designation": "M45",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "金牛座的一群年輕恆星。肉眼看似幾顆靠得很近的亮星，長時間曝光還能拍到散射藍光的塵埃。",
+      "mythology": "希臘神話將她們描繪成阿特拉斯與普勒俄涅的七個女兒，因而也叫七姊妹星團。"
+    },
+    "related": [
+      {
+        "label": "畢星團",
+        "url": "clusters.html#hyades"
+      },
+      {
+        "label": "畢宿五",
+        "url": "stars.html#aldebaran"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 45 (The Pleiades)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/"
+      }
+    ],
+    "sky": [
+      56.75,
+      24.117,
+      445.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=56.75&dec=24.117&fov=3.8&format=jpg",
+      "alt": "昴星團所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=56.75&dec=24.117&fov=3.8&format=jpg"
+    },
+    "aliases": [
+      "七姊妹星團",
+      "昴宿星團"
+    ]
+  },
+  {
+    "id": "hyades",
+    "name": "畢星團",
+    "englishName": "Hyades",
+    "designation": "Melotte 25",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "最靠近太陽系的疏散星團之一。沿著金牛座的 V 字可以找到它，醒目的畢宿五卻是更近的前景星。",
+      "mythology": "希臘故事中，畢星團的姊妹常與降雨相連，也被視為昴星團姊妹的親族。"
+    },
+    "related": [
+      {
+        "label": "畢宿五",
+        "url": "stars.html#aldebaran"
+      },
+      {
+        "label": "昴星團",
+        "url": "clusters.html#m45"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The core of the Hyades star cluster",
+        "publisher": "ESA",
+        "url": "https://www.esa.int/media/the-core-of-the-hyades-star-cluster"
+      }
+    ],
+    "sky": [
+      66.75,
+      15.87,
+      153.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=66.75&dec=15.87&fov=10.0&format=jpg",
+      "alt": "畢星團所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=66.75&dec=15.87&fov=10.0&format=jpg"
+    }
+  },
+  {
+    "id": "m13",
+    "name": "武仙座大星團",
+    "englishName": "Hercules Cluster",
+    "designation": "M13",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "大量年老的恆星受重力束縛，越靠近核心越密集。從地球看去，中心像一團幾乎分不開的光。",
+      "mythology": "武仙座以完成十二項功績的英雄赫拉克勒斯命名。這個星團在他的身體附近。"
+    },
+    "related": [
+      {
+        "label": "巨蛇座球狀星團",
+        "url": "clusters.html#m5"
+      },
+      {
+        "label": "人馬座球狀星團",
+        "url": "clusters.html#m22"
+      },
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "宙斯",
+        "url": "olympians.html#zeus"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html#hercules"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 13 (The Hercules Cluster)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/"
+      }
+    ],
+    "sky": [
+      250.423,
+      36.461,
+      25000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=250.423&dec=36.461&fov=0.6&format=jpg",
+      "alt": "武仙座大星團所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=250.423&dec=36.461&fov=0.6&format=jpg"
+    }
+  },
+  {
+    "id": "m44",
+    "name": "蜂巢星團",
+    "englishName": "Beehive Cluster",
+    "designation": "M44",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "巨蟹座內的疏散星團。肉眼在暗空中能看見模糊的亮斑，雙筒望遠鏡則能將亮斑分成許多星點。",
+      "mythology": "又稱鬼星團。拉丁名稱 Praesepe 指飼槽，附近兩顆星則被想成兩頭小驢。"
+    },
+    "related": [
+      {
+        "label": "昴星團",
+        "url": "clusters.html#m45"
+      },
+      {
+        "label": "畢星團",
+        "url": "clusters.html#hyades"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 44",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-44/"
+      }
+    ],
+    "sky": [
+      130.1,
+      19.67,
+      600.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=130.1&dec=19.67&fov=2.9&format=jpg",
+      "alt": "蜂巢星團所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=130.1&dec=19.67&fov=2.9&format=jpg"
+    },
+    "aliases": [
+      "鬼星團"
+    ]
+  },
+  {
+    "id": "m22",
+    "name": "人馬座球狀星團",
+    "englishName": "Sagittarius Cluster",
+    "designation": "M22",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "在人馬座朝向銀河中心的天區，這個球狀星團距離我們比 M13 近，在天空中也顯得相當醒目。",
+      "mythology": "人馬座常畫成拉弓的射手。M22 的編號則出自梅西耶編製的星表。"
+    },
+    "related": [
+      {
+        "label": "武仙座大星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "礁湖星雲",
+        "url": "nebulae.html#m8"
+      },
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 22",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-22/"
+      }
+    ],
+    "sky": [
+      279.1,
+      -23.905,
+      10000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=279.1&dec=-23.905&fov=0.85&format=jpg",
+      "alt": "人馬座球狀星團所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=279.1&dec=-23.905&fov=0.85&format=jpg"
+    }
+  },
+  {
+    "id": "m5",
+    "name": "巨蛇座球狀星團",
+    "englishName": "Messier 5",
+    "designation": "M5",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "球狀星團裡的恆星能讓我們比較不同的演化階段。M5 也住著許多亮度會規律改變的變星。",
+      "mythology": "巨蛇座是蛇夫手中那條蛇，星座分成蛇頭和蛇尾兩區。M5 位於蛇頭一側。"
+    },
+    "related": [
+      {
+        "label": "武仙座大星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "人馬座球狀星團",
+        "url": "clusters.html#m22"
+      },
+      {
+        "label": "鷹星雲",
+        "url": "nebulae.html#m16"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 5",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-5/"
+      }
+    ],
+    "sky": [
+      229.638,
+      2.081,
+      25000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=229.638&dec=2.081&fov=0.6&format=jpg",
+      "alt": "巨蛇座球狀星團所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=229.638&dec=2.081&fov=0.6&format=jpg"
+    }
+  }
+]

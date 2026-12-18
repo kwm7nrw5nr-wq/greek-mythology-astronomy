@@ -1,0 +1,428 @@
+[
+  {
+    "id": "milky-way",
+    "name": "銀河系",
+    "englishName": "Milky Way",
+    "designation": "銀河中心",
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "description": {
+      "science": "太陽位在銀河系圓盤內，距中心約 2.6 萬光年。夜空的銀白光帶，是我們沿著圓盤望向大量恆星時看到的景象。",
+      "mythology": "希臘傳說把這條光帶與赫拉的乳汁相連。東亞的牛郎織女故事則把它看成天上的河流。"
+    },
+    "related": [
+      {
+        "label": "太陽",
+        "url": "stars.html#sun"
+      },
+      {
+        "label": "赫拉",
+        "url": "olympians.html#hera"
+      },
+      {
+        "label": "織女星",
+        "url": "stars.html#vega"
+      },
+      {
+        "label": "牛郎星",
+        "url": "stars.html#altair"
+      },
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "本星系群",
+        "url": "structures.html#local-group"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Compass/Scale Annotated Image of the Center of the Milky Way",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/asset/hubble/compassscale-annotated-image-of-the-center-of-the-milky-way/"
+      },
+      {
+        "title": "Solar System: Facts",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+      }
+    ],
+    "sky": [
+      266.405,
+      -28.936,
+      26000.0
+    ],
+    "image": {
+      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+    }
+  },
+  {
+    "id": "m31",
+    "name": "仙女座星系",
+    "englishName": "Andromeda Galaxy",
+    "designation": "M31",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "從黑暗的郊外望去，它像一片細長的微光。我們看到的是約 250 萬年前出發的星光。",
+      "mythology": "仙女座以被珀耳修斯救下的安德洛墨達命名，星系沿用了所在星座的名字。"
+    },
+    "related": [
+      {
+        "label": "三角座星系",
+        "url": "galaxies.html#m33"
+      },
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "本星系群",
+        "url": "structures.html#local-group"
+      },
+      {
+        "label": "波塞頓",
+        "url": "olympians.html#poseidon"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html#andromeda"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 31 (The Andromeda Galaxy)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/"
+      }
+    ],
+    "sky": [
+      10.685,
+      41.269,
+      2500000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=10.685&dec=41.269&fov=4.6&format=jpg",
+      "alt": "仙女座星系所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=10.685&dec=41.269&fov=4.6&format=jpg"
+    }
+  },
+  {
+    "id": "m33",
+    "name": "三角座星系",
+    "englishName": "Triangulum Galaxy",
+    "designation": "M33",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "本星系群中的螺旋星系。它的旋臂散布著明亮的恆星形成區，其中規模很大的區域叫 NGC 604。",
+      "mythology": "三角座因三顆亮星構成的三角形而得名。從天空看，這個星系靠近仙女座星系。"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "本星系群",
+        "url": "structures.html#local-group"
+      },
+      {
+        "label": "獵戶座大星雲",
+        "url": "nebulae.html#m42"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 33 (The Triangulum Galaxy)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/"
+      }
+    ],
+    "sky": [
+      23.462,
+      30.66,
+      3000000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=23.462&dec=30.66&fov=1.9&format=jpg",
+      "alt": "三角座星系所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=23.462&dec=30.66&fov=1.9&format=jpg"
+    }
+  },
+  {
+    "id": "lmc",
+    "name": "大麥哲倫星雲",
+    "englishName": "Large Magellanic Cloud",
+    "designation": "LMC",
+    "category": "galaxies",
+    "physical": {
+      "kind": "不規則矮星系"
+    },
+    "description": {
+      "science": "銀河系的衛星星系，內部有大量新生恆星。著名的蜘蛛星雲與超新星 1987A 都在這裡。",
+      "mythology": "保留了南方天空中「雲」的傳統稱呼，現代分類則把整個天體歸為星系。"
+    },
+    "related": [
+      {
+        "label": "小麥哲倫星雲",
+        "url": "galaxies.html#smc"
+      },
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "本星系群",
+        "url": "structures.html#local-group"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Universe glossary",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/universe/glossary/"
+      },
+      {
+        "title": "The Galaxy Next Door",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/earth/earth-observatory/the-galaxy-next-door/"
+      }
+    ],
+    "sky": [
+      80.89,
+      -69.756,
+      163000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=80.89&dec=-69.756&fov=14.0&format=jpg",
+      "alt": "大麥哲倫星雲所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=80.89&dec=-69.756&fov=14.0&format=jpg"
+    }
+  },
+  {
+    "id": "smc",
+    "name": "小麥哲倫星雲",
+    "englishName": "Small Magellanic Cloud",
+    "designation": "SMC",
+    "category": "galaxies",
+    "physical": {
+      "kind": "不規則矮星系"
+    },
+    "description": {
+      "science": "這座矮星系與大麥哲倫星雲、銀河系彼此產生重力作用。研究其中的造父變星，曾幫助天文學家建立測距方法。",
+      "mythology": "大小兩片「雲」早已為南半球居民所知，後來在歐洲航海傳統中冠上麥哲倫的名字。"
+    },
+    "related": [
+      {
+        "label": "大麥哲倫星雲",
+        "url": "galaxies.html#lmc"
+      },
+      {
+        "label": "北極星",
+        "url": "stars.html#polaris"
+      },
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Universe glossary",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/universe/glossary/"
+      }
+    ],
+    "sky": [
+      13.187,
+      -72.829,
+      206000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=13.187&dec=-72.829&fov=8.0&format=jpg",
+      "alt": "小麥哲倫星雲所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=13.187&dec=-72.829&fov=8.0&format=jpg"
+    }
+  },
+  {
+    "id": "m51",
+    "name": "渦狀星系",
+    "englishName": "Whirlpool Galaxy",
+    "designation": "M51",
+    "category": "galaxies",
+    "physical": {
+      "kind": "交互作用星系"
+    },
+    "description": {
+      "science": "我們接近正面看見這座螺旋星系。兩條突出的旋臂伸向外側，附近的小伴星系也在改變它的結構。",
+      "mythology": "名稱來自水流漩渦般的旋臂。它位在獵犬座方向，靠近北斗七星的斗柄。"
+    },
+    "related": [
+      {
+        "label": "草帽星系",
+        "url": "galaxies.html#m104"
+      },
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 51 (The Whirlpool Galaxy)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/"
+      }
+    ],
+    "sky": [
+      202.47,
+      47.195,
+      31000000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=202.47&dec=47.195&fov=0.42&format=jpg",
+      "alt": "渦狀星系所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=202.47&dec=47.195&fov=0.42&format=jpg"
+    },
+    "aliases": [
+      "渦旋星系"
+    ]
+  },
+  {
+    "id": "m87",
+    "name": "室女座 A",
+    "englishName": "Messier 87",
+    "designation": "M87",
+    "category": "galaxies",
+    "physical": {
+      "kind": "巨橢圓星系"
+    },
+    "description": {
+      "science": "位於室女座星系團核心附近。中央超大質量黑洞周圍有高速噴流，事件視界望遠鏡首次公布的黑洞影像就來自這裡。",
+      "mythology": "室女座 A 是電波源名稱，M87 是可見光星表的編號。兩者指向同一座星系。"
+    },
+    "related": [
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      },
+      {
+        "label": "角宿一",
+        "url": "stars.html#spica"
+      },
+      {
+        "label": "草帽星系",
+        "url": "galaxies.html#m104"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 87",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/"
+      }
+    ],
+    "sky": [
+      187.706,
+      12.391,
+      54000000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.706&dec=12.391&fov=0.45&format=jpg",
+      "alt": "室女座 A所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.706&dec=12.391&fov=0.45&format=jpg"
+    },
+    "aliases": [
+      "M87*",
+      "室女座A星系"
+    ]
+  },
+  {
+    "id": "m104",
+    "name": "草帽星系",
+    "englishName": "Sombrero Galaxy",
+    "designation": "M104",
+    "category": "galaxies",
+    "physical": {
+      "kind": "透鏡狀外觀的星系"
+    },
+    "description": {
+      "science": "這座星系有突出的明亮核球。接近側看的角度讓圓盤上的塵埃帶在前方劃出一道深色弧線。",
+      "mythology": "Sombrero 指寬邊帽，明亮的中央隆起和扁平圓盤正好像帽頂和帽沿。"
+    },
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "label": "室女座 A",
+        "url": "galaxies.html#m87"
+      },
+      {
+        "label": "角宿一",
+        "url": "stars.html#spica"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 104 (The Sombrero Galaxy)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/"
+      }
+    ],
+    "sky": [
+      189.998,
+      -11.623,
+      28000000.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.998&dec=-11.623&fov=0.3&format=jpg",
+      "alt": "草帽星系所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.998&dec=-11.623&fov=0.3&format=jpg"
+    }
+  }
+]

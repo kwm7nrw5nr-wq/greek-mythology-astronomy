@@ -6,7 +6,8 @@
     "designation": "1P/Halley",
     "category": "comet",
     "physical": {
-      "parentBody": "sun"
+      "parentBody": "sun",
+      "orbitalPeriodDays": 27759.0
     },
     "description": {
       "science": "約每 76 年返回內太陽系的著名週期彗星，曾被多個太空探測器近距離觀測。",
@@ -38,6 +39,11 @@
         "publisher": "NASA/JPL via SolarViews",
         "title": "Ion Tail - Halley's Comet (March 5, 1986)",
         "url": "https://solarviews.com/cap/comet/haltail.htm"
+      },
+      {
+        "title": "1P/Halley",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/solar-system/comets/1p-halley/"
       }
     ]
   },
@@ -48,7 +54,8 @@
     "designation": "C/1995 O1",
     "category": "comet",
     "physical": {
-      "parentBody": "sun"
+      "parentBody": "sun",
+      "orbitalPeriodDays": 925543.5
     },
     "description": {
       "science": "1997 年的著名明亮彗星，塵埃尾與離子尾在天空中格外醒目。",
@@ -75,6 +82,11 @@
         "publisher": "NASA",
         "title": "Comets",
         "url": "https://science.nasa.gov/solar-system/comets/"
+      },
+      {
+        "title": "C/1995 O1 (Hale-Bopp)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/solar-system/comets/c-1995-o1-hale-bopp/"
       }
     ]
   },
@@ -85,7 +97,8 @@
     "designation": "67P",
     "category": "comet",
     "physical": {
-      "parentBody": "sun"
+      "parentBody": "sun",
+      "orbitalPeriodDays": 2355.8625
     },
     "description": {
       "science": "ESA 羅塞塔號近距離探測的雙葉形彗核，菲萊登陸器曾在其表面著陸。",
@@ -112,6 +125,11 @@
         "publisher": "NASA",
         "title": "Comets",
         "url": "https://science.nasa.gov/solar-system/comets/"
+      },
+      {
+        "title": "APOD: 2015 August 15 - Perihelion Approaches",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/image-article/apod-2015-august-15-perihelion-approaches/"
       }
     ]
   },
@@ -122,7 +140,8 @@
     "designation": "C/2020 F3",
     "category": "comet",
     "physical": {
-      "parentBody": "sun"
+      "parentBody": "sun",
+      "orbitalPeriodDays": 2483700.0
     },
     "description": {
       "science": "2020 年曾在夜空中展現明亮彗髮與長彗尾。",
@@ -149,6 +168,11 @@
         "publisher": "NASA",
         "title": "Comets",
         "url": "https://science.nasa.gov/solar-system/comets/"
+      },
+      {
+        "title": "Comet NEOWISE Brightens the Night",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/earth/earth-observatory/comet-neowise-brightens-the-night-146996/"
       }
     ]
   },
@@ -159,7 +183,9 @@
     "designation": "D/1993 F2",
     "category": "comet",
     "physical": {
-      "parentBody": "sun"
+      "parentBody": "木星（撞擊前）",
+      "periodLabel": "目前公轉週期",
+      "periodText": "不適用，已於 1994 年撞擊木星"
     },
     "description": {
       "science": "1992 年接近木星時受潮汐力撕裂，主要碎片於 1994 年 7 月陸續撞入木星；這顆彗星已消失，不再是獨立存在的天體。",
@@ -190,6 +216,11 @@
         "publisher": "NASA",
         "title": "Comets",
         "url": "https://science.nasa.gov/solar-system/comets/"
+      },
+      {
+        "title": "Comet Shoemaker-Levy 9 (NSSDCA)",
+        "publisher": "nssdc.gsfc.NASA",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/comet.html"
       }
     ]
   },
@@ -200,7 +231,8 @@
     "designation": "2P/Encke",
     "category": "comet",
     "physical": {
-      "parentBody": "sun"
+      "parentBody": "sun",
+      "orbitalPeriodDays": 1205.325
     },
     "description": {
       "science": "公轉週期約 3.3 年，是著名的短週期彗星。",
@@ -227,6 +259,11 @@
         "publisher": "NASA",
         "title": "Comets",
         "url": "https://science.nasa.gov/solar-system/comets/"
+      },
+      {
+        "title": "Comet Fact Sheet",
+        "publisher": "nssdc.gsfc.NASA",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/cometfact.html"
       }
     ]
   }

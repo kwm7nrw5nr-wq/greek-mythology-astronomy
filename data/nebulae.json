@@ -1,0 +1,499 @@
+[
+  {
+    "id": "m42",
+    "name": "獵戶座大星雲",
+    "englishName": "Orion Nebula",
+    "designation": "M42",
+    "category": "nebulae",
+    "physical": {
+      "kind": "發射星雲"
+    },
+    "description": {
+      "science": "獵戶腰帶下方有一片肉眼可見的朦朧亮斑。中心年輕的大質量恆星發出紫外線，使周圍的氣體發光。",
+      "mythology": "希臘傳說中的獵人俄里翁佩著一把劍，這座恆星育嬰室正好落在劍的位置。"
+    },
+    "related": [
+      {
+        "label": "參宿四",
+        "url": "stars.html#betelgeuse"
+      },
+      {
+        "label": "參宿七",
+        "url": "stars.html#rigel"
+      },
+      {
+        "label": "馬頭星雲",
+        "url": "nebulae.html#horsehead"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 42 (The Orion Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/"
+      }
+    ],
+    "sky": [
+      83.822,
+      -5.391,
+      1500.0
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/orion-nebula-xlarge_web-jpg.webp?w=800",
+      "alt": "獵戶座大星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=83.822&dec=-5.391&fov=1.9&format=jpg"
+    }
+  },
+  {
+    "id": "m16",
+    "name": "鷹星雲",
+    "englishName": "Eagle Nebula",
+    "designation": "M16",
+    "category": "nebulae",
+    "physical": {
+      "kind": "恆星形成區"
+    },
+    "description": {
+      "science": "著名的「創生之柱」就在這裡。緻密氣體與塵埃保護柱內正在形成的恆星，外層則受強烈輻射侵蝕。",
+      "mythology": "鷹的名稱取自雲氣輪廓。它位在巨蛇座方向，和牛郎星所在的天鷹座分屬不同天區。"
+    },
+    "related": [
+      {
+        "label": "天鵝星雲",
+        "url": "nebulae.html#m17"
+      },
+      {
+        "label": "礁湖星雲",
+        "url": "nebulae.html#m8"
+      },
+      {
+        "label": "牛郎星",
+        "url": "stars.html#altair"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 16 (The Eagle Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/"
+      }
+    ],
+    "sky": [
+      274.7,
+      -13.81,
+      7000.0
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/hubble_birthofstars_0-jpg.webp?w=800",
+      "alt": "鷹星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · NASA, ESA and the Hubble Heritage Team (STScI/AURA)（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=274.7&dec=-13.81&fov=1.1&format=jpg"
+    },
+    "aliases": [
+      "創生之柱",
+      "Pillars of Creation"
+    ]
+  },
+  {
+    "id": "m1",
+    "name": "蟹狀星雲",
+    "englishName": "Crab Nebula",
+    "designation": "M1",
+    "category": "nebulae",
+    "physical": {
+      "kind": "超新星遺跡"
+    },
+    "description": {
+      "science": "西元 1054 年天空中出現一顆「客星」。今天在同一方向能看到爆炸拋出的氣體絲，中央的脈衝星仍在快速旋轉。",
+      "mythology": "十九世紀的觀測素描讓人聯想到螃蟹。它位於金牛座，與巨蟹座無關。"
+    },
+    "related": [
+      {
+        "label": "畢宿五",
+        "url": "stars.html#aldebaran"
+      },
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 1 (The Crab Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/"
+      }
+    ],
+    "sky": [
+      83.633,
+      22.014,
+      6500.0
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/crab-nebula-mosaic-jpg.webp?w=800",
+      "alt": "蟹狀星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · NASA, ESA, J. Hester and A. Loll (Arizona State University)（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=83.633&dec=22.014&fov=0.23&format=jpg"
+    }
+  },
+  {
+    "id": "horsehead",
+    "name": "馬頭星雲",
+    "englishName": "Horsehead Nebula",
+    "designation": "Barnard 33",
+    "category": "nebulae",
+    "physical": {
+      "kind": "暗星雲"
+    },
+    "description": {
+      "science": "前景的冷塵埃遮住後方星雲的光，於是獵戶腰帶附近出現一道暗色剪影。換成紅外線觀測，能看見更多藏在塵埃後方的星。",
+      "mythology": "馬頭來自地球視角下的輪廓。星表中的 Barnard 紀念編錄這片暗雲的天文學家巴納德。"
+    },
+    "related": [
+      {
+        "label": "獵戶座大星雲",
+        "url": "nebulae.html#m42"
+      },
+      {
+        "label": "參宿四",
+        "url": "stars.html#betelgeuse"
+      },
+      {
+        "label": "巴納德星",
+        "url": "stars.html#barnards-star"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Horsehead Nebula",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/image-article/apod-2025-december-10-the-horsehead-nebula/"
+      }
+    ],
+    "sky": [
+      85.245,
+      -2.458,
+      1400.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=85.245&dec=-2.458&fov=0.65&format=jpg",
+      "alt": "馬頭星雲所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=85.245&dec=-2.458&fov=0.65&format=jpg"
+    }
+  },
+  {
+    "id": "m57",
+    "name": "環狀星雲",
+    "englishName": "Ring Nebula",
+    "designation": "M57",
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "description": {
+      "science": "一顆暮年的恆星拋出外層，留下的高溫核心照亮周圍氣體。沿著中空結構的軸向望去，就看見一圈亮環。",
+      "mythology": "「行星狀」源自早期望遠鏡下的小圓盤外觀。這類星雲記錄的是恆星晚年的變化。"
+    },
+    "related": [
+      {
+        "label": "織女星",
+        "url": "stars.html#vega"
+      },
+      {
+        "label": "啞鈴星雲",
+        "url": "nebulae.html#m27"
+      },
+      {
+        "label": "小啞鈴星雲",
+        "url": "nebulae.html#m76"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 57 (The Ring Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/"
+      }
+    ],
+    "sky": [
+      283.396,
+      33.029,
+      2000.0
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/ring-nebula-full_jpg-jpg.webp?w=800",
+      "alt": "環狀星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=283.396&dec=33.029&fov=0.085&format=jpg"
+    }
+  },
+  {
+    "id": "m8",
+    "name": "礁湖星雲",
+    "englishName": "Lagoon Nebula",
+    "designation": "M8",
+    "category": "nebulae",
+    "physical": {
+      "kind": "發射星雲"
+    },
+    "description": {
+      "science": "人馬座方向的恆星形成區，明亮的氫氣雲中穿插著黑暗的塵埃帶，也能看到剛誕生的星團。",
+      "mythology": "切開亮雲的暗帶像一道水道，因而有了礁湖的稱呼。"
+    },
+    "related": [
+      {
+        "label": "三裂星雲",
+        "url": "nebulae.html#m20"
+      },
+      {
+        "label": "鷹星雲",
+        "url": "nebulae.html#m16"
+      },
+      {
+        "label": "人馬座球狀星團",
+        "url": "clusters.html#m22"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 8 (The Lagoon Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-8/"
+      }
+    ],
+    "sky": [
+      270.92,
+      -24.38,
+      5200.0
+    ],
+    "image": {
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/emission/Hubble_M8_ACS_1_flat_FINAL.jpg?w=800",
+      "alt": "礁湖星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · NASA, ESA, M. Mutchler (Space Telescope Science Institute); Processing: Gladys Kober (NASA/Catholic University of America)（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-8/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=270.92&dec=-24.38&fov=1.9&format=jpg"
+    }
+  },
+  {
+    "id": "m20",
+    "name": "三裂星雲",
+    "englishName": "Trifid Nebula",
+    "designation": "M20",
+    "category": "nebulae",
+    "physical": {
+      "kind": "發射與反射星雲"
+    },
+    "description": {
+      "science": "發光氣體、散射星光的塵埃和遮光暗帶出現在同一天區。天文影像中常能同時看到紅、藍與暗色區域。",
+      "mythology": "Trifid 意指裂成三瓣，形容暗帶將明亮部分分開的模樣。"
+    },
+    "related": [
+      {
+        "label": "礁湖星雲",
+        "url": "nebulae.html#m8"
+      },
+      {
+        "label": "馬頭星雲",
+        "url": "nebulae.html#horsehead"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 20 (The Trifid Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/"
+      }
+    ],
+    "sky": [
+      270.66,
+      -23.03,
+      5000.0
+    ],
+    "image": {
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/04/STScI-01KM5VPG2R1WX1SY7ASDJ9JEV5.jpg?w=800",
+      "alt": "三裂星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · Image: NASA, ESA, STScI; Image Processing: Joseph DePasquale (STScI)（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=270.66&dec=-23.03&fov=0.8&format=jpg"
+    }
+  },
+  {
+    "id": "m17",
+    "name": "天鵝星雲",
+    "englishName": "Omega Nebula",
+    "designation": "M17",
+    "category": "nebulae",
+    "physical": {
+      "kind": "發射星雲"
+    },
+    "description": {
+      "science": "藏在塵埃中的年輕恆星照亮周圍氣體。強烈的恆星風與輻射逐漸改變雲氣邊緣的形狀。",
+      "mythology": "也稱歐米伽星雲，觀測者曾把亮區看成天鵝或希臘字母 Ω。它位於人馬座方向。"
+    },
+    "related": [
+      {
+        "label": "鷹星雲",
+        "url": "nebulae.html#m16"
+      },
+      {
+        "label": "礁湖星雲",
+        "url": "nebulae.html#m8"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 17 (The Omega Nebula or Swan Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-17/"
+      }
+    ],
+    "sky": [
+      275.196,
+      -16.17,
+      5500.0
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2017/10/m17-field2-f110wf160w-a1-final-vers1.jpg?w=800",
+      "alt": "天鵝星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · Image credit: NASA, ESA, and A. Kraus (The University of Texas at Austin); Processing: Gladys Kober (NASA/Catholic University of America)（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-17/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=275.196&dec=-16.17&fov=1.0&format=jpg"
+    },
+    "aliases": [
+      "歐米伽星雲",
+      "Swan Nebula"
+    ]
+  },
+  {
+    "id": "m27",
+    "name": "啞鈴星雲",
+    "englishName": "Dumbbell Nebula",
+    "designation": "M27",
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "description": {
+      "science": "狐狸座方向一顆衰老恆星留下的氣殼。從地球看，最明亮的部分像兩團相連的光，外側還有較淡的暈。",
+      "mythology": "早期觀測者依照明亮區域的輪廓，把它比作舉重用的啞鈴。"
+    },
+    "related": [
+      {
+        "label": "小啞鈴星雲",
+        "url": "nebulae.html#m76"
+      },
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 27 (The Dumbbell Nebula)",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/"
+      }
+    ],
+    "sky": [
+      299.902,
+      22.721,
+      1200.0
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/opo0306a-jpg.webp?w=800",
+      "alt": "啞鈴星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · NASA/ESA and the Hubble Heritage Team (STScI/AURA)（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=299.902&dec=22.721&fov=0.32&format=jpg"
+    }
+  },
+  {
+    "id": "m76",
+    "name": "小啞鈴星雲",
+    "englishName": "Little Dumbbell Nebula",
+    "designation": "M76",
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "description": {
+      "science": "英仙座方向的雙瓣狀星雲。氣體向兩側延伸，中間較密集的部分形成一道明亮的腰帶。",
+      "mythology": "因外觀與 M27 相似而得名。「小」形容它在天空中佔的角度，不能直接用來比較實際大小。"
+    },
+    "related": [
+      {
+        "label": "啞鈴星雲",
+        "url": "nebulae.html#m27"
+      },
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Messier 76",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-76/"
+      }
+    ],
+    "sky": [
+      25.583,
+      51.575,
+      3400.0
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2024/04/hubble-34th-littledumbell-sm-stsci-01htddrc7nr68q120setwhmsaq.png?w=800",
+      "alt": "小啞鈴星雲的哈伯太空望遠鏡觀測影像（局部或全景）",
+      "credit": "哈伯太空望遠鏡 · NASA, ESA, STScI（備用影像來自 DSS2／STScI／CDS）",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-76/",
+      "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=25.583&dec=51.575&fov=0.15&format=jpg"
+    }
+  }
+]

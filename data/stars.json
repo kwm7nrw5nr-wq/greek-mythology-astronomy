@@ -9,7 +9,9 @@
       "parentBody": null,
       "diameterKm": 1392700,
       "orbitalPeriodDays": null,
-      "catalogPlanetCount": 8
+      "catalogPlanetCount": 8,
+      "periodLabel": "繞銀河中心週期",
+      "periodText": "約 2.3 億地球年"
     },
     "description": {
       "science": "太陽是太陽系中心的 G2V 型主序恆星，透過核心的氫核融合釋放能量；地球上的光與熱主要來自太陽。",
@@ -50,6 +52,18 @@
       {
         "label": "矮行星圖鑑",
         "url": "dwarf-planets.html"
+      },
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "天狼星",
+        "url": "stars.html#sirius"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
       }
     ],
     "sources": [
@@ -57,6 +71,11 @@
         "publisher": "NASA",
         "title": "Sun Facts",
         "url": "https://science.nasa.gov/sun/facts/"
+      },
+      {
+        "title": "Solar System: Facts",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
       }
     ],
     "spectralType": "G2V"
@@ -71,7 +90,9 @@
     "physical": {
       "parentBody": null,
       "diameterKm": 200000,
-      "orbitalPeriodDays": null
+      "orbitalPeriodDays": null,
+      "periodLabel": "繞南門二 A、B 的質心週期",
+      "periodText": "約 55 萬地球年（估計）"
     },
     "description": {
       "science": "比鄰星又稱南門二 C（Alpha Centauri C），是目前已知距離太陽最近的恆星，約 4.25 光年遠，屬於會發生閃焰的低質量紅矮星。它與南門二 A、B 組成疏鬆的三合星系統；已發現系外行星。",
@@ -116,6 +137,11 @@
         "publisher": "近鄰恆星列表",
         "title": "Nearby Stars and Spectral Types",
         "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
+      },
+      {
+        "title": "Proxima's orbit around Alpha Centauri",
+        "publisher": "arxiv.org",
+        "url": "https://arxiv.org/abs/1611.03495"
       }
     ],
     "aliases": [
@@ -123,6 +149,11 @@
       "南門二 C",
       "Alpha Centauri C",
       "半人馬座α星C"
+    ],
+    "sky": [
+      217.43,
+      -62.68,
+      4.25
     ]
   },
   {
@@ -135,7 +166,9 @@
     "physical": {
       "parentBody": null,
       "diameterKm": 1694000,
-      "orbitalPeriodDays": null
+      "orbitalPeriodDays": null,
+      "periodLabel": "南門二 A、B 互繞週期",
+      "periodText": "約 80 地球年"
     },
     "description": {
       "science": "南門二 A 是與太陽光譜型相同的 G2V 主序星，質量略大、光度也較高。它與較冷的南門二 B 互相繞行，並與遙遠的比鄰星構成三合星系統。",
@@ -180,7 +213,17 @@
         "publisher": "近鄰恆星列表",
         "title": "Nearby Stars and Spectral Types",
         "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
+      },
+      {
+        "title": "ESA - XMM-Newton's X-ray images of Alpha Centauri",
+        "publisher": "ESA",
+        "url": "https://www.esa.int/ESA_Multimedia/Images/2005/12/XMM-Newton_s_X-ray_images_of_Alpha_Centauri"
       }
+    ],
+    "sky": [
+      219.9,
+      -60.83,
+      4.37
     ]
   },
   {
@@ -193,7 +236,9 @@
     "physical": {
       "parentBody": null,
       "diameterKm": 1202000,
-      "orbitalPeriodDays": null
+      "orbitalPeriodDays": null,
+      "periodLabel": "南門二 A、B 互繞週期",
+      "periodText": "約 80 地球年"
     },
     "description": {
       "science": "南門二 B 是比太陽稍小、稍冷的 K1V 橙色主序星。它與南門二 A 組成雙星；兩者肉眼通常無法分辨成兩個光點。",
@@ -238,7 +283,17 @@
         "publisher": "近鄰恆星列表",
         "title": "Nearby Stars and Spectral Types",
         "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
+      },
+      {
+        "title": "ESA - XMM-Newton's X-ray images of Alpha Centauri",
+        "publisher": "ESA",
+        "url": "https://www.esa.int/ESA_Multimedia/Images/2005/12/XMM-Newton_s_X-ray_images_of_Alpha_Centauri"
       }
+    ],
+    "sky": [
+      219.9,
+      -60.83,
+      4.37
     ]
   },
   {
@@ -289,6 +344,768 @@
         "title": "Nearby Stars and Spectral Types",
         "url": "https://cosmos.phy.tufts.edu/~danilo/AST31/Material/Tables.pdf"
       }
+    ],
+    "sky": [
+      269.45,
+      4.69,
+      5.96
+    ]
+  },
+  {
+    "id": "sirius",
+    "name": "天狼星",
+    "englishName": "Sirius",
+    "designation": "α CMa",
+    "category": "star",
+    "physical": {
+      "periodLabel": "天狼星 A、B互繞週期",
+      "periodText": "約 50.13 地球年"
+    },
+    "description": {
+      "science": "夜空中視星等最亮的恆星。主星旁藏著一顆白矮星，兩者繞共同質心運轉。",
+      "mythology": "天狼星位於大犬座，常被想像成伴隨獵人俄里翁的獵犬。"
+    },
+    "related": [
+      {
+        "label": "南河三",
+        "url": "stars.html#procyon"
+      },
+      {
+        "label": "參宿四",
+        "url": "stars.html#betelgeuse"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "The Sirius System and its Astrophysical Puzzles: Hubble Space Telescope and Ground-Based Astrometry",
+        "publisher": "arxiv.org",
+        "url": "https://arxiv.org/abs/1703.10625"
+      }
+    ],
+    "spectralType": "A1V",
+    "sky": [
+      101.287,
+      -16.716,
+      8.6
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=101.287&dec=-16.716&fov=1.6&format=jpg",
+      "alt": "天狼星所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=101.287&dec=-16.716&fov=1.6&format=jpg"
+    }
+  },
+  {
+    "id": "vega",
+    "name": "織女星",
+    "englishName": "Vega",
+    "designation": "α Lyr",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "天琴座的藍白色亮星。把它和牛郎星、天津四連起來，就能找出夏季大三角。",
+      "mythology": "東亞傳說裡的織女隔著銀河遙望牛郎。希臘傳統則把天琴座與奧菲斯的琴相連。"
+    },
+    "related": [
+      {
+        "label": "牛郎星",
+        "url": "stars.html#altair"
+      },
+      {
+        "label": "天津四",
+        "url": "stars.html#deneb"
+      },
+      {
+        "label": "銀河系",
+        "url": "galaxies.html#milky-way"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "Summer Triangle · Deneb",
+        "publisher": "nightsky.jpl.NASA",
+        "url": "https://nightsky.jpl.nasa.gov/documents/215/NightSkyNotes_Aug2020_Deneb.pdf#page=1"
+      }
+    ],
+    "spectralType": "A0V",
+    "sky": [
+      279.235,
+      38.784,
+      25.3
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=279.235&dec=38.784&fov=1.5&format=jpg",
+      "alt": "織女星所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=279.235&dec=38.784&fov=1.5&format=jpg"
+    }
+  },
+  {
+    "id": "altair",
+    "name": "牛郎星",
+    "englishName": "Altair",
+    "designation": "α Aql",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "天鷹座的亮星，距離比織女星近。夏季大三角的三個頂點其實分散在不同深度。",
+      "mythology": "又叫河鼓二。七夕故事稱它為牛郎，天鷹座在希臘故事中則常代表宙斯的神鷹。"
+    },
+    "related": [
+      {
+        "label": "織女星",
+        "url": "stars.html#vega"
+      },
+      {
+        "label": "天津四",
+        "url": "stars.html#deneb"
+      },
+      {
+        "label": "宙斯",
+        "url": "olympians.html#zeus"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "Summer Triangle · Deneb",
+        "publisher": "nightsky.jpl.NASA",
+        "url": "https://nightsky.jpl.nasa.gov/documents/215/NightSkyNotes_Aug2020_Deneb.pdf#page=1"
+      }
+    ],
+    "spectralType": "A7V",
+    "sky": [
+      297.696,
+      8.868,
+      16.8
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=297.696&dec=8.868&fov=1.5&format=jpg",
+      "alt": "牛郎星所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=297.696&dec=8.868&fov=1.5&format=jpg"
+    },
+    "aliases": [
+      "河鼓二"
+    ]
+  },
+  {
+    "id": "deneb",
+    "name": "天津四",
+    "englishName": "Deneb",
+    "designation": "α Cyg",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "天鵝座的白色超巨星。距離估計差異很大，地圖採用約 2,600 光年，遠比夏季大三角的另外兩顆星遙遠。",
+      "mythology": "Deneb 源於阿拉伯語的尾巴，對應天鵝的尾端。中文的「津」指渡口。"
+    },
+    "related": [
+      {
+        "label": "織女星",
+        "url": "stars.html#vega"
+      },
+      {
+        "label": "牛郎星",
+        "url": "stars.html#altair"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "Summer Triangle · Deneb",
+        "publisher": "nightsky.jpl.NASA",
+        "url": "https://nightsky.jpl.nasa.gov/documents/215/NightSkyNotes_Aug2020_Deneb.pdf#page=1"
+      }
+    ],
+    "spectralType": "A2Ia",
+    "sky": [
+      310.358,
+      45.28,
+      2600.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=310.358&dec=45.28&fov=1.3&format=jpg",
+      "alt": "天津四所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=310.358&dec=45.28&fov=1.3&format=jpg"
+    }
+  },
+  {
+    "id": "polaris",
+    "name": "北極星",
+    "englishName": "Polaris",
+    "designation": "α UMi",
+    "category": "star",
+    "physical": {
+      "periodLabel": "北極星 Aa、Ab互繞週期",
+      "periodText": "約 30 地球年"
+    },
+    "description": {
+      "science": "目前靠近北天極，適合用來辨認北方。主星是造父變星，亮度脈動和伴星公轉各有自己的週期。",
+      "mythology": "中文星名為勾陳一。地軸進動會讓其他恆星在不同年代接近北天極。"
+    },
+    "related": [
+      {
+        "label": "織女星",
+        "url": "stars.html#vega"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Polaris",
+        "publisher": "chara.gsu.edu",
+        "url": "https://chara.gsu.edu/photos-videos/image-gallery/polaris"
+      },
+      {
+        "title": "The Journal of The Royal Astronomical Society of Canada",
+        "publisher": "rasc.ca",
+        "url": "https://rasc.ca/sites/default/files/publications/jrasc2018-oct-lr.pdf#page=9"
+      }
+    ],
+    "spectralType": "F7Ib",
+    "sky": [
+      37.95,
+      89.264,
+      447.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=37.95&dec=89.264&fov=1.4&format=jpg",
+      "alt": "北極星所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=37.95&dec=89.264&fov=1.4&format=jpg"
+    },
+    "aliases": [
+      "勾陳一"
+    ]
+  },
+  {
+    "id": "betelgeuse",
+    "name": "參宿四",
+    "englishName": "Betelgeuse",
+    "designation": "α Ori",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "獵戶座肩部的紅超巨星，亮度會變化。它的大氣層延伸很遠，距離與大小仍有不確定性。",
+      "mythology": "俄里翁在星圖中高舉手臂。參宿四的橙紅色，與他腳邊藍白色的參宿七遙相對照。"
+    },
+    "related": [
+      {
+        "label": "參宿七",
+        "url": "stars.html#rigel"
+      },
+      {
+        "label": "獵戶座大星雲",
+        "url": "nebulae.html#m42"
+      },
+      {
+        "label": "馬頭星雲",
+        "url": "nebulae.html#horsehead"
+      },
+      {
+        "label": "心宿二",
+        "url": "stars.html#antares"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "Time Travel: Observing Cosmic History",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/time-travel-observing-cosmic-history/"
+      }
+    ],
+    "spectralType": "M2I",
+    "sky": [
+      88.793,
+      7.407,
+      700.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=88.793&dec=7.407&fov=1.4&format=jpg",
+      "alt": "參宿四所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=88.793&dec=7.407&fov=1.4&format=jpg"
+    }
+  },
+  {
+    "id": "rigel",
+    "name": "參宿七",
+    "englishName": "Rigel",
+    "designation": "β Ori",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "獵戶座的藍超巨星。它距離我們數百光年，卻依然是冬夜很容易認出的亮星。",
+      "mythology": "Rigel 的名稱來自阿拉伯語的腳，在星圖上正好位於獵人的腳邊。"
+    },
+    "related": [
+      {
+        "label": "參宿四",
+        "url": "stars.html#betelgeuse"
+      },
+      {
+        "label": "獵戶座大星雲",
+        "url": "nebulae.html#m42"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      }
+    ],
+    "spectralType": "B8Ia",
+    "sky": [
+      78.635,
+      -8.202,
+      770.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=78.635&dec=-8.202&fov=1.5&format=jpg",
+      "alt": "參宿七所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=78.635&dec=-8.202&fov=1.5&format=jpg"
+    }
+  },
+  {
+    "id": "antares",
+    "name": "心宿二",
+    "englishName": "Antares",
+    "designation": "α Sco",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "天蠍座的紅超巨星。它的主星溫度較低，旁邊還有一顆顏色偏藍的伴星。",
+      "mythology": "Antares 可解作「阿瑞斯的對手」，源自它與火星相似的紅色。"
+    },
+    "related": [
+      {
+        "label": "阿瑞斯",
+        "url": "olympians.html#ares"
+      },
+      {
+        "label": "火星",
+        "url": "planets.html#mars"
+      },
+      {
+        "label": "參宿四",
+        "url": "stars.html#betelgeuse"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      }
+    ],
+    "spectralType": "M1I",
+    "sky": [
+      247.352,
+      -26.432,
+      605.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=247.352&dec=-26.432&fov=1.6&format=jpg",
+      "alt": "心宿二所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=247.352&dec=-26.432&fov=1.6&format=jpg"
+    }
+  },
+  {
+    "id": "arcturus",
+    "name": "大角星",
+    "englishName": "Arcturus",
+    "designation": "α Boo",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "牧夫座的橙色巨星。順著北斗七星斗柄的弧線向外延長，可以找到它，再往前便是角宿一。",
+      "mythology": "Arcturus 的希臘語源有守熊者之意，呼應它在大熊座附近的位置。"
+    },
+    "related": [
+      {
+        "label": "角宿一",
+        "url": "stars.html#spica"
+      },
+      {
+        "label": "北河三",
+        "url": "stars.html#pollux"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      }
+    ],
+    "spectralType": "K2III",
+    "sky": [
+      213.915,
+      19.182,
+      36.7
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=213.915&dec=19.182&fov=1.4&format=jpg",
+      "alt": "大角星所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=213.915&dec=19.182&fov=1.4&format=jpg"
+    }
+  },
+  {
+    "id": "procyon",
+    "name": "南河三",
+    "englishName": "Procyon",
+    "designation": "α CMi",
+    "category": "star",
+    "physical": {
+      "periodLabel": "南河三 A、B互繞週期",
+      "periodText": "約 40.84 地球年"
+    },
+    "description": {
+      "science": "小犬座的亮星，也有一顆白矮星伴星。它和天狼星、參宿四構成冬季大三角。",
+      "mythology": "名字來自希臘語「在狗之前」，描述在部分北半球緯度比天狼星更早升起的現象。"
+    },
+    "related": [
+      {
+        "label": "天狼星",
+        "url": "stars.html#sirius"
+      },
+      {
+        "label": "參宿四",
+        "url": "stars.html#betelgeuse"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "Hubble Space Telescope Astrometry of the Procyon System",
+        "publisher": "arxiv.org",
+        "url": "https://arxiv.org/abs/1510.00485"
+      }
+    ],
+    "spectralType": "F5IV-V",
+    "sky": [
+      114.825,
+      5.225,
+      11.4
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=114.825&dec=5.225&fov=1.5&format=jpg",
+      "alt": "南河三所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=114.825&dec=5.225&fov=1.5&format=jpg"
+    }
+  },
+  {
+    "id": "aldebaran",
+    "name": "畢宿五",
+    "englishName": "Aldebaran",
+    "designation": "α Tau",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "金牛座的橙色巨星。它看似鑲在畢星團的 V 字上，實際距離只有星團的一半左右。",
+      "mythology": "這顆紅亮的星常被視作公牛的眼睛。名字則有追隨昴星團之意。"
+    },
+    "related": [
+      {
+        "label": "畢星團",
+        "url": "clusters.html#hyades"
+      },
+      {
+        "label": "昴星團",
+        "url": "clusters.html#m45"
+      },
+      {
+        "label": "宙斯",
+        "url": "olympians.html#zeus"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "The core of the Hyades star cluster",
+        "publisher": "ESA",
+        "url": "https://www.esa.int/media/the-core-of-the-hyades-star-cluster"
+      }
+    ],
+    "spectralType": "K5III",
+    "sky": [
+      68.98,
+      16.509,
+      65.1
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=68.98&dec=16.509&fov=2.0&format=jpg",
+      "alt": "畢宿五所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=68.98&dec=16.509&fov=2.0&format=jpg"
+    }
+  },
+  {
+    "id": "pollux",
+    "name": "北河三",
+    "englishName": "Pollux",
+    "designation": "β Gem",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "雙子座的橙色巨星。雖然編號是 β，視亮度卻高於同星座的 α 星北河二。",
+      "mythology": "Pollux 與 Castor 是希臘羅馬傳說中的一對兄弟，分別對應北河三和北河二。"
+    },
+    "related": [
+      {
+        "label": "大角星",
+        "url": "stars.html#arcturus"
+      },
+      {
+        "label": "宙斯",
+        "url": "olympians.html#zeus"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      }
+    ],
+    "spectralType": "K0III",
+    "sky": [
+      116.329,
+      28.026,
+      33.7
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=116.329&dec=28.026&fov=1.2&format=jpg",
+      "alt": "北河三所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=116.329&dec=28.026&fov=1.2&format=jpg"
+    }
+  },
+  {
+    "id": "spica",
+    "name": "角宿一",
+    "englishName": "Spica",
+    "designation": "α Vir",
+    "category": "star",
+    "physical": {
+      "periodLabel": "角宿一主星與伴星互繞週期",
+      "periodText": "約 4.015 地球日"
+    },
+    "description": {
+      "science": "室女座的緊密雙星。兩顆高溫恆星僅需約四天就能互繞一圈，光譜可透露它們的運動。",
+      "mythology": "Spica 是拉丁文的麥穗，對應室女手中的穀物，讓人聯想到農業女神得墨忒耳。"
+    },
+    "related": [
+      {
+        "label": "大角星",
+        "url": "stars.html#arcturus"
+      },
+      {
+        "label": "得墨忒耳",
+        "url": "olympians.html#demeter"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "title": "Spica · Orbital elements",
+        "publisher": "aanda.org",
+        "url": "https://www.aanda.org/articles/aa/pdf/2013/08/aa21909-13.pdf#page=2"
+      }
+    ],
+    "spectralType": "B1V",
+    "sky": [
+      201.298,
+      -11.161,
+      260.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=201.298&dec=-11.161&fov=1.3&format=jpg",
+      "alt": "角宿一所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=201.298&dec=-11.161&fov=1.3&format=jpg"
+    }
+  },
+  {
+    "id": "fomalhaut",
+    "name": "北落師門",
+    "englishName": "Fomalhaut",
+    "designation": "α PsA",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "南魚座的白色亮星，與織女星的距離估計都接近 25 光年，但從地球看去方向不同。",
+      "mythology": "名字源自阿拉伯語的魚口，對應南魚座張口接水的位置。"
+    },
+    "related": [
+      {
+        "label": "織女星",
+        "url": "stars.html#vega"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      }
+    ],
+    "spectralType": "A3V",
+    "sky": [
+      344.413,
+      -29.622,
+      25.1
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=344.413&dec=-29.622&fov=1.4&format=jpg",
+      "alt": "北落師門所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=344.413&dec=-29.622&fov=1.4&format=jpg"
+    }
+  },
+  {
+    "id": "canopus",
+    "name": "老人星",
+    "englishName": "Canopus",
+    "designation": "α Car",
+    "category": "star",
+    "physical": {},
+    "description": {
+      "science": "船底座的亮星，夜空視亮度僅次於天狼星。在臺灣觀測時，它只會升到南方較低的天空。",
+      "mythology": "船底座曾是巨大南船座的一部分，南船即伊阿宋與英雄們尋找金羊毛的阿爾戈號。"
+    },
+    "related": [
+      {
+        "label": "天狼星",
+        "url": "stars.html#sirius"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "50 Brightest Stars",
+        "publisher": "astropixels.com",
+        "url": "https://www.astropixels.com/stars/brightstars.html"
+      }
+    ],
+    "spectralType": "F0Ib",
+    "sky": [
+      95.988,
+      -52.696,
+      310.0
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=95.988&dec=-52.696&fov=1.6&format=jpg",
+      "alt": "老人星所在天區的數位巡天影像",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=95.988&dec=-52.696&fov=1.6&format=jpg"
+    },
+    "aliases": [
+      "南極老人星"
     ]
   }
 ]

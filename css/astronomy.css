@@ -1,7 +1,7 @@
 /* 天然衛星示範頁，全部以 astro- 前綴隔離全站樣式 */
 .astro-main{width:min(1200px,94%);margin:auto;padding:60px 0 110px}
-.astro-main section:first-child,.astro-main section:nth-child(2){display:block;min-height:0;max-width:none;width:100%;margin:0;padding:32px 0;background:none;text-align:left}
-.astro-main section:first-child p,.astro-main section:nth-child(2) p{width:auto;max-width:none;margin:0 0 14px;padding:0;font-size:16px;letter-spacing:normal;opacity:1;text-align:left;line-height:1.8}
+.astro-main > section:first-child,.astro-main > section:nth-child(2){display:block;min-height:0;max-width:none;width:100%;margin:0;padding:32px 0;background:none;text-align:left}
+.astro-main > section:first-child p,.astro-main > section:nth-child(2) p{width:auto;max-width:none;margin:0 0 14px;padding:0;font-size:16px;letter-spacing:normal;opacity:1;text-align:left;line-height:1.8}
 .astro-main section h2{font-size:clamp(25px,4vw,36px);margin:0 0 15px}
 .astro-intro{border-bottom:1px solid rgba(200,210,255,.16)}
 .astro-tools{display:grid;grid-template-columns:2fr 1fr 1fr;gap:15px;margin:24px 0}
@@ -48,3 +48,22 @@
 
 /* 詳細資料中的相關通道不是全站導覽列：覆蓋 style.css 的 nav 固定定位 */
 .astro-detail nav.astro-related{position:static;top:auto;left:auto;width:100%;display:block;box-sizing:border-box;backdrop-filter:none;z-index:auto}
+
+.astro-main .astro-detail{scroll-margin-top:165px;overflow-wrap:anywhere}
+.astro-diagram{width:100%;height:190px;object-fit:cover;background:#060c1f}
+.atlas-index{justify-content:center;gap:8px;margin:0 0 24px}
+.atlas-index a:hover,.atlas-index a[aria-current]{background:#cad7ff;color:#0a1230}
+.astro-main[id]{scroll-margin-top:100px}
+.astro-main .astro-tools label{min-width:0}
+.astro-grid .astro-detail .astro-related{position:static;text-align:left}
+@media(max-width:768px){.astro-main .astro-detail,.astro-main[id]{scroll-margin-top:12px}}
+
+.astro-main .astro-detail a{overflow-wrap:anywhere}
+.astro-main .astro-detail{min-width:0}
+.astro-main .astro-detail p{line-height:1.85;letter-spacing:normal;max-width:none;text-align:left}
+.astro-main .astro-detail .astro-links a{margin:0}
+.astro-grid .astro-card img{object-fit:contain}
+.astro-grid .astro-card img[src*="hips2fits"]{object-fit:cover}
+.astro-card img,.astro-diagram{flex-shrink:0}
+@media(max-width:550px){.astro-diagram{height:220px}}
+.astro-card img[src*="nasa.gov/"][src*="w=800"]{object-fit:cover}

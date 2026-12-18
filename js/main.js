@@ -1,5 +1,20 @@
 /* 星空序幕與頁面轉場：原生 JavaScript，無外部套件 */
 (() => {
+  const menu = document.querySelector(".navbar .nav-links");
+  if (menu && !menu.querySelector('[href="cosmos.html"]')) {
+    const next = menu.querySelector('[href="science.html"]');
+    for (const [url, title] of [["nebulae.html", "深空圖鑑"], ["cosmos.html", "3D 宇宙"]]) {
+      const link = document.createElement("a");
+      link.href = url;
+      link.textContent = title;
+      menu.insertBefore(link, next);
+    }
+  }
+  // Restoring a cached page must also remove its outgoing transition.
+  addEventListener("pageshow", () => {
+    document.body.classList.remove("is-transitioning");
+    document.querySelector(".page-transition")?.classList.remove("is-active");
+  });
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const introKey = "mythic-cosmos-intro-seen";
   const isHome = /(?:^|\/)index\.html$/.test(location.pathname) || location.pathname.endsWith("/");
