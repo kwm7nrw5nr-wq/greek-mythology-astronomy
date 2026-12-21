@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "pallas",
+    "name": "智神星",
+    "englishName": "Pallas",
+    "designation": "2",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 513.0,
+      "orbitalPeriodDays": 1683.505
+    },
+    "description": {
+      "science": "主帶大天體中，智神星的軌道特別傾斜。把地圖轉到接近側面，就能看到它有時遠離八大行星聚集的平面。",
+      "mythology": "帕拉斯是雅典娜的稱號之一。"
+    },
+    "sources": [
+      {
+        "title": "2 Pallas (A802 FA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.769559010737709,
+      0.2307000995648547,
+      34.93279321851542,
+      738.1061876752564,
+      483.856535500983,
+      172.8866193357694
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把智神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.13 天文單位變到遠日點的 3.41 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 1.28 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.56 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 4.61 年。它的軌道面相對黃道傾斜約 34.93 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "juno",
+    "name": "婚神星",
+    "englishName": "Juno",
+    "designation": "3",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 246.596,
+      "orbitalPeriodDays": 1594.435
+    },
+    "description": {
+      "science": "第三顆被發現的小行星。它的軌道比地球扁長，沿途接收到的陽光強度也有更明顯的季節性變化。",
+      "mythology": "朱諾是羅馬神話中掌管婚姻的女神，與赫拉相對應。"
+    },
+    "sources": [
+      {
+        "title": "3 Juno (A804 RA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.670989527103278,
+      0.2556999836681878,
+      12.98659236598085,
+      680.4389641451886,
+      417.7066696568031,
+      169.8115953492418
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把婚神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 1.99 天文單位變到遠日點的 3.35 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 1.37 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.85 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 4.37 年。它的軌道面相對黃道傾斜約 12.99 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "vesta",
+    "name": "灶神星",
+    "englishName": "Vesta",
+    "designation": "4",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 522.77,
+      "orbitalPeriodDays": 1325.389
+    },
+    "description": {
+      "science": "黎明號看見南極附近巨大的雷亞西爾維亞撞擊盆地。撞擊濺出的碎片有些輾轉落到地球，讓人能在實驗室裡研究這顆分層的小世界。",
+      "mythology": "維斯塔守護羅馬人的爐火，對應希臘的赫斯提亞。"
+    },
+    "sources": [
+      {
+        "title": "4 Vesta (A807 FA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=4"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "Vesta - NASA Science",
+        "url": "https://science.nasa.gov/mission/dawn/science/vesta/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.361365965127599,
+      0.09020374382834395,
+      7.143925545058711,
+      336.36009716405744,
+      255.16994108718842,
+      103.701293265032
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把灶神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.15 天文單位變到遠日點的 2.57 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.43 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.44 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 3.63 年。它的軌道面相對黃道傾斜約 7.14 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "hygiea",
+    "name": "健神星",
+    "englishName": "Hygiea",
+    "designation": "10",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 407.12,
+      "orbitalPeriodDays": 2042.987
+    },
+    "description": {
+      "science": "主帶外側的大型暗色天體。近球形的外貌引起了矮行星分類的討論，天文學家還得追查，現在的輪廓是重力塑形還是撞碎後重新聚合的結果。",
+      "mythology": "許癸厄亞是希臘神話中的健康女神。"
+    },
+    "sources": [
+      {
+        "title": "10 Hygiea (A849 GA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=10"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      3.150974033963701,
+      0.1067092741240963,
+      3.829529946447122,
+      847.5785557212947,
+      595.5441314853298,
+      283.1198927508594
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把健神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.81 天文單位變到遠日點的 3.49 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.67 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.53 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 5.59 年。它的軌道面相對黃道傾斜約 3.83 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "psyche",
+    "name": "靈神星",
+    "englishName": "Psyche",
+    "designation": "16",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 222.0,
+      "orbitalPeriodDays": 1827.88
+    },
+    "description": {
+      "science": "雷達和光譜資料暗示它富含金屬。它是否保存了早期天體內部的物質仍有待探測，不能直接把它當成一顆裸露的純鐵核心。",
+      "mythology": "普賽克在希臘故事裡歷經考驗，與愛神厄洛斯重聚。"
+    },
+    "sources": [
+      {
+        "title": "16 Psyche (A852 FA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=16"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "Asteroid Psyche",
+        "url": "https://science.nasa.gov/solar-system/asteroids/16-psyche/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.925720466462538,
+      0.1349324738201893,
+      3.098749116151128,
+      459.7774592586354,
+      380.0080642053392,
+      149.9753859305033
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把靈神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.53 天文單位變到遠日點的 3.32 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.79 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.72 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 5.00 年。它的軌道面相對黃道傾斜約 3.10 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "lutetia",
+    "name": "司琴星",
+    "englishName": "Lutetia",
+    "designation": "21",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 98.0,
+      "orbitalPeriodDays": 1387.377
+    },
+    "description": {
+      "science": "羅塞塔號飛越時拍到遍布撞擊坑的表面。坑緣互相覆蓋的地方像地層一樣，較晚出現的坑會切斷更早的輪廓。",
+      "mythology": "Lutetia 是巴黎的古地名。"
+    },
+    "sources": [
+      {
+        "title": "21 Lutetia (A852 VA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=21"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.434430742712361,
+      0.1647703512177245,
+      3.064452891064415,
+      629.4914767626292,
+      330.7188353020827,
+      80.83855721319993
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把司琴星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.03 天文單位變到遠日點的 2.84 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.80 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.94 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 3.80 年。它的軌道面相對黃道傾斜約 3.06 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "kalliope",
+    "name": "司賦星",
+    "englishName": "Kalliope",
+    "designation": "22",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 167.536,
+      "orbitalPeriodDays": 1812.388
+    },
+    "description": {
+      "science": "它有一顆衛星利諾斯。量出衛星的軌道大小和週期，就能反推系統質量，配合外形觀測還能估計內部是否有大量空隙。",
+      "mythology": "卡利俄佩是掌管史詩的繆思。"
+    },
+    "sources": [
+      {
+        "title": "22 Kalliope (A852 WA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=22"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.909165783133826,
+      0.0988424401654017,
+      13.70212718634476,
+      774.6061783047871,
+      424.27777134253097,
+      65.96536371272761
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把司賦星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.62 天文單位變到遠日點的 3.20 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.58 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.49 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 4.96 年。它的軌道面相對黃道傾斜約 13.70 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "euphrosyne",
+    "name": "麗神星",
+    "englishName": "Euphrosyne",
+    "designation": "31",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 267.08,
+      "orbitalPeriodDays": 2053.621
+    },
+    "description": {
+      "science": "它沿高傾角軌道繞行，附近有一族軌道相似的碎片。今日看到的成員散在不同位置，追索共同來源要比對長期軌道特徵。",
+      "mythology": "歐佛洛緒涅是美惠三女神之一。"
+    },
+    "sources": [
+      {
+        "title": "31 Euphrosyne (A854 RA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=31"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      3.161898681996629,
+      0.2157957592592173,
+      26.30908762537488,
+      275.71023035809884,
+      92.79565315186704,
+      30.78655626760269
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把麗神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.48 天文單位變到遠日點的 3.84 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 1.36 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.40 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 5.62 年。它的軌道面相對黃道傾斜約 26.31 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "europa",
+    "name": "歐羅巴小行星",
+    "englishName": "Europa",
+    "designation": "52",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 303.918,
+      "orbitalPeriodDays": 1987.959
+    },
+    "description": {
+      "science": "編號 52 的 Europa 在主帶直接繞太陽運行。搜尋英文名時記得核對編號，木星旁的冰衛星和這顆暗色小行星相隔極遠。",
+      "mythology": "歐羅巴是宙斯化為白牛帶走的公主，木衛二也沿用這個名字。"
+    },
+    "sources": [
+      {
+        "title": "52 Europa (A858 CA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=52"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      3.094135859941014,
+      0.1124826698655506,
+      7.481504555174181,
+      820.3001842948884,
+      471.3773878853126,
+      128.5733918853921
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把歐羅巴小行星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.75 天文單位變到遠日點的 3.44 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.70 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.57 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 5.44 年。它的軌道面相對黃道傾斜約 7.48 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "sylvia",
+    "name": "林神星",
+    "englishName": "Sylvia",
+    "designation": "87",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 253.051,
+      "orbitalPeriodDays": 2382.376
+    },
+    "description": {
+      "science": "兩顆衛星以不同週期繞著同一個主星運動。分別量出兩條軌道可以交叉檢查質量估計，還能追蹤不規則外形對衛星的引力作用。",
+      "mythology": "兩顆衛星的名字取自羅馬建城傳說中的雙胞胎羅慕路斯與雷穆斯。"
+    },
+    "sources": [
+      {
+        "title": "87 Sylvia (A866 KA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=87"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      3.490930821312107,
+      0.09424185252826336,
+      10.84931414002298,
+      463.96746604007967,
+      340.04752810086507,
+      72.94598366200401
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把林神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 3.16 天文單位變到遠日點的 3.82 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.66 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.46 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 6.52 年。它的軌道面相對黃道傾斜約 10.85 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "ida",
+    "name": "艾達",
+    "englishName": "Ida",
+    "designation": "243",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 32.0,
+      "orbitalPeriodDays": 1769.741
+    },
+    "description": {
+      "science": "伽利略號飛越時拍到一個小光點，後來確認是衛星達克堤爾。這是人類第一次在近距離影像裡發現小行星的衛星。",
+      "mythology": "取自希臘神話中照料幼年宙斯的寧芙伊達。"
+    },
+    "sources": [
+      {
+        "title": "243 Ida (A884 SB) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=243"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "243 Ida - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/asteroids/243-ida/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.863348031699649,
+      0.04610962795708528,
+      1.130363094271507,
+      486.44153450696336,
+      436.7938436268646,
+      323.5366609419851
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把艾達的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 2.73 天文單位變到遠日點的 3.00 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.26 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.20 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 4.85 年。它的軌道面相對黃道傾斜約 1.13 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "mathilde",
+    "name": "瑪蒂爾德",
+    "englishName": "Mathilde",
+    "designation": "253",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 52.8,
+      "orbitalPeriodDays": 1572.914
+    },
+    "description": {
+      "science": "會合舒梅克號飛掠時看到好幾個與本體尺度相近的大坑。它仍能保持完整，可能和疏鬆內部能吸收撞擊能量有關。",
+      "mythology": "表面撞擊坑的名字取自地球上的煤田，呼應它很暗的表面。"
+    },
+    "sources": [
+      {
+        "title": "253 Mathilde (A885 VA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=253"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.646901224932316,
+      0.2643478593847533,
+      6.74046762132457,
+      610.5921062004941,
+      337.05823060016394,
+      179.4942079651114
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把瑪蒂爾德的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 1.95 天文單位變到遠日點的 3.35 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 1.40 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.95 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 4.31 年。它的軌道面相對黃道傾斜約 6.74 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "eros",
+    "name": "愛神星",
+    "englishName": "Eros",
+    "designation": "433",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "近地小行星",
+      "parentBody": "sun",
+      "diameterKm": 16.84,
+      "orbitalPeriodDays": 643.196
+    },
+    "description": {
+      "science": "會合舒梅克號沿著這顆狹長天體繞行，最後降落表面。從不同角度看，鞍形凹陷、巨石和撞擊坑讓輪廓有很大變化。",
+      "mythology": "厄洛斯是希臘神話中讓人墜入愛河的神。"
+    },
+    "sources": [
+      {
+        "title": "433 Eros (A898 PA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=433"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "433 Eros - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/asteroids/433-eros/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      1.458243716760167,
+      0.2228779627700761,
+      10.82854410314273,
+      545.6975582685486,
+      483.18610324868075,
+      304.2679713350896
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把愛神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 1.13 天文單位變到遠日點的 1.78 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.65 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.48 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 1.76 年。它的軌道面相對黃道傾斜約 10.83 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "gaspra",
+    "name": "加斯普拉",
+    "englishName": "Gaspra",
+    "designation": "951",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "主帶小行星",
+      "parentBody": "sun",
+      "diameterKm": 12.2,
+      "orbitalPeriodDays": 1199.998
+    },
+    "description": {
+      "science": "伽利略號前往木星途中飛越的第一顆小行星。多個平坦面交會成稜角，讓人聯想到它可能曾是更大母體破碎後的一塊。",
+      "mythology": "名字來自克里米亞的一座城鎮。"
+    },
+    "sources": [
+      {
+        "title": "951 Gaspra (A916 OJ) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=951"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "243 Ida - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/asteroids/243-ida/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      2.209978353670737,
+      0.1737374595425464,
+      4.10465496946464,
+      495.9219267073712,
+      382.9710550633016,
+      252.9672913251979
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把加斯普拉的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 1.83 天文單位變到遠日點的 2.59 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.77 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.02 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 3.29 年。它的軌道面相對黃道傾斜約 4.10 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "icarus",
+    "name": "伊卡洛斯",
+    "englishName": "Icarus",
+    "designation": "1566",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "近地小行星",
+      "parentBody": "sun",
+      "diameterKm": 1.0,
+      "orbitalPeriodDays": 408.811
+    },
+    "description": {
+      "science": "它在近日點會進入水星軌道內側，之後又飛到火星軌道以外。強烈的日照變化使這個神話名字格外貼切。",
+      "mythology": "希臘故事裡伊卡洛斯飛得太靠近太陽，固定翅膀的蠟因而熔化。"
+    },
+    "sources": [
+      {
+        "title": "1566 Icarus (1949 MA) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=1566"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      1.077994212576463,
+      0.8270188506942974,
+      22.8016402405493,
+      448.5756212956247,
+      119.39295900955506,
+      87.94856455261704
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把伊卡洛斯的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 0.19 天文單位變到遠日點的 1.97 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 1.78 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 111.55 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 1.12 年。它的軌道面相對黃道傾斜約 22.80 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "chiron",
+    "name": "凱龍",
+    "englishName": "Chiron",
+    "designation": "2060",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "半人馬小天體",
+      "parentBody": "sun",
+      "diameterKm": 166.0,
+      "orbitalPeriodDays": 18489.738
+    },
+    "description": {
+      "science": "它兼具小行星編號與彗星編號 95P。遠離太陽時偶爾仍出現活動，表面冰與外圍塵埃提供了理解半人馬小天體的線索。",
+      "mythology": "喀戎是教導英雄的半人馬，與冥王星的衛星 Charon 英文拼法不同。"
+    },
+    "sources": [
+      {
+        "title": "2060 Chiron (1977 UB) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2060"
+      },
+      {
+        "title": "Kuiper Belt: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "Water Ice in 2060 Chiron and Its Implications for Centaurs and Kuiper Belt Objects.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10688775/",
+        "publisher": "pubmed.ncbi.nlm.nih.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "古柏帶",
+        "url": "small-bodies.html#kuiper-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      13.68426760850124,
+      0.3797656311453571,
+      6.930574468846328,
+      765.3038551220982,
+      548.5839585202875,
+      209.2961258613147
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把凱龍的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 8.49 天文單位變到遠日點的 18.88 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 10.39 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 4.95 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 50.62 年。它的軌道面相對黃道傾斜約 6.93 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "chariklo",
+    "name": "女凱龍星",
+    "englishName": "Chariklo",
+    "designation": "10199",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "半人馬小天體",
+      "parentBody": "sun",
+      "diameterKm": 302.0,
+      "orbitalPeriodDays": 22796.732
+    },
+    "description": {
+      "science": "它掠過背景恆星時，主體遮光前後各出現短暫變暗。多地觀測拼出兩道狹窄的環，讓人發現小天體也能維持環系。",
+      "mythology": "卡里克洛在神話裡是喀戎的妻子。"
+    },
+    "sources": [
+      {
+        "title": "10199 Chariklo (1997 CU26) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=10199"
+      },
+      {
+        "title": "Kuiper Belt: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "10199 Chariklo - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/asteroids/10199-chariklo/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "古柏帶",
+        "url": "small-bodies.html#kuiper-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      15.73437332078415,
+      0.1708195854003942,
+      23.43190431353433,
+      671.7725806264843,
+      541.6834977889387,
+      300.4768909592962
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把女凱龍星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 13.05 天文單位變到遠日點的 18.42 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 5.38 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.99 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 62.41 年。它的軌道面相對黃道傾斜約 23.43 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "varuna",
+    "name": "伐樓那",
+    "englishName": "Varuna",
+    "designation": "20000",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "古柏帶天體",
+      "parentBody": "sun",
+      "diameterKm": 900.0,
+      "orbitalPeriodDays": 103710.897
+    },
+    "description": {
+      "science": "這顆海王星外天體的亮度有規律地起伏。若表面反光能力近似均勻，明暗差就指向快速轉動的細長外形。",
+      "mythology": "取自印度傳統中的神祇 Varuna。"
+    },
+    "sources": [
+      {
+        "title": "20000 Varuna (2000 WR106) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=20000"
+      },
+      {
+        "title": "Kuiper Belt: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "古柏帶",
+        "url": "small-bodies.html#kuiper-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      43.2000227503935,
+      0.05161543734827757,
+      17.14054429876356,
+      486.24271595718824,
+      370.5748087886328,
+      97.21583412147274
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把伐樓那的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 40.97 天文單位變到遠日點的 45.43 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 4.46 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.23 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 283.94 年。它的軌道面相對黃道傾斜約 17.14 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "arrokoth",
+    "name": "天涯海角",
+    "englishName": "Arrokoth",
+    "designation": "486958",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "古柏帶天體",
+      "parentBody": "sun",
+      "diameterKm": null,
+      "orbitalPeriodDays": 106796.108
+    },
+    "description": {
+      "science": "新視野號飛越時看見兩個扁平葉瓣在狹窄的頸部相接。兩者若曾猛烈相撞就很難保留這樣的形狀，因此溫和接合是重要的形成線索。",
+      "mythology": "Arrokoth 在波瓦坦語中有天空之意。"
+    },
+    "sources": [
+      {
+        "title": "486958 Arrokoth (2014 MU69) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=486958"
+      },
+      {
+        "title": "Kuiper Belt: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "Arrokoth: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "古柏帶",
+        "url": "small-bodies.html#kuiper-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      44.05257835991367,
+      0.03555717645015258,
+      2.450613924655929,
+      658.8724041180398,
+      347.888473125626,
+      159.0377267890618
+    ],
+    "epochJD": "2461200.5",
+    "details": [
+      "把天涯海角的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 42.49 天文單位變到遠日點的 45.62 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 3.13 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.15 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 292.39 年。它的軌道面相對黃道傾斜約 2.45 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2461200.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "bennu",
+    "name": "貝努",
+    "englishName": "Bennu",
+    "designation": "101955",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "近地小行星",
+      "parentBody": "sun",
+      "diameterKm": 0.48444,
+      "orbitalPeriodDays": 436.649
+    },
+    "description": {
+      "science": "OSIRIS-REx 帶回的岩屑保存了含水礦物和富碳物質。這些成分記錄母體曾經發生的化學作用，單憑有機分子還無法推論曾有生命。",
+      "mythology": "得名於埃及神話裡象徵重生的神鳥。"
+    },
+    "sources": [
+      {
+        "title": "101955 Bennu (1999 RQ36) · 軌道與物理參數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=101955"
+      },
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "NASA’s Asteroid Bennu Sample Yields Phosphorous Critical for Life - NASA Science",
+        "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "小行星帶",
+        "url": "small-bodies.html#asteroid-belt"
+      },
+      {
+        "label": "穀神星",
+        "url": "dwarf-planets.html#ceres"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "elements": [
+      1.126391025894812,
+      0.2037450762416414,
+      6.03494377024794,
+      169.9878790389964,
+      68.2839270365394,
+      2.06086619569642
+    ],
+    "epochJD": "2455562.5",
+    "details": [
+      "把貝努的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 0.90 天文單位變到遠日點的 1.36 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 0.46 個單位。",
+      "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.29 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
+      "公轉一圈約需 1.20 年。它的軌道面相對黃道傾斜約 6.03 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
+      "這裡依據 JPL 在儒略日 2455562.5 的資料畫出瞬時軌道。附近行星的引力會逐漸改變這些數字，圖上的位置適合比較軌道形狀，不能用來預報今晚的方位。"
+    ]
+  },
+  {
+    "id": "asteroid-belt",
+    "name": "小行星帶",
+    "englishName": "Main Asteroid Belt",
+    "designation": "",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "太陽系帶狀區",
+      "scale": "示意日距 2.1 至 3.4 AU"
+    },
+    "description": {
+      "science": "火星與木星之間散布著大小各異的岩質世界。穀神星大到近乎球形，艾達卻像歪斜的石塊，身邊還有一顆小衛星。",
+      "mythology": "名稱概括了大量小行星聚集的區域。"
+    },
+    "sources": [
+      {
+        "title": "Asteroid Facts",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "灶神星",
+        "url": "small-bodies.html#vesta"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "region": true,
+    "viewAU": 9,
+    "details": [
+      "木星的引力反覆拉扯某些公轉週期的小行星。當兩者週期成簡單整數比，擾動有機會累積，改變橢圓的扁長程度。這讓一些軌道難以長久維持。",
+      "柯克伍德空隙要把小行星按軌道半長軸排列才容易看見。偏心軌道仍會穿過這些日距，因此太空船飛越時看不到整齊的空環。",
+      "地圖以距太陽約 2.1 至 3.4 天文單位為主要展示範圍。即使以光速從太陽出發，抵達圖中外緣也要約 0.5 小時。真實成員的軌道會跨過示意邊界，分布也會逐漸變稀。",
+      "試著轉動地圖，先從上方看整體輪廓，再把行星軌道轉到幾乎成一直線，觀察粒子在上下兩側散開多遠。亮點的大小經過放大，實際飛過這片區域，大部分路程都只會經過空曠的太空。"
+    ]
+  },
+  {
+    "id": "kuiper-belt",
+    "name": "古柏帶",
+    "englishName": "Kuiper Belt",
+    "designation": "",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "太陽系帶狀區",
+      "scale": "示意日距 30 至 50 AU"
+    },
+    "description": {
+      "science": "海王星以外的冰質天體散布成寬厚的帶。天涯海角保留早期小天體慢慢接合的痕跡，冥王星則有複雜地貌與衛星系統。",
+      "mythology": "亦譯柯伊伯帶，名稱紀念天文學家傑拉德・古柏。"
+    },
+    "sources": [
+      {
+        "title": "Kuiper Belt: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "天涯海角",
+        "url": "small-bodies.html#arrokoth"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "region": true,
+    "viewAU": 124,
+    "details": [
+      "冥王星繞太陽兩圈的時間裡，海王星大致走完三圈。這種共振使它們相遇時有規律地錯開，即使從上方看兩條軌道有交疊，也能避免近距離碰撞。",
+      "另一些成員的軌道既圓又平，可能一直留在接近形成的區域。比較這兩群成員的顏色、雙星比例與傾角，就能追問海王星早期如何遷移。",
+      "地圖以距太陽約 30 至 50 天文單位為主要展示範圍。即使以光速從太陽出發，抵達圖中外緣也要約 6.9 小時。真實成員的軌道會跨過示意邊界，分布也會逐漸變稀。",
+      "試著轉動地圖，先從上方看整體輪廓，再把行星軌道轉到幾乎成一直線，觀察粒子在上下兩側散開多遠。亮點的大小經過放大，實際飛過這片區域，大部分路程都只會經過空曠的太空。"
+    ]
+  },
+  {
+    "id": "inner-oort",
+    "name": "內歐特雲",
+    "englishName": "Hills Cloud",
+    "designation": "",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "假說中的彗星庫",
+      "scale": "示意日距 2,000 至 20,000 AU"
+    },
+    "description": {
+      "science": "在古柏帶以外很遠處，理論預測有一個厚環狀的冰體儲藏區。這是內歐特雲的一種模型，天文學家仍在研究它有多厚。",
+      "mythology": "也叫希爾斯雲，紀念提出內層彗星庫模型的 Jack Hills。"
+    },
+    "sources": [
+      {
+        "title": "Hills cloud",
+        "url": "https://en.wikipedia.org/wiki/Hills_cloud",
+        "publisher": "en.wikipedia.org"
+      },
+      {
+        "title": "Oort Cloud: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "外歐特雲",
+        "url": "small-bodies.html#outer-oort"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "region": true,
+    "viewAU": 52000,
+    "details": [
+      "早期巨行星能把經過附近的小天體甩到極遠處。若外來引力在它們折返之前抬高近日點，它們便有機會避開下一次近距離遭遇，在太陽系邊緣長期留存。",
+      "內層受太陽束縛較強，可能逐漸補充流失的外層成員。賽德娜的近日點遠離海王星，提供研究早期擾動的線索，但一條特殊軌道不足以證明整片厚環存在。",
+      "地圖以距太陽約 2,000 至 20,000 天文單位為主要展示範圍。即使以光速從太陽出發，抵達圖中外緣也要約 116 天。真實成員的軌道會跨過示意邊界，分布也會逐漸變稀。",
+      "試著轉動地圖，先從上方看整體輪廓，再把行星軌道轉到幾乎成一直線，觀察粒子在上下兩側散開多遠。亮點的大小經過放大，實際飛過這片區域，大部分路程都只會經過空曠的太空。"
+    ]
+  },
+  {
+    "id": "outer-oort",
+    "name": "外歐特雲",
+    "englishName": "Outer Oort Cloud",
+    "designation": "",
+    "category": "small-bodies",
+    "physical": {
+      "kind": "假說中的彗星庫",
+      "scale": "示意日距 20,000 至 100,000 AU"
+    },
+    "description": {
+      "science": "許多長週期彗星從大幅傾斜甚至逆行的軌道進入內太陽系。為了解釋這些來向，天文學家推想遠方包圍著近球形的冰體群。",
+      "mythology": "名稱紀念研究長週期彗星來源的荷蘭天文學家揚・歐特。"
+    },
+    "sources": [
+      {
+        "title": "Oort Cloud: Facts - NASA Science",
+        "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "內歐特雲",
+        "url": "small-bodies.html#inner-oort"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "region": true,
+    "viewAU": 260000,
+    "details": [
+      "銀河系的引力在雲的兩側略有差異，經過附近的恆星也會改變冰體速度。微小的擾動經過漫長時間，足以把近日點推到行星附近，或讓天體脫離太陽。",
+      "我們容易看見靠近太陽、揮發形成彗髮的少數訪客。要從這些訪客估計遠方有多少冰體，還得考慮彗核破裂、變暗及巡天漏掉的成員。",
+      "地圖以距太陽約 20,000 至 100,000 天文單位為主要展示範圍。即使以光速從太陽出發，抵達圖中外緣也要約 578 天。真實成員的軌道會跨過示意邊界，分布也會逐漸變稀。",
+      "試著轉動地圖，先從上方看整體輪廓，再把行星軌道轉到幾乎成一直線，觀察粒子在上下兩側散開多遠。亮點的大小經過放大，實際飛過這片區域，大部分路程都只會經過空曠的太空。"
+    ]
+  }
+]

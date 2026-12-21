@@ -48,7 +48,12 @@
       "credit": "哈伯太空望遠鏡 · NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team（備用影像來自 DSS2／STScI／CDS）",
       "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
       "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=83.822&dec=-5.391&fov=1.9&format=jpg"
-    }
+    },
+    "details": [
+      "獵戶座腰帶下方的劍鞘裡藏著新生恆星。中心的四邊形星團照亮雲氣，強烈的紫外線也在侵蝕周圍年輕恆星的行星形成盤。",
+      "以獵戶座大星雲約 1,500 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.436 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
   },
   {
     "id": "m16",
@@ -103,6 +108,11 @@
     "aliases": [
       "創生之柱",
       "Pillars of Creation"
+    ],
+    "details": [
+      "創生之柱只佔鷹星雲的一小角。密度較高的分子雲抵擋了部分輻射，柱頂後方的物質便留存下來。紅外線能穿透部分塵埃，找出包藏在裡面的年輕恆星。",
+      "以鷹星雲約 7,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 2.04 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
     ]
   },
   {
@@ -150,7 +160,12 @@
       "credit": "哈伯太空望遠鏡 · NASA, ESA, J. Hester and A. Loll (Arizona State University)（備用影像來自 DSS2／STScI／CDS）",
       "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
       "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=83.633&dec=22.014&fov=0.23&format=jpg"
-    }
+    },
+    "details": [
+      "中心脈衝星快速自轉，向周圍送出高能粒子。粒子在磁場中偏轉時產生同步輻射，讓蟹狀星雲從電波到 X 光都能被看見。",
+      "以蟹狀星雲約 6,500 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.89 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
   },
   {
     "id": "horsehead",
@@ -200,7 +215,12 @@
       "alt": "馬頭星雲所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=85.245&dec=-2.458&fov=0.65&format=jpg"
-    }
+    },
+    "details": [
+      "馬頭的剪影需要背後發光的氣體襯托。若換到另一個方向，同一團低溫塵埃可能就失去熟悉的輪廓。紅外影像則能讓部分背景星重新出現。",
+      "以馬頭星雲約 1,400 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.407 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
   },
   {
     "id": "m57",
@@ -251,7 +271,12 @@
       "credit": "哈伯太空望遠鏡 · NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration（備用影像來自 DSS2／STScI／CDS）",
       "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
       "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=283.396&dec=33.029&fov=0.085&format=jpg"
-    }
+    },
+    "details": [
+      "環中央仍然有稀薄的發光氣體。沿視線看過去，邊緣穿過的氣體比較多，因此顯得像一枚明亮的戒指。改從側面看，輪廓可能很不一樣。",
+      "以環狀星雲約 2,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.582 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
   },
   {
     "id": "m8",
@@ -302,7 +327,12 @@
       "credit": "哈伯太空望遠鏡 · NASA, ESA, M. Mutchler (Space Telescope Science Institute); Processing: Gladys Kober (NASA/Catholic University of America)（備用影像來自 DSS2／STScI／CDS）",
       "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-8/",
       "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=270.92&dec=-24.38&fov=1.9&format=jpg"
-    }
+    },
+    "details": [
+      "中央暗帶把明亮的發射區切成兩半，讓人聯想到潟湖。新生恆星附近的強烈輻射雕出細小邊緣，較冷的分子雲仍藏在可見光看不透的深處。",
+      "以礁湖星雲約 5,200 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.51 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
   },
   {
     "id": "m20",
@@ -349,7 +379,12 @@
       "credit": "哈伯太空望遠鏡 · Image: NASA, ESA, STScI; Image Processing: Joseph DePasquale (STScI)（備用影像來自 DSS2／STScI／CDS）",
       "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/",
       "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=270.66&dec=-23.03&fov=0.8&format=jpg"
-    }
+    },
+    "details": [
+      "三裂的輪廓來自前景暗帶。紅色區域主要是受到激發的氫氣，附近的藍色則常來自塵埃散射。兩種發光過程在一個視野中就能比較。",
+      "以三裂星雲約 5,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.45 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
   },
   {
     "id": "m17",
@@ -400,6 +435,11 @@
     "aliases": [
       "歐米伽星雲",
       "Swan Nebula"
+    ],
+    "details": [
+      "天鵝形的亮邊只是分子雲表面受到照射的一部分。沿著明暗交界往內看，塵埃會遮住不少新生恆星，紅外線照片因此能補足不同的細節。",
+      "以天鵝星雲約 5,500 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.6 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
     ]
   },
   {
@@ -447,7 +487,12 @@
       "credit": "哈伯太空望遠鏡 · NASA/ESA and the Hubble Heritage Team (STScI/AURA)（備用影像來自 DSS2／STScI／CDS）",
       "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/",
       "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=299.902&dec=22.721&fov=0.32&format=jpg"
-    }
+    },
+    "details": [
+      "啞鈴的亮瓣主要描出較稠密的氣體。把曝光延長，兩瓣之間和周圍會浮現更淡的外殼。中央恆星留下的熱核心仍然提供使氣體發光的能量。",
+      "以啞鈴星雲約 1,200 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.349 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
   },
   {
     "id": "m76",
@@ -494,6 +539,341 @@
       "credit": "哈伯太空望遠鏡 · NASA, ESA, STScI（備用影像來自 DSS2／STScI／CDS）",
       "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-76/",
       "fallbackSrc": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=25.583&dec=51.575&fov=0.15&format=jpg"
-    }
+    },
+    "details": [
+      "小啞鈴的腰部有一道較密集的環，兩側流出的物質形成翅膀。觀察角度讓環看來更像一條短棒，外形也因此和其他行星狀星雲不同。",
+      "以小啞鈴星雲約 3,400 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.989 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
+    ]
+  },
+  {
+    "id": "cat",
+    "name": "貓眼星雲",
+    "englishName": "Cat's Eye Nebula",
+    "designation": "NGC 6543",
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "description": {
+      "science": "亮核周圍包著一圈圈微弱的殼，中央扭曲的氣體像貓的瞳孔。",
+      "mythology": "在新總表中可用 NGC 6543 找到這片天區的代表目標，星雲的通稱取自所在星座或影像輪廓。"
+    },
+    "sources": [
+      {
+        "title": "Caldwell 6 - NASA Science",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-6/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "OpenNGC · NGC6543 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "比較同類星雲",
+        "url": "nebulae.html#m57"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=269.63912&dec=66.63319&fov=0.03075&format=jpg",
+      "alt": "貓眼星雲所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=269.63912&dec=66.63319&fov=0.03075&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "sky": [
+      269.63912,
+      66.63319,
+      3000
+    ],
+    "spanLy": 0.7854,
+    "details": [
+      "每一圈都可能保存中央恆星過去失去物質的紀錄。若能量出各殼向外移動的速度，再和半徑配對，就能估算拋射的時間間隔。",
+      "從地球看，貓眼星雲距離約 3,000 光年。以圖中約 0.9 角分的視直徑估算，相當於滿月視直徑的 0.03 倍。把角度換成弧度，再乘上距離，得到約 0.79 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "星雲的顏色也提供線索。電子與質子重新結合後，氫原子能在特定波長放出紅光。電離的氧則能在藍綠光附近發出明亮譜線。透過只讓特定波長通過的濾鏡，可以分別描繪氣體分布。",
+      "對照巡天照與太空望遠鏡照片時，先找出相同的亮星，再看暗帶和亮邊有沒有對齊。不同濾鏡的訊號可以指定不同的顯示色，照片上的顏色不一定等於肉眼從近處看到的顏色。"
+    ]
+  },
+  {
+    "id": "carina",
+    "name": "船底座星雲",
+    "englishName": "Carina Nebula",
+    "designation": "NGC 3372",
+    "category": "nebulae",
+    "physical": {
+      "kind": "恆星形成區"
+    },
+    "description": {
+      "science": "海山二和許多年輕大質量恆星照亮這片雲，同時把周圍氣體吹出巨大的空腔。",
+      "mythology": "在新總表中可用 NGC 3372 找到這片天區的代表目標，星雲的通稱取自所在星座或影像輪廓。"
+    },
+    "sources": [
+      {
+        "title": "Caldwell 92 - NASA Science",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-92/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "OpenNGC · NGC3372 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "比較同類星雲",
+        "url": "nebulae.html#m42"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=161.28554&dec=-59.86669&fov=4.1&format=jpg",
+      "alt": "船底座星雲所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=161.28554&dec=-59.86669&fov=4.1&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "sky": [
+      161.28554,
+      -59.86669,
+      7500
+    ],
+    "spanLy": 261.7994,
+    "details": [
+      "柱狀暗雲的尖端經常指向強烈的輻射來源。面向恆星的一側不斷蒸發，較密實的雲團保護後方氣體，留下細長的尾巴。",
+      "從地球看，船底座星雲距離約 7,500 光年。以圖中約 120 角分的視直徑估算，相當於滿月視直徑的 4 倍。把角度換成弧度，再乘上距離，得到約 261.80 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "星雲的顏色也提供線索。電子與質子重新結合後，氫原子能在特定波長放出紅光。電離的氧則能在藍綠光附近發出明亮譜線。透過只讓特定波長通過的濾鏡，可以分別描繪氣體分布。",
+      "對照巡天照與太空望遠鏡照片時，先找出相同的亮星，再看暗帶和亮邊有沒有對齊。不同濾鏡的訊號可以指定不同的顯示色，照片上的顏色不一定等於肉眼從近處看到的顏色。"
+    ]
+  },
+  {
+    "id": "helix",
+    "name": "螺旋星雲",
+    "englishName": "Helix Nebula",
+    "designation": "NGC 7293",
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "description": {
+      "science": "寶瓶座方向的大圓環中，許多細小氣團都拖著朝外的尾巴。",
+      "mythology": "在新總表中可用 NGC 7293 找到這片天區的代表目標，星雲的通稱取自所在星座或影像輪廓。"
+    },
+    "sources": [
+      {
+        "title": "Caldwell 63 - NASA Science",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-63/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "OpenNGC · NGC7293 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "比較同類星雲",
+        "url": "nebulae.html#m57"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=337.41071&dec=-20.83733&fov=0.55794&format=jpg",
+      "alt": "螺旋星雲所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=337.41071&dec=-20.83733&fov=0.55794&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "sky": [
+      337.41071,
+      -20.83733,
+      650
+    ],
+    "spanLy": 3.0876,
+    "details": [
+      "中央白矮星的光照到緻密氣團時，迎光的一端形成亮弧，背光的一側則被遮蔽。這些像彗星的結構遠比太陽系裡的彗星大。",
+      "從地球看，螺旋星雲距離約 650 光年。以圖中約 16.33 角分的視直徑估算，相當於滿月視直徑的 0.54 倍。把角度換成弧度，再乘上距離，得到約 3.09 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "星雲的顏色也提供線索。電子與質子重新結合後，氫原子能在特定波長放出紅光。電離的氧則能在藍綠光附近發出明亮譜線。透過只讓特定波長通過的濾鏡，可以分別描繪氣體分布。",
+      "對照巡天照與太空望遠鏡照片時，先找出相同的亮星，再看暗帶和亮邊有沒有對齊。不同濾鏡的訊號可以指定不同的顯示色，照片上的顏色不一定等於肉眼從近處看到的顏色。"
+    ]
+  },
+  {
+    "id": "veil",
+    "name": "西面紗星雲",
+    "englishName": "Western Veil Nebula",
+    "designation": "NGC 6960",
+    "category": "nebulae",
+    "physical": {
+      "kind": "超新星殘骸"
+    },
+    "description": {
+      "science": "天鵝座方向的長弧是面紗星雲西側的一部分。爆炸震波掃過星際氣體，勾勒出像蕾絲一樣的線條。",
+      "mythology": "在新總表中可用 NGC 6960 找到這片天區的代表目標，星雲的通稱取自所在星座或影像輪廓。"
+    },
+    "sources": [
+      {
+        "title": "Veil Nebula Supernova Remnant - NASA Science",
+        "url": "https://science.nasa.gov/missions/hubble/veil-nebula-supernova-remnant/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "OpenNGC · NGC6960 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "比較同類星雲",
+        "url": "nebulae.html#m1"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=311.49242&dec=30.59514&fov=2.39167&format=jpg",
+      "alt": "西面紗星雲所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=311.49242&dec=30.59514&fov=2.39167&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "sky": [
+      311.49242,
+      30.59514,
+      2100
+    ],
+    "spanLy": 42.7606,
+    "details": [
+      "從側面看一層彎曲的發光薄片，視線穿過的發光氣體比較多，邊緣便特別亮。照片裡的一條細絲，立體上可能是一大片皺褶。",
+      "從地球看，西面紗星雲距離約 2,100 光年。以圖中約 70 角分的視直徑估算，相當於滿月視直徑的 2.3 倍。把角度換成弧度，再乘上距離，得到約 42.76 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "星雲的顏色也提供線索。電子與質子重新結合後，氫原子能在特定波長放出紅光。電離的氧則能在藍綠光附近發出明亮譜線。透過只讓特定波長通過的濾鏡，可以分別描繪氣體分布。",
+      "對照巡天照與太空望遠鏡照片時，先找出相同的亮星，再看暗帶和亮邊有沒有對齊。不同濾鏡的訊號可以指定不同的顯示色，照片上的顏色不一定等於肉眼從近處看到的顏色。"
+    ]
+  },
+  {
+    "id": "tarantula",
+    "name": "蜘蛛星雲",
+    "englishName": "Tarantula Nebula",
+    "designation": "NGC 2070",
+    "category": "nebulae",
+    "physical": {
+      "kind": "恆星形成區"
+    },
+    "description": {
+      "science": "大麥哲倫星系裡的巨大恆星育嬰室，發光細絲從年輕星團向外延伸。",
+      "mythology": "在新總表中可用 NGC 2070 找到這片天區的代表目標，星雲的通稱取自所在星座或影像輪廓。"
+    },
+    "sources": [
+      {
+        "title": "Caldwell 103 - NASA Science",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-103/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "OpenNGC · NGC2070 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "比較同類星雲",
+        "url": "nebulae.html#m42"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=84.6765&dec=-69.10089&fov=0.54667&format=jpg",
+      "alt": "蜘蛛星雲所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=84.6765&dec=-69.10089&fov=0.54667&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "sky": [
+      84.6765,
+      -69.10089,
+      170000
+    ],
+    "spanLy": 791.2159,
+    "details": [
+      "這裡也叫劍魚座 30。圖中選用中央 NGC 2070 一帶的視野，核心 R136 有許多高溫大質量恆星，整片發光區還延伸到畫面以外。",
+      "從地球看，蜘蛛星雲距離約 170,000 光年。以圖中約 16 角分的視直徑估算，相當於滿月視直徑的 0.53 倍。把角度換成弧度，再乘上距離，得到約 791.22 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "星雲的顏色也提供線索。電子與質子重新結合後，氫原子能在特定波長放出紅光。電離的氧則能在藍綠光附近發出明亮譜線。透過只讓特定波長通過的濾鏡，可以分別描繪氣體分布。",
+      "對照巡天照與太空望遠鏡照片時，先找出相同的亮星，再看暗帶和亮邊有沒有對齊。不同濾鏡的訊號可以指定不同的顯示色，照片上的顏色不一定等於肉眼從近處看到的顏色。"
+    ]
+  },
+  {
+    "id": "butterfly",
+    "name": "蝴蝶星雲",
+    "englishName": "Butterfly Nebula",
+    "designation": "NGC 6302",
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "description": {
+      "science": "厚厚的塵埃遮住中心，高速氣體向兩側伸展成一對翅膀。",
+      "mythology": "在新總表中可用 NGC 6302 找到這片天區的代表目標，星雲的通稱取自所在星座或影像輪廓。"
+    },
+    "sources": [
+      {
+        "title": "Planetary Nebula NGC 6302 - NASA Science",
+        "url": "https://science.nasa.gov/asset/hubble/planetary-nebula-ngc-6302/",
+        "publisher": "science.nasa.gov"
+      },
+      {
+        "title": "OpenNGC · NGC6302 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "比較同類星雲",
+        "url": "nebulae.html#m57"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=258.43596&dec=-37.10314&fov=0.1025&format=jpg",
+      "alt": "蝴蝶星雲所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=258.43596&dec=-37.10314&fov=0.1025&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "sky": [
+      258.43596,
+      -37.10314,
+      3800
+    ],
+    "spanLy": 3.3161,
+    "details": [
+      "赤道方向的緻密物質會阻礙氣體向外流動，兩極方向較容易膨脹。若沿著其中一翼望向中心，原本分開的兩瓣便可能重疊。",
+      "從地球看，蝴蝶星雲距離約 3,800 光年。以圖中約 3 角分的視直徑估算，相當於滿月視直徑的 0.1 倍。把角度換成弧度，再乘上距離，得到約 3.32 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "星雲的顏色也提供線索。電子與質子重新結合後，氫原子能在特定波長放出紅光。電離的氧則能在藍綠光附近發出明亮譜線。透過只讓特定波長通過的濾鏡，可以分別描繪氣體分布。",
+      "對照巡天照與太空望遠鏡照片時，先找出相同的亮星，再看暗帶和亮邊有沒有對齊。不同濾鏡的訊號可以指定不同的顯示色，照片上的顏色不一定等於肉眼從近處看到的顏色。"
+    ]
   }
 ]

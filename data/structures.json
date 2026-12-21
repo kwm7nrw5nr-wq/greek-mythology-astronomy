@@ -57,6 +57,10 @@
     },
     "aliases": [
       "本銀河群"
+    ],
+    "details": [
+      "把視野拉到能同時看見銀河系與仙女座星系，會發現兩者之間的距離遠比各自的星盤寬。較小的衛星星系則圍繞主要成員分布。用速度和距離才能判斷哪些鄰居受到群內引力束縛。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
     ]
   },
   {
@@ -100,7 +104,11 @@
     ],
     "image": {
       "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
-    }
+    },
+    "details": [
+      "M87 是很好的定位起點。由它向周圍看，星系聚集成好幾個次群，有些仍在落向密集區。這個系統還在成長，因此單一球形邊界無法概括所有成員。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
+    ]
   },
   {
     "id": "laniakea",
@@ -143,7 +151,11 @@
     ],
     "image": {
       "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
-    }
+    },
+    "details": [
+      "試著想像落在山脊兩側的雨水。兩顆星系即使相距很近，扣掉宇宙膨脹之後，運動方向仍可能分屬不同的匯流區。拉尼亞凱亞的界線用的就是類似分水嶺的概念。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
+    ]
   },
   {
     "id": "great-attractor",
@@ -183,7 +195,11 @@
     ],
     "image": {
       "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
-    }
+    },
+    "details": [
+      "這個名字很容易讓人聯想到一個巨大黑洞。實際研究的是大片區域中多座星系團和周圍物質共同產生的引力。更遠處的夏普利超星系團也必須納入考量。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
+    ]
   },
   {
     "id": "local-void",
@@ -226,6 +242,10 @@
     "aliases": [
       "本地空洞",
       "本空洞"
+    ],
+    "details": [
+      "空洞附近的星系看來像是被空洞推開了。原因是物質較少的區域引力較弱，周邊物質更容易向密度較高的方向移動，長期累積後便形成明顯的速度差。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
     ]
   },
   {
@@ -264,6 +284,10 @@
     },
     "aliases": [
       "斯隆長城"
+    ],
+    "details": [
+      "星系紅移巡天把夜空上的位置加上深度，薄片中浮現的長帶在三維空間裡可能有分支、皺褶和缺口。計算長度時，研究者必須先說明採用什麼連接條件。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
     ]
   },
   {
@@ -307,7 +331,11 @@
     ],
     "image": {
       "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
-    }
+    },
+    "details": [
+      "早期宇宙微小的密度起伏，在重力作用下逐漸放大。物質沿著片狀和絲狀結構聚集，在交會處形成富含星系的結點。暗物質也參與這個過程，卻不能直接從星光照片中看見。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
+    ]
   },
   {
     "id": "observable",
@@ -347,6 +375,710 @@
     ],
     "image": {
       "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
-    }
+    },
+    "details": [
+      "宇宙年齡約一百三十八億年，為什麼可觀測半徑更大？光線在旅途中經過的空間也在膨脹。把光源所在的位置換算到今天的尺度，得到的共動距離就會大於光速乘以旅行時間。",
+      "在地圖裡轉動視角，可以看出前後相隔很遠的結構也可能在同一方向重疊。圖中的粒子呈現空間關係，想檢查真實的成員分布，可以從參考資料查看研究採用的觀測範圍與距離定義。"
+    ]
+  },
+  {
+    "id": "coma",
+    "name": "后髮座星系團",
+    "englishName": "Coma Cluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系團",
+      "scale": "示意視野寬約 4200 萬光年"
+    },
+    "description": {
+      "science": "後方星系的形狀會被這座星系團的引力輕微扭曲。早期研究也發現，單靠可見恆星難以解釋成員高速運動。",
+      "mythology": "英文名稱為 Coma Cluster。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "Hubble's Sweeping View of the Coma Cluster of Galaxies - NASA Science",
+        "url": "https://science.nasa.gov/missions/hubble/hubbles-sweeping-view-of-the-coma-cluster-of-galaxies/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        195,
+        28,
+        320000000.0
+      ],
+      "view": 42000000.0,
+      "form": "group"
+    },
+    "details": [
+      "如果系統已經接近平衡，成員速度越分散，維持整團不散開所需的引力通常越大。茲威基研究這座星系團時，便從這個差異推論還有看不見的質量。",
+      "要判斷一個星系是否屬於這個系統，先看它在天空中的位置，再量光譜中吸收線的位移。相近的退行速度是重要線索，但成員本身也在繞行，因此還得用一整群星系的速度分布做比較。",
+      "地圖選取約 4,200 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "fornax",
+    "name": "天爐座星系團",
+    "englishName": "Fornax Cluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系團",
+      "scale": "示意視野寬約 1900 萬光年"
+    },
+    "description": {
+      "science": "大型橢圓星系 NGC 1399 坐落在密集的核心區，附近還有許多表面亮度很低的矮星系。",
+      "mythology": "英文名稱為 Fornax Cluster。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "The Fornax Cluster of galaxies | ESO",
+        "url": "https://www.eso.org/public/images/eso0949c/",
+        "publisher": "www.eso.org"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        54,
+        -35,
+        62000000.0
+      ],
+      "view": 19000000.0,
+      "form": "group"
+    },
+    "details": [
+      "小星系穿過團內熱氣體時，迎面而來的壓力會把自身氣體向後推。比較氣體尾巴和恆星的位置，就有機會判斷它朝哪個方向前進。",
+      "要判斷一個星系是否屬於這個系統，先看它在天空中的位置，再量光譜中吸收線的位移。相近的退行速度是重要線索，但成員本身也在繞行，因此還得用一整群星系的速度分布做比較。",
+      "地圖選取約 1,900 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "perseus",
+    "name": "英仙座星系團",
+    "englishName": "Perseus Cluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系團",
+      "scale": "示意視野寬約 3500 萬光年"
+    },
+    "description": {
+      "science": "核心星系 NGC 1275 周圍藏著巨大的熱氣泡。X 光影像讓星系之間的高溫氣體現出輪廓。",
+      "mythology": "英文名稱為 Perseus Cluster。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "ESA - Euclid’s view of the Perseus cluster of galaxies",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_s_view_of_the_Perseus_cluster_of_galaxies",
+        "publisher": "www.esa.int"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        50,
+        41,
+        240000000.0
+      ],
+      "view": 35000000.0,
+      "form": "group"
+    },
+    "details": [
+      "黑洞附近的噴流推開熱氣體，留下兩側空腔。氣泡上升時會傳遞能量，可能抵銷部分輻射冷卻，影響中心能形成多少恆星。",
+      "要判斷一個星系是否屬於這個系統，先看它在天空中的位置，再量光譜中吸收線的位移。相近的退行速度是重要線索，但成員本身也在繞行，因此還得用一整群星系的速度分布做比較。",
+      "地圖選取約 3,500 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "bullet",
+    "name": "子彈星系團",
+    "englishName": "Bullet Cluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "碰撞星系團",
+      "scale": "示意視野寬約 2800 萬光年"
+    },
+    "description": {
+      "science": "兩座星系團相撞後，最熱的氣體和大部分引力來源分開了。子彈的名字來自 X 光下清晰的弓形震波。",
+      "mythology": "英文名稱為 Bullet Cluster。這裡的名稱指整個結構，地圖上的定位點只方便尋找。"
+    },
+    "sources": [
+      {
+        "title": "APOD: 2008 August 23 - The Matter of the Bullet Cluster - NASA Science",
+        "url": "https://science.nasa.gov/image-article/apod-2008-august-23-the-matter-of-the-bullet-cluster/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        104,
+        -56,
+        3400000000.0
+      ],
+      "view": 28000000.0,
+      "form": "pair"
+    },
+    "details": [
+      "星系之間的距離遠大於星系本身，交會時多半能順利通過。瀰漫氣體卻會碰撞減速。將透鏡質量圖疊上 X 光影像，便能看出兩者峰值錯開。",
+      "在這樣的碰撞裡，可見光追蹤恆星，X 光顯示被加熱的氣體，重力透鏡則反映沿途的總質量。三張圖各有盲點，必須疊在相同座標上，才能比較亮度和質量高峰的位置。",
+      "地圖選取約 2,800 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達碰撞星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "shapley",
+    "name": "夏普利超星系團",
+    "englishName": "Shapley Supercluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "超星系團",
+      "scale": "示意視野寬約 39000 萬光年"
+    },
+    "description": {
+      "science": "半人馬座方向聚集了多座富含星系的星系團。它們的總引力會影響很遠以外的星系運動。",
+      "mythology": "英文名稱為 Shapley Supercluster。這裡的名稱指整個結構，地圖上的定位點只方便尋找。"
+    },
+    "sources": [
+      {
+        "title": "Shapley Supercluster",
+        "url": "https://www.esa.int/ga/media/shapley-supercluster",
+        "publisher": "www.esa.int"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        203,
+        -31,
+        650000000.0
+      ],
+      "view": 390000000.0,
+      "form": "wall"
+    },
+    "details": [
+      "把觀測到的退行速度扣掉宇宙膨脹的平均趨勢，剩下的本動速度能透露周圍物質的拉力。解釋本地運動時，必須同時考慮近處與遠方的質量。",
+      "想像在三維空間裡，把相隔小於某個距離的星系連起來。縮短距離，長鏈會斷成幾段，放寬條件，旁邊的支脈也會加入。這就是為什麼不同研究會給這類結構不同的長度和邊界。",
+      "地圖選取約 39,000 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達超星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "bootes",
+    "name": "牧夫座空洞",
+    "englishName": "Boötes Void",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "宇宙空洞",
+      "scale": "示意視野寬約 56000 萬光年"
+    },
+    "description": {
+      "science": "星系紅移巡天在這個方向找出一大片星系特別稀少的空間。後續觀測仍在裡面找到少數星系。",
+      "mythology": "英文名稱為 Boötes Void。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "A survey of the Bootes void",
+        "url": "https://www.researchgate.net/publication/234436009_A_survey_of_the_Bootes_void",
+        "publisher": "www.researchgate.net"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        222,
+        46,
+        700000000.0
+      ],
+      "view": 560000000.0,
+      "form": "void"
+    },
+    "details": [
+      "空洞裡的孤立星系較少和大型鄰居相遇。把它們和質量相近的密集區星系相比，可以研究外在環境對恆星形成究竟有多少影響。",
+      "重力讓略微密集的地方更容易吸引物質，稀疏區域則相對膨脹得更快。經過數十億年，物質逐漸集中在周邊的牆與細絲，空洞成了宇宙網中佔據龐大體積的另一半。",
+      "地圖選取約 56,000 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達宇宙空洞的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "south",
+    "name": "南極牆",
+    "englishName": "South Pole Wall",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系牆",
+      "scale": "示意視野寬約 235000 萬光年"
+    },
+    "description": {
+      "science": "一條巨大的結構掠過南天極附近，部分區域藏在銀河系的塵埃和密集星光背後。",
+      "mythology": "英文名稱為 South Pole Wall。這裡的名稱指整個結構，地圖上的定位點只方便尋找。"
+    },
+    "sources": [
+      {
+        "title": "Mānoa: Astronomers map massive structure beyond Laniakea Supercluster | University of Hawaii Ne",
+        "url": "https://www.manoa.hawaii.edu/news/article.php?aId=10763",
+        "publisher": "www.manoa.hawaii.edu"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        180,
+        -75,
+        500000000.0
+      ],
+      "view": 2350000000.0,
+      "form": "wall"
+    },
+    "details": [
+      "即使某些方向的星系難以直接計數，周圍星系的運動仍然受到引力影響。研究者利用這些運動反推物質分布，補上銀河遮蔽帶缺少的資訊。",
+      "想像在三維空間裡，把相隔小於某個距離的星系連起來。縮短距離，長鏈會斷成幾段，放寬條件，旁邊的支脈也會加入。這就是為什麼不同研究會給這類結構不同的長度和邊界。",
+      "地圖選取約 235,000 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系牆的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "cfa",
+    "name": "CfA長城",
+    "englishName": "CfA Great Wall",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系牆",
+      "scale": "示意視野寬約 92000 萬光年"
+    },
+    "description": {
+      "science": "早期紅移巡天把星系畫在薄薄的空間切片裡，一條跨越大片天區的亮帶由此浮現。",
+      "mythology": "英文名稱為 CfA Great Wall。這裡的名稱指整個結構，地圖上的定位點只方便尋找。"
+    },
+    "sources": [
+      {
+        "title": "Mapping the universe.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17812575/",
+        "publisher": "pubmed.ncbi.nlm.nih.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        200,
+        28,
+        250000000.0
+      ],
+      "view": 920000000.0,
+      "form": "wall"
+    },
+    "details": [
+      "星系在天空中的角位置只給出兩個方向。加入紅移估算深度後，原本疊在一起的前景和背景便能分離，露出空洞邊緣的片狀結構。",
+      "想像在三維空間裡，把相隔小於某個距離的星系連起來。縮短距離，長鏈會斷成幾段，放寬條件，旁邊的支脈也會加入。這就是為什麼不同研究會給這類結構不同的長度和邊界。",
+      "地圖選取約 92,000 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系牆的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "pp",
+    "name": "英仙－雙魚超星系團",
+    "englishName": "Perseus–Pisces Supercluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "超星系團",
+      "scale": "示意視野寬約 53500 萬光年"
+    },
+    "description": {
+      "science": "星系沿著一條狹長脊線連接多座星系團，英仙座星系團是其中顯眼的結點。",
+      "mythology": "英文名稱為 Perseus–Pisces Supercluster。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "Dissecting the Perseus-Pisces supercluster observed with CFHT-MegaCam: Investigating environmen",
+        "url": "https://arxiv.org/abs/2511.05925",
+        "publisher": "arxiv.org"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        20,
+        32,
+        235000000.0
+      ],
+      "view": 535000000.0,
+      "form": "wall"
+    },
+    "details": [
+      "電波望遠鏡可以利用中性氫的二十一公分譜線穿透前景塵埃，補上可見光較難普查的氣體豐富星系，檢查脊線如何延伸。",
+      "想像在三維空間裡，把相隔小於某個距離的星系連起來。縮短距離，長鏈會斷成幾段，放寬條件，旁邊的支脈也會加入。這就是為什麼不同研究會給這類結構不同的長度和邊界。",
+      "地圖選取約 53,500 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達超星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "hydra",
+    "name": "長蛇－半人馬超星系團",
+    "englishName": "Hydra–Centaurus Supercluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "超星系團",
+      "scale": "示意視野寬約 30500 萬光年"
+    },
+    "description": {
+      "science": "南天的長蛇座和半人馬座方向都有明顯的星系集結，和巨引源附近的速度場關係密切。",
+      "mythology": "英文名稱為 Hydra–Centaurus Supercluster。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "GALAXY FLOWS WITHIN 8,000 KM s−1",
+        "url": "https://sciences.gloubik.info/IMG/pdf/2201.12315.pdf#page=19",
+        "publisher": "sciences.gloubik.info"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        180,
+        -35,
+        175000000.0
+      ],
+      "view": 305000000.0,
+      "form": "wall"
+    },
+    "details": [
+      "按星系數量劃出的高密度區和按流動方向劃出的引力匯流區，用的是不同定義。因此它和拉尼亞凱亞在地圖上可以有大面積重疊。",
+      "想像在三維空間裡，把相隔小於某個距離的星系連起來。縮短距離，長鏈會斷成幾段，放寬條件，旁邊的支脈也會加入。這就是為什麼不同研究會給這類結構不同的長度和邊界。",
+      "地圖選取約 30,500 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達超星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "sculptor",
+    "name": "玉夫座星系群",
+    "englishName": "Sculptor Group",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系群",
+      "scale": "示意視野寬約 1800 萬光年"
+    },
+    "description": {
+      "science": "以 NGC 253 等亮星系為代表，南天這一帶的成員沿著視線方向分散在不同距離。",
+      "mythology": "英文名稱為 Sculptor Group。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "A Galaxy Blooming with New Stars | ESO",
+        "url": "https://www.eso.org/public/news/eso1152/",
+        "publisher": "www.eso.org"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        12,
+        -29,
+        12000000.0
+      ],
+      "view": 18000000.0,
+      "form": "group"
+    },
+    "details": [
+      "若只看天球照片，容易把整條細長結構當成緊密的一團。逐一量出紅巨星亮度分布的上限，能估計各自距離，分辨前後的小群。",
+      "要判斷一個星系是否屬於這個系統，先看它在天空中的位置，再量光譜中吸收線的位移。相近的退行速度是重要線索，但成員本身也在繞行，因此還得用一整群星系的速度分布做比較。",
+      "地圖選取約 1,800 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系群的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "m81-group",
+    "name": "大熊座M81星系群",
+    "englishName": "M81 Group",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系群",
+      "scale": "示意視野寬約 900 萬光年"
+    },
+    "description": {
+      "science": "波德星系、雪茄星系和 NGC 3077 之間有巨大的中性氫結構，勾勒出過去近距離交會的痕跡。",
+      "mythology": "英文名稱為 M81 Group。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "Messier 82 (The Cigar Galaxy) - NASA Science",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        149,
+        69,
+        12000000.0
+      ],
+      "view": 9000000.0,
+      "form": "group"
+    },
+    "details": [
+      "潮汐力能把外圍氣體拉成橋，也能讓部分氣體流向中心。把 M81 的整齊旋臂和 M82 的劇烈星暴擺在一起看，就能比較兩者的不同反應。",
+      "要判斷一個星系是否屬於這個系統，先看它在天空中的位置，再量光譜中吸收線的位移。相近的退行速度是重要線索，但成員本身也在繞行，因此還得用一整群星系的速度分布做比較。",
+      "地圖選取約 900 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系群的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "elgordo",
+    "name": "胖子星系團",
+    "englishName": "El Gordo",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "碰撞星系團",
+      "scale": "示意視野寬約 3900 萬光年"
+    },
+    "description": {
+      "science": "西班牙語暱稱 El Gordo 形容它驚人的質量。兩個巨大次團正在交會，背景星系的光被拉成長弧。",
+      "mythology": "英文名稱為 El Gordo。這裡的名稱指整個結構，地圖上的定位點只方便尋找。"
+    },
+    "sources": [
+      {
+        "title": "El Gordo (ACT-CL J0102-4915) - NASA Science",
+        "url": "https://science.nasa.gov/image-detail/14-096-el-gordo/",
+        "publisher": "science.nasa.gov"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        16,
+        -49,
+        7000000000.0
+      ],
+      "view": 39000000.0,
+      "form": "pair"
+    },
+    "details": [
+      "同一個背景星系的光可能沿不同路徑抵達地球，在畫面上出現數次。辨認顏色和光譜一致的多重影像，能限制前景星系團的質量分布。",
+      "在這樣的碰撞裡，可見光追蹤恆星，X 光顯示被加熱的氣體，重力透鏡則反映沿途的總質量。三張圖各有盲點，必須疊在相同座標上，才能比較亮度和質量高峰的位置。",
+      "地圖選取約 3,900 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達碰撞星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
+  },
+  {
+    "id": "norma",
+    "name": "矩尺座星系團",
+    "englishName": "Norma Cluster",
+    "designation": "",
+    "category": "structures",
+    "physical": {
+      "kind": "星系團",
+      "scale": "示意視野寬約 2900 萬光年"
+    },
+    "description": {
+      "science": "又稱 Abell 3627，位於巨引源附近。銀河系平面擋在前景，使這個富含星系的區域較難從可見光辨識。",
+      "mythology": "英文名稱為 Norma Cluster。星座名稱標示主要觀測方向，這些星座的亮星都遠在前景。"
+    },
+    "sources": [
+      {
+        "title": "The distance to the Norma cluster and its relation to the Great Attractor",
+        "url": "https://open.uct.ac.za/server/api/core/bitstreams/959c2449-f2f0-4fbb-a652-faaaf985f7aa/content#page=35",
+        "publisher": "open.uct.ac.za"
+      }
+    ],
+    "related": [
+      {
+        "label": "宇宙網",
+        "url": "structures.html#cosmic-web"
+      },
+      {
+        "label": "室女座星系團",
+        "url": "structures.html#virgo"
+      }
+    ],
+    "image": {
+      "credit": "本站繪製的形態示意，非實拍"
+    },
+    "model": {
+      "center": [
+        243,
+        -61,
+        220000000.0
+      ],
+      "view": 29000000.0,
+      "form": "group"
+    },
+    "details": [
+      "銀河系內的恆星形成密集前景，塵埃又削弱背景星系的光。近紅外巡天能減少消光影響，X 光則能找出被引力束縛的團內熱氣體。",
+      "要判斷一個星系是否屬於這個系統，先看它在天空中的位置，再量光譜中吸收線的位移。相近的退行速度是重要線索，但成員本身也在繞行，因此還得用一整群星系的速度分布做比較。",
+      "地圖選取約 2,900 萬光年寬的視野。轉動視角時，留意投影如何讓前後分離的結構看似相連。這裡用粒子表達星系團的形態，定位和深度是概略示意，畫面寬度也不代表觀測量出的直徑。",
+      "想延伸探索，可以拉遠到宇宙網，再比較亮點集中的結點、連成長線的細絲和稀疏區。巡天能找到多暗的星系、覆蓋多大的天區，都會影響我們畫出的輪廓。"
+    ]
   }
 ]

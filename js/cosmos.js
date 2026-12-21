@@ -15,7 +15,7 @@ let seed=736281;
 const rand=()=>((seed=(Math.imul(1664525,seed)+1013904223)>>>0)/4294967296);
 const noise=()=>rand()+rand()+rand()-1.5;
 function sphere(r){const a=TAU*rand(),h=2*rand()-1,w=sqrt(1-h*h);return [r*w*cos(a),r*w*sin(a),r*h]}
-const categories={planets:'行星',stars:'恆星',nebulae:'星雲',clusters:'星團',galaxies:'星系',structures:'宇宙結構'};
+const categories={planets:'行星',stars:'恆星',nebulae:'星雲',clusters:'星團',galaxies:'星系',structures:'宇宙結構','small-bodies':'小天體','dwarf-planets':'矮行星','dwarf-candidates':'矮行星候選'};
 const objects=[],byId=new Map();
 try{
  const lists=await Promise.all(Object.keys(categories).map(async key=>{
@@ -63,11 +63,18 @@ for(const o of objects){
   Object.assign(o,planet(elements[planetIndex]));o.color=planetColors[planetIndex++];
   o.view=o.radius*(o.id==='saturn'?9:5);
  }else if(o.key==='structures'){
-  [o.pos,o.view]=structures[o.id];o.color='#ffda97'
+  [o.pos,o.view]=o.model?[equatorial(o.model.center),o.model.view]:structures[o.id];o.color='#ffda97'
+ }else if(o.region){
+  o.view=o.viewAU*AU;o.color=o.id==='asteroid-belt'?'#ffc17b':'#8fe5ff';
+  o.pin=mul([.25,.84,.38],o.view*.34)
+ }else if(o.elements){
+  Object.assign(o,planet(o.elements));
+  o.color=({pluto:'#ba8668',eris:'#cedcf3',haumea:'#e6e5d9',makemake:'#cd7856',arrokoth:'#ab5943',sedna:'#d06647',vesta:'#baada3',bennu:'#787979'})[o.id]||['#b09684','#968989','#a09b91','#b47d62'][Math.floor(o.elements[2])%4];
+  o.view=o.radius?o.radius*6:AU*.016
  }else if(o.key==='stars'){
   o.color=stellar[o.spectralType?.[0]]||'#ffb05c';o.view=o===sun?3.25e-7:o.sky[2]*.56
  }else{
-  o.view=galaxySizes[o.id]*1.75||o.sky[2]*.19;
+  o.view=o.spanLy*1.82||galaxySizes[o.id]*1.75||o.sky[2]*.19;
   o.color=o.key==='galaxies'?'#becaff':o.key==='clusters'?'#ffe2a1':'#ff95bd'
  }
 }
@@ -159,37 +166,77 @@ function particles(){
  ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over'
 }
 // The belt and Oort cloud show distributions, not individual known orbits.
-for(const [r1,r2,n] of [[2.15,3.4,1200],[30,49,1600]]){
- const dot=field(origin,r2*AU,r1*AU*.55,r2*AU*13);
+// Belts follow the ecliptic. Hills cloud is a hypothetical thick torus.
+for(const [r1,r2,n,thick,color] of [[2.1,3.4,3200,.13,'#ffc47a'],[30,50,4450,.18,'#62d9ff'],[2000,20000,5600,.64,'#ba9aff']]){
+ const dot=field(origin,r2*AU,r1*AU*.41,r2*AU*16);
  for(let i=0;i<n;i++){
-  const t=rand()*TAU,r=lerp(r1,r2,rand())*AU;
-  dot([r*cos(t),r*sin(t)*.917,r*sin(t)*.398+noise()*r*.11],'#c8b69b',1+rand(),.2+rand()*.35)
+  const t=rand()*TAU,r=lerp(r1,r2,rand()**(r1>100?1.65:1))*AU,h=noise()*r*thick;
+  dot([r*cos(t),r*sin(t)*.917-h*.398,r*sin(t)*.398+h*.917],color,1.6+rand()*2.4,.45+rand()*.52)
  }
 }
-const oort=field(origin,1.6,.001,23);
-for(let i=0;i<4300;i++)oort(sphere(.032+1.53*rand()**2),'#9cbcef',1+rand()*1.5,.42+rand()*.47);
+const oort=field(origin,1.6,.13,25);
+for(let i=0;i<7900;i++)oort(sphere(.316+1.265*rand()**1.45),'#80caff',1.8+rand()*2.6,.51+rand()*.48);
 for(const o of objects.filter(o=>o.key==='galaxies')){
- const r=galaxySizes[o.id]/2,draw=field(o.pos,r*1.5,r*.08,r*38);
- const normal=o===mw?equatorial([192.86,27.128,1]):sphere(1);
+ const id=o.id,r=(o.spanLy||galaxySizes[id])/2,draw=field(o.pos,r*1.5,r*.08,r*38);
+ const ellipse=o.physical.kind.includes('橢圓')||id==='m87',bar=o.physical.kind.includes('棒');
+ const normal=o===mw?equatorial([192.86,27.128,1]):['m104','m82'].includes(id)?unit([.68,-.02,-.74]):['m51','m74','m101','m83'].includes(id)?unit([.6,.2,.8]):sphere(1);
  const u=unit(cross(normal,[0,0,1])),v=cross(normal,u);
+ const at=(a,b,h)=>add(add(mul(u,r*a),mul(v,r*b)),mul(normal,r*h));
+ if(id==='m104')o.rim=Array.from({length:121},(_,i)=>add(o.pos,at(.86*cos(TAU*i/120),.86*sin(TAU*i/120),0)));
+ const arms=['m51','m74','m81','m100','m31'].includes(id)?2:id==='m63'?10:4;
+ const turns=rand()*3+4;
  for(let i=0;i<(o===mw?12500:3200);i++){
-  const bulge=i%5===0||o.id==='m87',t=rand()**1.3;
-  let p;
-  if(bulge)p=sphere(t*r*(o.id==='m87'?1:.27));
+  const bulge=ellipse||i%(id==='m104'?2:6)===0,t=rand()**1.18;
+  let p,color='#ffcf96';
+  if(bulge)p=sphere(t*r*(ellipse?1:id==='m104'?.62:.23));
+  else if(id==='m51'&&i%7===0)p=add(at(.87,.46,.04),sphere(t*r*.22));
+  else if(id==='m82'&&i%3===0){p=at(noise()*.4,noise()*.28,(i%2?1:-1)*t);color='#ff6171'}
+  else if(bar&&i%4===1)p=at(noise()*.32,noise()*.064,noise()*.04);
   else{
-   const az=t*6.8+(i%4)*PI/2+noise()*.48;
-   const b=t*r+noise()*r*.066;
-   p=add(add(mul(u,cos(az)*b),mul(v,sin(az)*b)),mul(normal,noise()*r*(o.id.endsWith('mc')?.46:.056)))
+   const az=t*turns+(i%arms)*TAU/arms+noise()*.37;
+   const b=id==='m104'?.83+noise()*.13:(['m94','m95'].includes(id)&&i%3===1?.49:t)+noise()*.063;
+   p=at(cos(az)*b,sin(az)*b*(id==='m82'?.41:1),noise()*(id.endsWith('mc')?.45:.062));
+   color=i%13===0?'#fd74a7':t<.23?'#ffce94':'#98beff'
   }
-  draw(p,bulge||t<.23?'#ffcd8c':i%13===0?'#f98dbc':'#99bbff',rand()<.043?8+rand()*11:1.1+rand()*2,rand()*.46+.14)
+  draw(p,color,rand()<.043?8+rand()*11:1.4+rand()*2,rand()*.47+.49)
  }
 }
 for(const o of objects.filter(o=>['clusters','nebulae'].includes(o.key))){
- const cloud=o.key==='nebulae',r=o.view*.14;
- const draw=field(o.pos,2*r,r*.5,r*28);
- for(let i=0;i<360;i++){
-  const p=sphere(r*rand()**(cloud?.55:1.3));
-  draw(p,cloud?(i%3?'#fc739a':'#8297ff'):(i%4?'#add7ff':'#ffeac2'),cloud?rand()*26:rand()*3.8+.9,cloud?.18:.67)
+ const cloud=o.key==='nebulae',r=o.spanLy?o.spanLy/2:o.view*.16,draw=field(o.pos,2*r,r*.24,r*35);
+ const loose=o.physical.kind.includes('疏散'),id=o.id;
+ const concentration=['m15','m30','m80'].includes(id)?2.4:['m55','m71'].includes(id)?.67:1.34;
+ for(let i=0;i<(cloud?1550:loose?230:1350);i++){
+  const a=rand()*TAU,t=rand(),b=.72+noise()*.18;
+  let p=sphere(t**(loose?.54:concentration)),color=i%4?'#b3dbff':'#ffe6ad';
+  if(id==='m19')p[2]*=.6;
+  if(cloud){
+   color=i%4?'#ff6a96':'#88a6ff';
+   if(['m57','helix','cat'].includes(id)){
+    const w=id==='cat'?.4+.18*(i%4)+noise()*.038:b;
+    p=[w*cos(a),w*sin(a),noise()*.25];color=w>.71?'#ff7956':'#50dae8'
+   }else if(['butterfly','m27','m76'].includes(id)){
+    p=[(i%2?1:-1)*t,b*t*sin(a),b*t*cos(a)*.62];color=t<.48?'#91f8fc':'#ff8555'
+   }else if(id==='veil'){
+    p=[.31*sin(t*5)+noise()*.033,t*2-1,.35*sin(t*8)+.09*(i%4)];color=i%2?'#ff6d57':'#6dfaff'
+   }else{
+    const angle=TAU*(i%(id==='tarantula'?13:6))/(id==='tarantula'?13:6)+sin(t*6)*.23;
+    p=[cos(angle)*t+noise()*.27,sin(angle)*t+noise()*.25,noise()*.52];
+    if(id==='m20'&&p[0]<-.1)color='#609cff';
+    if(id==='carina')color=t>.58?'#ff9c49':'#66d2ee'
+   }
+  }
+  draw(mul(p,r),color,cloud?rand()*24+3:rand()*(loose?7:4)+1,cloud?.22:.8)
+ }
+}
+for(const o of objects.filter(o=>o.model)){
+ const r=o.view*.39,dot=field(o.pos,r*1.5,r*.2,r*22),form=o.model.form;
+ for(let i=0;i<1050;i++){
+  const t=rand()*2-1;
+  let p=sphere(rand()**.8);
+  if(form==='pair')p=add(mul(p,.48),i%2?[.25,.35,.08]:[-.25,-.35,-.08]);
+  if(form==='void')p=sphere(.8+rand()*.22);
+  if(form==='wall')p=[noise()*.29+.15*sin(6*t),t,.28*sin(3*t)+noise()*.14];
+  dot(mul(p,r),i%4?'#bad5ff':'#ffb465',rand()*4+1,.4+rand()*.6)
  }
 }
 // Galaxy groups, streams and filaments. These samples convey morphology only.
@@ -269,6 +316,30 @@ function paintBody(o,x,y,r){
   const size=r*700/360;
   ctx.drawImage(face,x-size,y-size,size*2,size*2);
   if(r<14)halo(x,y,r*1.4,'#ffffedff')
+ }else if(o.elements&&r>7){
+  ctx.save();ctx.translate(x,y);ctx.rotate(-.27);
+  const id=o.id;
+  if(['haumea','chariklo','quaoar'].includes(id)){
+   ctx.strokeStyle='#dfd8cd99';ctx.lineWidth=.036*r;ctx.beginPath();ctx.ellipse(0,0,r*1.77,r*.31,0,0,TAU);ctx.stroke()
+  }
+  ctx.scale(1,id==='haumea'?.58:['eros','ida','gaspra','arrokoth'].includes(id)?.51:1);
+  ctx.beginPath();
+  for(let i=0;i<120;i++){
+   const a=i*TAU/120,b=r*(o.key!=='small-bodies'?1:id==='arrokoth'?1-.63*sin(a)**10:1+.085*sin(a*3+o.elements[0])+.047*sin(a*7));
+   ctx.lineTo(b*cos(a),b*sin(a))
+  }
+  ctx.closePath();ctx.fillStyle=color;ctx.fill();ctx.clip();
+  for(let i=1;i<260;i++){
+   const h=sin(373*i+o.elements[0])*r,k=cos(i*62)*r;
+   disk(h,k,r*(.006+.081*sin(9*i)**8),i%2?'#54352945':'#fff3d528')
+  }
+  if(id==='pluto'){
+   ctx.fillStyle='#ffe7bd';ctx.beginPath();ctx.moveTo(0,r*.66);ctx.bezierCurveTo(-r,-r*.19,-.4*r,-.45*r,0,-.13*r);ctx.bezierCurveTo(.68*r,-.56*r,.76*r,.2*r,0,.66*r);ctx.fill()
+  }
+  if(id==='ceres')for(let i=1;i<8;i++)disk(r*(-.26+.054*sin(i)),r*.11*cos(i),.026*r,'#ffeeda');
+  const g=ctx.createRadialGradient(-.45*r,-.49*r,0,-.37*r,-.4*r,1.36*r);
+  g.addColorStop(0,'#fff6db66');g.addColorStop(.51,'#1a112012');g.addColorStop(1,'#030415fb');disk(0,0,r*1.35,g);
+  ctx.restore()
  }else if(o.key==='planets'){
   const saturn=o.id==='saturn';
   const rings=(start)=>{for(let i=0;i<26;i++){
@@ -325,25 +396,26 @@ function markers(){
  hits=[];points=[];
  bounds=fixed.filter(n=>!n.hidden).map(n=>{const r=n.getBoundingClientRect();return [r.left,r.top,r.right,r.bottom-(n.tagName==='HEADER'?20:0)]});
  for(const o of objects){
-  const q=project(o.pos);if(!q)continue;
+  const q=project(o.pin||o.pos);if(!q)continue;
   const [x,y,k,d]=q;
   if(x<0||y<0||x>W||y>H)continue;
-  const special=o.key==='structures';
+  const special=o.region||o.key==='structures';
   let a=smooth(4+d)*smooth(1.7-d);
   if(o===sun)a*=smooth((6-zoom)/1.3);
   else if(special)a*=smooth((zoom-log10(o.view)+.87)/.65)*smooth((log10(o.view)+1.1-zoom)/.8);
   else a*=smooth((log10(o.sky?.[2]||hypot(...o.pos))+2-zoom)/.88);
   if(a<.02)continue;
   const exact=o.radius*k;
-  const physical=o===sun||o.key==='planets';
-  const r=max(exact,physical&&!$('markers').checked?0:o===sun?6:o===selected?6:special?4:3.5);
+  const physical=o===sun||o.elements||o.key==='planets';
+  const illustration=o.elements&&!o.radius&&o===selected&&$('markers').checked;
+  const r=max(illustration?S*.145*smooth((log10(o.view)-zoom+.6)/.6):exact,physical&&!$('markers').checked?0:o===sun?6:o===selected?6:special?4:3.5);
   if(r>S*4)continue;
   points.push([x,y,o,r,a,d]);
  }
  points.sort((a,b)=>a[5]-b[5]);
  for(const [x,y,o,r,a] of points){
   ctx.globalAlpha=a;
-  if(o.key==='structures'){
+  if(o.region||o.key==='structures'){
    ctx.strokeStyle=o.color;ctx.lineWidth=1.1;ctx.beginPath();ctx.arc(x,y,8,0,TAU);ctx.stroke();disk(x,y,2,o.color)
   }else if(r>.15)paintBody(o,x,y,r);
   if(selected===o&&r<20){ctx.strokeStyle='#ffdea3';ctx.beginPath();ctx.arc(x,y,r+7,0,TAU);ctx.stroke()}
@@ -362,7 +434,7 @@ function markers(){
 function scene(){
  backdrop();
  if($('orbits').checked){
-  for(const o of objects.filter(o=>o.orbit)){
+  for(const o of objects.filter(o=>o.orbit&&(!o.elements||selected===o))){
    const rel=zoom-log10(hypot(...o.pos));
    ctx.globalAlpha=smooth((rel+1.3)/.9)*smooth((2-rel)/.65);
    if(ctx.globalAlpha>.01)path(o.orbit,'#9fbde289',1)
@@ -379,13 +451,22 @@ function scene(){
   g.addColorStop(0,'#7bb5ff00');g.addColorStop(.85,'#6787ff14');g.addColorStop(1,'#9a93ff58');
   disk(cx,cy,r,g);ctx.strokeStyle='#c7daffac';ctx.lineWidth=1;ctx.stroke();ctx.globalAlpha=1
  }
+ const sombrero=byId.get('m104');
+ if(hypot(...sombrero.pos.map((x,i)=>x-center[i]))<span&&abs(zoom-log10(sombrero.view))<.65){
+  ctx.globalAlpha=.86*smooth((.65-abs(zoom-log10(sombrero.view)))/.25);
+  for(let i=0;i<120;i++){
+   const q=project(sombrero.rim[i]);
+   if(q&&q[3]>0)path(sombrero.rim.slice(i,i+2),'#201210',max(1,1900*scale))
+  }
+  ctx.globalAlpha=1
+ }
  markers()
 }
 function lengthText(ly){
  const [factor,unit]=ly<.01*AU?[KM,'公里']:ly<.06?[1/AU,'AU']:ly<1e4?[1,'光年']:ly<1e8?[.0001,'萬光年']:[1e-8,'億光年'];
  return (ly*factor).toLocaleString('zh-TW',{maximumSignificantDigits:3})+' '+unit
 }
-const stages=[[.18*AU,'太陽'],[5*AU,'內太陽系'],[300*AU,'太陽系'],[4000*AU,'太陽系外圍'],[4.6,'歐特雲'],[300,'鄰近恆星'],[3e4,'星雲與星團'],[1.3e6,'銀河系'],[2e7,'本星系群'],[2e8,'星系團'],[1.3e9,'超星系團'],[3.6e10,'宇宙網'],[Infinity,'可觀測宇宙']];
+const stages=[[.18*AU,'太陽'],[4*AU,'內太陽系'],[18*AU,'小行星帶'],[65*AU,'外行星'],[300*AU,'古柏帶'],[4000*AU,'太陽系外圍'],[1.2,'內歐特雲'],[5.5,'外歐特雲'],[300,'鄰近恆星'],[3e4,'星雲與星團'],[1.3e6,'銀河系'],[2e7,'本星系群'],[2e8,'星系團'],[1.3e9,'超星系團'],[3.6e10,'宇宙網'],[Infinity,'可觀測宇宙']];
 const range=$('zoom'),minimum=log10(1.04e-7);
 let floor=minimum;
 function layoutStops(){
@@ -456,6 +537,7 @@ function frame(now){
   center=mul(selected.pos,1-f)
  }
  camera();updateUI();scene();
+ if(!flight&&!touring&&goal===zoom){clearTimeout(saveTimer);saveTimer=setTimeout(save,180)}
  if(flight||touring||zoom!==goal)request()
 }
 function stop(){
@@ -470,25 +552,58 @@ function fly(to,c1){
  flight={from:zoom,to,start:performance.now(),duration,c0:center,c1,peak,dist};
  request()
 }
+// Each map navigation keeps the camera and the previous browser entry together.
+function capture(){
+ return {cosmos:1,zoom,center:[...center],yaw,pitch,floor,id:selected?.id,card:!$('selection').hidden,
+ expanded:$('reading').open,scroll:$('selection').scrollTop,depth:history.state?.depth||0,
+ flags:['names','markers','orbits'].map(k=>$(k).checked)}
+}
+let saveTimer;function save(){clearTimeout(saveTimer);history.replaceState(capture(),'')}
+function pushView(hash){
+ save();
+ history.pushState({...capture(),depth:history.state.depth+1},'',location.pathname+location.search+hash);
+ $('back').hidden=false
+}
+function restore(state){
+ clearTimeout(saveTimer);
+ flight=null;stop();selected=byId.get(state.id)||null;
+ ({zoom,center,yaw,pitch,floor}=state);goal=zoom;
+ ['names','markers','orbits'].forEach((k,i)=>$(k).checked=state.flags[i]);
+ if(selected&&state.card){showCard(selected);$('reading').open=state.expanded;$('selection').scrollTop=state.scroll}
+ else $('selection').hidden=true;
+ $('back').hidden=!state.depth;layoutStops();request()
+}
+function showCard(o){
+ $('selection').hidden=false;$('reading').open=false;$('selection').scrollTop=0;
+ $('article').replaceChildren();
+ for(const text of [...(o.details||[]),o.description.mythology].filter(Boolean)){
+  const p=document.createElement('p');p.textContent=text;$('article').append(p)
+ }
+ $('reading').hidden=!$('article').childElementCount;
+ $('classify').textContent=(o.physical.kind||categories[o.key])+(o.elements&&!o.radius?' · 外形示意，無比例':'')+(o.sky?' · '+(o===mw?'銀心 ':'')+lengthText(o.sky[2]):'');
+ $('name').textContent=o.name;$('intro').textContent=o.description.science;
+ $('more').href=o.key+'.html?from=cosmos#'+o.id
+}
+$('reading').ontoggle=()=>{if(!$('reading').open)$('selection').scrollTop=0;request()};
+$('back').onclick=()=>{if(history.state?.depth)history.back()};
+addEventListener('popstate',e=>{if(e.state?.cosmos)restore(e.state)});
+addEventListener('pagehide',save);
+$('more').addEventListener('click',save);
 function select(o,instant=false){
  stop();
+ if(!instant)pushView('#'+o.id);
  selected=o;
  floor=o.key==='planets'?log10(o.view*.55):o===sun?minimum:o.pos===origin?minimum:log10(o.view)-.68;
- layoutStops();$('selection').hidden=false;
- $('classify').textContent=(o.physical.kind||categories[o.key])+(o.sky?' · '+(o===mw?'銀心 ':'')+lengthText(o.sky[2]):'');
- $('name').textContent=o.name;
- $('intro').textContent=o.description.science;
- $('more').href=o.key+'.html#'+o.id;
- history.replaceState(null,'','#'+o.id);
+ layoutStops();showCard(o);
  if(instant){center=o.pos;goal=zoom=log10(o.view);request()}else fly(log10(o.view),o.pos)
 }
 function clearCard(){
  $('selection').hidden=true;
- if(location.hash)history.replaceState(null,'',location.pathname+location.search)
+ if(location.hash)history.replaceState(capture(),'',location.pathname+location.search)
  request()
 }
 function overview(size){
- stop();clearCard();selected=null;floor=minimum;layoutStops();fly(log10(size),origin)
+ stop();pushView("");clearCard();selected=null;floor=minimum;layoutStops();fly(log10(size),origin)
 }
 for(const [label,size,optional] of stops){
  const b=document.createElement('button');b.textContent=label;
@@ -496,7 +611,7 @@ for(const [label,size,optional] of stops){
  b.onclick=()=>overview(size);$('stops').append(b)
 }
 $('dismiss').onclick=clearCard;
-$('home').onclick=()=>{yaw=-1.34;pitch=.81;overview(sun.view)};
+$('home').onclick=()=>{overview(sun.view);yaw=-1.34;pitch=.81};
 function zoomBy(delta){
  stop();goal=clamp(goal+delta,floor,high);request()
 }
@@ -504,7 +619,7 @@ $('plus').onclick=()=>zoomBy(-.34);$('minus').onclick=()=>zoomBy(.34);
 range.oninput=()=>{stop();goal=zoom=lerp(floor,high,range.value/10000);request()};
 $('tour').onclick=()=>{
  if(touring){stop();return}
- stop();clearCard();
+ stop();pushView('');clearCard();
  if(zoom>=high-.01){zoom=goal=log10(sun.view);center=origin;selected=null;floor=minimum;layoutStops()}
  touring=true;$('tour').innerHTML='<span>Ⅱ</span> 暫停遠行';request()
 };
@@ -520,8 +635,9 @@ const query=$('query');
 const norm=s=>s.normalize('NFKC').replace(/\s+/g,'').toLowerCase();
 function results(){
  const q=norm(query.value),box=$('results');box.replaceChildren();
- for(const o of [sun,...objects.filter(o=>o!==sun)]){
-  if(![o.name,o.englishName,o.designation,o.physical.kind,...(o.aliases||[])].some(s=>s&&norm(s).includes(q)))continue;
+ const matches=o=>[o.name,o.englishName,o.designation,...(o.aliases||[])].some(s=>s&&norm(s)===q);
+ for(const o of [sun,...objects.filter(o=>o!==sun)].sort((a,b)=>Number(matches(b))-Number(matches(a)))){
+  if(![o.name,o.englishName,o.designation,categories[o.key],o.physical.kind,...(o.aliases||[])].some(s=>s&&norm(s).includes(q)))continue;
   const b=document.createElement('button'),text=document.createElement('span'),sub=document.createElement('small');
   text.textContent=o.name;sub.textContent=o.englishName+(o.designation?.startsWith('M')?' · '+o.designation:'');
   b.append(text,sub);b.onclick=()=>{$('finder').close();select(o)};box.append(b)
@@ -569,5 +685,6 @@ addEventListener('keydown',e=>{
 addEventListener('resize',resize);
 $('status').hidden=true;
 resize();
-if(byId.has(location.hash.slice(1)))select(byId.get(location.hash.slice(1)),true)
+if(history.state?.cosmos)restore(history.state);
+else if(byId.has(location.hash.slice(1)))select(byId.get(location.hash.slice(1)),true)
 })();

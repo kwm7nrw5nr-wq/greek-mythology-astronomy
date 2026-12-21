@@ -67,3 +67,8 @@
 .astro-card img,.astro-diagram{flex-shrink:0}
 @media(max-width:550px){.astro-diagram{height:220px}}
 .astro-card img[src*="nasa.gov/"][src*="w=800"]{object-fit:cover}
+
+.astro-main .astro-detail .atlas-back{display:inline-block;padding:8px 15px;margin:0 0 18px;border:1px solid #d2b77688;border-radius:32px;color:#ffdea7;text-decoration:none}
+.astro-main .astro-detail .astro-essay{max-width:48em;padding:12px 16px;border-radius:14px;border:1px solid #9bb6ff4a;background:#111a34}
+.astro-main .astro-detail .astro-essay p{margin:14px 0;line-height:2}
+.astro-essay summary{color:#ffdfb0}

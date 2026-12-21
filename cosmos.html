@@ -25,6 +25,7 @@
 <div class="measure"><span></span><output id="ruler"></output></div>
 </section>
 <div class="tools">
+<button id="back" hidden title="返回上一個視角" aria-label="返回上一個視角">↶<small>返回</small></button>
 <button id="plus" aria-label="放大">＋</button>
 <button id="minus" aria-label="縮小">−</button>
 <button id="home" title="回到太陽" aria-label="回到太陽"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg></button>
@@ -32,7 +33,8 @@
 <div id="status" role="status">正在展開星圖…</div>
 <aside id="selection" hidden><button id="dismiss" aria-label="收起天體介紹">×</button>
 <div id="classify" class="eyebrow"></div><h2 id="name"></h2>
-<p id="intro"></p><a id="more">閱讀圖鑑 ↗</a></aside>
+
+<a id="more">閱讀圖鑑 ↗</a><details id="reading"><summary>詳細介紹</summary><div id="article"></div></details><p id="intro"></p></aside>
 <footer>
 <div class="transport">
 <button id="tour"><span>▶</span> 自動遠行</button>
@@ -46,22 +48,22 @@
 </div>
 </footer>
 <dialog id="finder"><div class="heading"><h2>探索天體</h2><button aria-label="關閉">×</button></div>
-<input id="query" type="search" autocomplete="off" placeholder="輸入中文、英文或編號，如 M31" aria-label="搜尋天體">
+<input id="query" type="search" autocomplete="off" placeholder="輸入中文、英文或編號，如 M31、古柏帶" aria-label="搜尋天體">
 <div id="results"></div></dialog>
 <dialog id="options"><div class="heading"><h2>地圖設定</h2><button aria-label="關閉">×</button></div>
 <label>天體名稱<input id="names" type="checkbox" checked></label>
-<label>行星軌道<input id="orbits" type="checkbox" checked></label>
+<label>行星與選取天體軌道<input id="orbits" type="checkbox" checked></label>
 <label>放大微小天體標記<input id="markers" type="checkbox" checked></label>
-<p>關閉放大後，依直徑繪製太陽和八大行星。遠方星點、星雲與結構保留示意符號。</p>
+<p>關閉放大後，依直徑繪製太陽、行星和已知直徑的小天體。遠方星點、星雲與結構保留示意符號。</p>
 <a href="nebulae.html">瀏覽深空圖鑑 ↗</a></dialog>
 <dialog id="guide"><div class="heading"><h2>如何閱讀這張星圖</h2><button aria-label="關閉">×</button></div>
 <p>拖曳轉動視角，向下滾動或雙指捏合就能拉遠。也可以使用方向鍵和 ＋／−。下方是對數尺度，每走相同長度，視野會放大相同倍數。點選刻度名稱能直達該處，途中觸碰地圖就能停下。</p>
-<p>左上角線段表示焦點平面的長度。1 天文單位（AU）約為日地平均距離。1 光年約為 63,241 AU。點選標記或搜尋可移動焦點，按太陽鍵回到起點。</p>
+<p>左上角線段表示焦點平面的長度。1 天文單位（AU）約為日地平均距離。1 光年約為 63,241 AU。點選標記或搜尋可移動焦點，按「返回」逐步還原上一個視角，按太陽鍵回到起點。</p>
 <h3>哪些位置有觀測依據？</h3>
-<p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>計算 J2000 時刻的近似位置，地球取地月質心。軌道環與行星使用同一尺度。星球表面為示意，微小球體預設放大以利點選。</p>
-<p>恆星和深空天體依赤經、赤緯與概略距離定位，詳見各圖鑑。南門二 A、B 共用系統位置。星點配色、背景星場、歐特雲、銀河旋臂及星系的姿態與外形為示意。</p>
-<p>從本星系群往外，結構的形狀與中心多為概念定位，金色曲線表示匯流方向。宇宙網由程序生成，未逐一還原巡天星系。最外圈表示<a href="structures.html#observable">可觀測宇宙</a>的共動尺度。</p>
-<p><a href="stars.html">恆星</a>　<a href="nebulae.html">星雲</a>　<a href="clusters.html">星團</a>　<a href="galaxies.html">星系</a>　<a href="structures.html">宇宙結構</a></p>
+<p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>計算 J2000 時刻的近似位置，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意，微小球體預設放大以利點選。</p>
+<p>恆星和深空天體依赤經、赤緯與概略距離定位，詳見各圖鑑。南門二 A、B 共用系統位置。星點配色、背景星場、小行星帶、古柏帶、內外歐特雲、銀河旋臂及星系的姿態與外形為示意。</p>
+<p>從本星系群往外，結構的形狀與中心多為概念定位，金色曲線表示匯流方向。宇宙網由程序生成，未逐一還原巡天星系。帶狀區的亮度和粒子大小經放大，內外歐特雲的形狀與分界為假說。最外圈表示<a href="structures.html#observable">可觀測宇宙</a>的共動尺度。</p>
+<p><a href="small-bodies.html">小天體與外圍</a>　<a href="stars.html">恆星</a>　<a href="nebulae.html">星雲</a>　<a href="clusters.html">星團</a>　<a href="galaxies.html">星系</a>　<a href="structures.html">宇宙結構</a></p>
 </dialog>
 </main>
 </body></html>

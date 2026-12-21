@@ -47,6 +47,11 @@
     "aliases": [
       "七姊妹星團",
       "昴宿星團"
+    ],
+    "details": [
+      "昴星團的藍霧來自星光照在塵埃上。較短波長的光容易被散射，讓靠近亮星的雲氣帶上藍色。把照片放大，可以分辨塵埃絲和恆星本身的光暈。",
+      "以昴星團約 445 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.129 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
     ]
   },
   {
@@ -93,7 +98,12 @@
       "alt": "畢星團所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=66.75&dec=15.87&fov=10.0&format=jpg"
-    }
+    },
+    "details": [
+      "畢宿五看起來正好落在牛臉上，卻比真正的星團成員近得多。把地圖轉個方向，原先連成一筆的 V 字就會分開。",
+      "以畢星團約 153 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.0445 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
+    ]
   },
   {
     "id": "m13",
@@ -147,7 +157,12 @@
       "alt": "武仙座大星團所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=250.423&dec=36.461&fov=0.6&format=jpg"
-    }
+    },
+    "details": [
+      "中心星點密集得難以逐顆分辨。從外圍往裡看，原先分立的恆星逐漸匯成一團光，解析度越好的望遠鏡就能把這條界線推得越靠近中心。",
+      "以武仙座大星團約 25,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 7.27 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
+    ]
   },
   {
     "id": "m44",
@@ -196,6 +211,11 @@
     },
     "aliases": [
       "鬼星團"
+    ],
+    "details": [
+      "蜂巢星團散布的範圍很大。用低倍率望遠鏡觀察時，周圍的暗天空提供對比，反而比只放大其中一小撮星點更容易看清蜂巢的輪廓。",
+      "以蜂巢星團約 600 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.175 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
     ]
   },
   {
@@ -246,7 +266,12 @@
       "alt": "人馬座球狀星團所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=279.1&dec=-23.905&fov=0.85&format=jpg"
-    }
+    },
+    "details": [
+      "它位在人馬座的密集星野裡。若要分辨背景銀河和星團本身，天文學家能利用恆星在天空中的共同運動，把方向不同的前景與背景成員篩掉。",
+      "以人馬座球狀星團約 10,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 2.91 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
+    ]
   },
   {
     "id": "m5",
@@ -296,6 +321,1227 @@
       "alt": "巨蛇座球狀星團所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=229.638&dec=2.081&fov=0.6&format=jpg"
-    }
+    },
+    "details": [
+      "部分成員會規律脈動。對著同一片星野反覆拍攝，量出每顆星的光變週期，就能將變星當成估計距離的工具，並與其他球狀星團比較。",
+      "以巨蛇座球狀星團約 25,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 7.27 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
+    ]
+  },
+  {
+    "id": "m2",
+    "name": "寶瓶座 M2",
+    "englishName": "Messier 2",
+    "designation": "M2",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "密集的核心外包圍著稀疏的星點。星團裡少數化學成分特別的恆星，讓人重新考慮所有成員是否真的同時誕生。",
+      "mythology": "M2 是梅西耶星表中的編號，在新總表中也可用 NGC7089 查找。寶瓶座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 2",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-2/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC7089 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=323.36254&dec=-0.82331&fov=0.287&format=jpg",
+      "alt": "寶瓶座 M2所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=323.36254&dec=-0.82331&fov=0.287&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC7089",
+      "寶瓶座",
+      "球狀星團"
+    ],
+    "sky": [
+      323.36254,
+      -0.82331,
+      37000
+    ],
+    "spanLy": 90.4081,
+    "details": [
+      "比較鐵含量和其他元素的比例，可以追蹤早期恆星拋出的物質有沒有加入後來形成的恆星。",
+      "從地球看，寶瓶座 M2距離約 37,000 光年。以圖中約 8.4 角分的視直徑估算，相當於滿月視直徑的 0.28 倍。把角度換成弧度，再乘上距離，得到約 90.41 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認寶瓶座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m3",
+    "name": "獵犬座 M3",
+    "englishName": "Messier 3",
+    "designation": "M3",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "團內有大量變星，其中許多是天琴座 RR 型變星。連續拍攝同一片星野，會看見一些星點規律地忽亮忽暗。",
+      "mythology": "M3 是梅西耶星表中的編號，在新總表中也可用 NGC5272 查找。獵犬座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 3",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-3/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC5272 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=205.54679&dec=28.37544&fov=0.5535&format=jpg",
+      "alt": "獵犬座 M3所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=205.54679&dec=28.37544&fov=0.5535&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC5272",
+      "獵犬座",
+      "球狀星團"
+    ],
+    "sky": [
+      205.54679,
+      28.37544,
+      34000
+    ],
+    "spanLy": 160.2212,
+    "details": [
+      "這類老年恆星的外層反覆膨脹和收縮，掌握化學成分並校正光度後，可以用來測量星團的距離。",
+      "從地球看，獵犬座 M3距離約 34,000 光年。以圖中約 16.2 角分的視直徑估算，相當於滿月視直徑的 0.54 倍。把角度換成弧度，再乘上距離，得到約 160.22 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認獵犬座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m4",
+    "name": "天蠍座 M4",
+    "englishName": "Messier 4",
+    "designation": "M4",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "心宿二旁的近鄰星團，中央像有一道亮星組成的短棒。哈伯在這裡找到了極暗的白矮星。",
+      "mythology": "M4 是梅西耶星表中的編號，在新總表中也可用 NGC6121 查找。天蠍座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 4",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-4/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6121 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=245.8975&dec=-26.52553&fov=0.9635&format=jpg",
+      "alt": "天蠍座 M4所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=245.8975&dec=-26.52553&fov=0.9635&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6121",
+      "天蠍座",
+      "球狀星團"
+    ],
+    "sky": [
+      245.8975,
+      -26.52553,
+      5500
+    ],
+    "spanLy": 45.1168,
+    "details": [
+      "白矮星靠殘留熱量發光，冷卻得越久通常越暗。最暗的一群能替星團年齡提供另一套時鐘。",
+      "從地球看，天蠍座 M4距離約 5,500 光年。以圖中約 28.2 角分的視直徑估算，相當於滿月視直徑的 0.94 倍。把角度換成弧度，再乘上距離，得到約 45.12 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認天蠍座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m7",
+    "name": "托勒密星團",
+    "englishName": "Messier 7",
+    "designation": "M7",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "天蠍尾端的托勒密星團在暗空下能直接看見。換成低倍率雙筒望遠鏡，原先的一小片光便散成許多亮星。",
+      "mythology": "M7 是梅西耶星表中的編號，在新總表中也可用 NGC6475 查找。天蠍座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 7",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-7/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6475 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=268.46325&dec=-34.79283&fov=0.7585&format=jpg",
+      "alt": "托勒密星團所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=268.46325&dec=-34.79283&fov=0.7585&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6475",
+      "天蠍座",
+      "疏散星團"
+    ],
+    "sky": [
+      268.46325,
+      -34.79283,
+      980
+    ],
+    "spanLy": 6.3286,
+    "details": [
+      "古代觀測者把它記成模糊的斑塊。視野越窄，越難把分散的成員一起放進畫面，放大反而容易失去整體輪廓。",
+      "從地球看，托勒密星團距離約 980 光年。以圖中約 22.2 角分的視直徑估算，相當於滿月視直徑的 0.74 倍。把角度換成弧度，再乘上距離，得到約 6.33 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認天蠍座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m11",
+    "name": "野鴨星團",
+    "englishName": "Messier 11",
+    "designation": "M11",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "亮星排出的尖角讓人想起飛行中的野鴨群。密密麻麻的星點容易使人誤認它是球狀星團。",
+      "mythology": "M11 是梅西耶星表中的編號，在新總表中也可用 NGC6705 查找。盾牌座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 11",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-11/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6705 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=282.77496&dec=-6.27003&fov=0.3075&format=jpg",
+      "alt": "野鴨星團所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=282.77496&dec=-6.27003&fov=0.3075&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6705",
+      "盾牌座",
+      "疏散星團"
+    ],
+    "sky": [
+      282.77496,
+      -6.27003,
+      6200
+    ],
+    "spanLy": 16.2316,
+    "details": [
+      "比較其中最亮恆星的顏色和光度，就會發現許多大質量成員還處在相對年輕的演化階段。",
+      "從地球看，野鴨星團距離約 6,200 光年。以圖中約 9 角分的視直徑估算，相當於滿月視直徑的 0.3 倍。把角度換成弧度，再乘上距離，得到約 16.23 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認盾牌座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m12",
+    "name": "蛇夫座 M12",
+    "englishName": "Messier 12",
+    "designation": "M12",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "這座星團裡的低質量恆星比預期少。銀河系的引力可能在一次次穿越銀盤時帶走了外側成員。",
+      "mythology": "M12 是梅西耶星表中的編號，在新總表中也可用 NGC6218 查找。蛇夫座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 12",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-12/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6218 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=251.8105&dec=-1.94783&fov=0.37925&format=jpg",
+      "alt": "蛇夫座 M12所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=251.8105&dec=-1.94783&fov=0.37925&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6218",
+      "蛇夫座",
+      "球狀星團"
+    ],
+    "sky": [
+      251.8105,
+      -1.94783,
+      23000
+    ],
+    "spanLy": 74.2638,
+    "details": [
+      "恆星彼此接近時交換能量，較輕的成員容易移向外圍，也就更有機會被潮汐力帶走。",
+      "從地球看，蛇夫座 M12距離約 23,000 光年。以圖中約 11.1 角分的視直徑估算，相當於滿月視直徑的 0.37 倍。把角度換成弧度，再乘上距離，得到約 74.26 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認蛇夫座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m15",
+    "name": "飛馬座 M15",
+    "englishName": "Messier 15",
+    "designation": "M15",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "核心的星光向內急速增亮，這是核心塌縮的著名例子。團內還能找到罕見的行星狀星雲 Pease 1。",
+      "mythology": "M15 是梅西耶星表中的編號，在新總表中也可用 NGC7078 查找。飛馬座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 15",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-15/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC7078 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=322.49325&dec=12.16683&fov=0.37925&format=jpg",
+      "alt": "飛馬座 M15所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=322.49325&dec=12.16683&fov=0.37925&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC7078",
+      "飛馬座",
+      "球狀星團"
+    ],
+    "sky": [
+      322.49325,
+      12.16683,
+      33600
+    ],
+    "spanLy": 108.4897,
+    "details": [
+      "當中心恆星把能量傳給外圍，核心會縮小並升溫。這種引力系統的行為和冷卻後變慢的普通氣體很不同。",
+      "從地球看，飛馬座 M15距離約 33,600 光年。以圖中約 11.1 角分的視直徑估算，相當於滿月視直徑的 0.37 倍。把角度換成弧度，再乘上距離，得到約 108.49 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認飛馬座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m19",
+    "name": "蛇夫座 M19",
+    "englishName": "Messier 19",
+    "designation": "M19",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "它在照片上明顯扁長。銀河中心附近的密集星野與前景塵埃，也會左右我們看到的外形。",
+      "mythology": "M19 是梅西耶星表中的編號，在新總表中也可用 NGC6273 查找。蛇夫座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 19",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-19/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6273 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=255.657&dec=-26.26794&fov=0.25625&format=jpg",
+      "alt": "蛇夫座 M19所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=255.657&dec=-26.26794&fov=0.25625&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6273",
+      "蛇夫座",
+      "球狀星團"
+    ],
+    "sky": [
+      255.657,
+      -26.26794,
+      28500
+    ],
+    "spanLy": 62.1774,
+    "details": [
+      "紅外光比較容易穿過塵埃。比較兩個波段中同一圈等亮度輪廓，可以檢查一側的星光是否受到額外遮蔽。",
+      "從地球看，蛇夫座 M19距離約 28,500 光年。以圖中約 7.5 角分的視直徑估算，相當於滿月視直徑的 0.25 倍。把角度換成弧度，再乘上距離，得到約 62.18 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認蛇夫座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m30",
+    "name": "摩羯座 M30",
+    "englishName": "Messier 30",
+    "designation": "M30",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "核心附近擠著顏色偏藍、看起來比鄰居更年輕的藍掉隊星。它們在顏色與亮度圖上排成兩列。",
+      "mythology": "M30 是梅西耶星表中的編號，在新總表中也可用 NGC7099 查找。摩羯座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 30",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-30/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC7099 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=325.09175&dec=-23.17908&fov=0.3075&format=jpg",
+      "alt": "摩羯座 M30所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=325.09175&dec=-23.17908&fov=0.3075&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC7099",
+      "摩羯座",
+      "球狀星團"
+    ],
+    "sky": [
+      325.09175,
+      -23.17908,
+      27500
+    ],
+    "spanLy": 71.9948,
+    "details": [
+      "相撞合併與雙星間傳輸物質，都能讓老星取得新的燃料。兩列的差異提供分辨形成途徑的線索。",
+      "從地球看，摩羯座 M30距離約 27,500 光年。以圖中約 9 角分的視直徑估算，相當於滿月視直徑的 0.3 倍。把角度換成弧度，再乘上距離，得到約 71.99 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認摩羯座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m35",
+    "name": "雙子座 M35",
+    "englishName": "Messier 35",
+    "designation": "M35",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "在雙子腳邊能看見寬鬆的亮星群，旁邊還有一團細碎星光，那是更遙遠的 NGC 2158。",
+      "mythology": "M35 是梅西耶星表中的編號，在新總表中也可用 NGC2168 查找。雙子座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 35",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-35/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC2168 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=92.27108&dec=24.33864&fov=0.82&format=jpg",
+      "alt": "雙子座 M35所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=92.27108&dec=24.33864&fov=0.82&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC2168",
+      "雙子座",
+      "疏散星團"
+    ],
+    "sky": [
+      92.27108,
+      24.33864,
+      2800
+    ],
+    "spanLy": 19.5477,
+    "details": [
+      "把兩團星放在同一個視野裡，很容易誤以為較小的一團距離也比較近。角大小只有配合距離才有物理意義。",
+      "從地球看，雙子座 M35距離約 2,800 光年。以圖中約 24 角分的視直徑估算，相當於滿月視直徑的 0.8 倍。把角度換成弧度，再乘上距離，得到約 19.55 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認雙子座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m46",
+    "name": "船尾座 M46",
+    "englishName": "Messier 46",
+    "designation": "M46",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "星點之間浮著行星狀星雲 NGC 2438。這一圈氣體看似鑲在星團裡，卻可能只是剛好出現在同一方向。",
+      "mythology": "M46 是梅西耶星表中的編號，在新總表中也可用 NGC2437 查找。船尾座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 46",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-46/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC2437 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=115.44508&dec=-14.81&fov=0.7175&format=jpg",
+      "alt": "船尾座 M46所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=115.44508&dec=-14.81&fov=0.7175&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC2437",
+      "船尾座",
+      "疏散星團"
+    ],
+    "sky": [
+      115.44508,
+      -14.81,
+      5400
+    ],
+    "spanLy": 32.9867,
+    "details": [
+      "量出氣體光譜的位移，再和成員星的速度比較，就能檢查它們是否一同穿過空間。",
+      "從地球看，船尾座 M46距離約 5,400 光年。以圖中約 21 角分的視直徑估算，相當於滿月視直徑的 0.7 倍。把角度換成弧度，再乘上距離，得到約 32.99 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認船尾座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m53",
+    "name": "后髮座 M53",
+    "englishName": "Messier 53",
+    "designation": "M53",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "這座遠方星團的成員普遍缺乏比氦重的元素。它保留了銀河早期氣體組成的線索。",
+      "mythology": "M53 是梅西耶星表中的編號，在新總表中也可用 NGC5024 查找。后髮座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 53",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-53/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC5024 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=198.23012&dec=18.16911&fov=0.3075&format=jpg",
+      "alt": "后髮座 M53所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=198.23012&dec=18.16911&fov=0.3075&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC5024",
+      "后髮座",
+      "球狀星團"
+    ],
+    "sky": [
+      198.23012,
+      18.16911,
+      59700
+    ],
+    "spanLy": 156.2942,
+    "details": [
+      "恆星內部製造的元素經由恆星風或爆炸回到太空，後來的新星便能繼承。元素比例有助於重建這段歷史。",
+      "從地球看，后髮座 M53距離約 59,700 光年。以圖中約 9 角分的視直徑估算，相當於滿月視直徑的 0.3 倍。把角度換成弧度，再乘上距離，得到約 156.29 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認后髮座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m55",
+    "name": "人馬座 M55",
+    "englishName": "Messier 55",
+    "designation": "M55",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "星點鬆散地鋪開，中心沒有尖銳耀眼的光核。在南方高空觀察，比隔著低空的霧氣更容易分辨。",
+      "mythology": "M55 是梅西耶星表中的編號，在新總表中也可用 NGC6809 查找。人馬座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 55",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-55/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6809 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=294.9975&dec=-30.96208&fov=0.41&format=jpg",
+      "alt": "人馬座 M55所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=294.9975&dec=-30.96208&fov=0.41&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6809",
+      "人馬座",
+      "球狀星團"
+    ],
+    "sky": [
+      294.9975,
+      -30.96208,
+      20000
+    ],
+    "spanLy": 69.8132,
+    "details": [
+      "把它與同樣曝光的 M15 比較，沿半徑測量亮度下降的速度，就能直接看出兩者的集中程度不同。",
+      "從地球看，人馬座 M55距離約 20,000 光年。以圖中約 12 角分的視直徑估算，相當於滿月視直徑的 0.4 倍。把角度換成弧度，再乘上距離，得到約 69.81 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認人馬座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m56",
+    "name": "天琴座 M56",
+    "englishName": "Messier 56",
+    "designation": "M56",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "銀河背景中隱著一群古老恆星。外緣和周遭星野混在一起，肉眼很難替它畫出界線。",
+      "mythology": "M56 是梅西耶星表中的編號，在新總表中也可用 NGC6779 查找。天琴座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 56",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-56/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6779 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=289.14796&dec=30.1845&fov=0.19817&format=jpg",
+      "alt": "天琴座 M56所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=289.14796&dec=30.1845&fov=0.19817&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6779",
+      "天琴座",
+      "球狀星團"
+    ],
+    "sky": [
+      289.14796,
+      30.1845,
+      33000
+    ],
+    "spanLy": 55.676,
+    "details": [
+      "追蹤每顆星數年內在天空上的位移，把移動方向相近的成員挑出來，星團輪廓會比單看照片清楚。",
+      "從地球看，天琴座 M56距離約 33,000 光年。以圖中約 5.8 角分的視直徑估算，相當於滿月視直徑的 0.19 倍。把角度換成弧度，再乘上距離，得到約 55.68 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認天琴座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m62",
+    "name": "蛇夫座 M62",
+    "englishName": "Messier 62",
+    "designation": "M62",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "核心略偏離整體輪廓的中心。它位於銀河內側，團內還發現高速自轉的毫秒脈衝星。",
+      "mythology": "M62 是梅西耶星表中的編號，在新總表中也可用 NGC6266 查找。蛇夫座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 62",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-62/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6266 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=255.3025&dec=-30.11236&fov=0.2665&format=jpg",
+      "alt": "蛇夫座 M62所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=255.3025&dec=-30.11236&fov=0.2665&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6266",
+      "蛇夫座",
+      "球狀星團"
+    ],
+    "sky": [
+      255.3025,
+      -30.11236,
+      22200
+    ],
+    "spanLy": 50.3702,
+    "details": [
+      "中子星從伴星取得氣體時也能取得角動量。長期吸積可以讓自轉越來越快，成為穩定的電波節拍器。",
+      "從地球看，蛇夫座 M62距離約 22,200 光年。以圖中約 7.8 角分的視直徑估算，相當於滿月視直徑的 0.26 倍。把角度換成弧度，再乘上距離，得到約 50.37 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認蛇夫座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m67",
+    "name": "巨蟹座 M67",
+    "englishName": "Messier 67",
+    "designation": "M67",
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "description": {
+      "science": "許多疏散星團早已分散，這一群卻存續了數十億年。它的年齡和化學成分適合拿來研究類太陽恆星。",
+      "mythology": "M67 是梅西耶星表中的編號，在新總表中也可用 NGC2682 查找。巨蟹座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 67",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-67/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC2682 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=132.83388&dec=11.81194&fov=1.1275&format=jpg",
+      "alt": "巨蟹座 M67所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=132.83388&dec=11.81194&fov=1.1275&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC2682",
+      "巨蟹座",
+      "疏散星團"
+    ],
+    "sky": [
+      132.83388,
+      11.81194,
+      2800
+    ],
+    "spanLy": 26.8781,
+    "details": [
+      "同時觀察還在燃燒氫的恆星、次巨星與紅巨星，便能比較相近初始條件下質量造成的演化差異。",
+      "從地球看，巨蟹座 M67距離約 2,800 光年。以圖中約 33 角分的視直徑估算，相當於滿月視直徑的 1.1 倍。把角度換成弧度，再乘上距離，得到約 26.88 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認巨蟹座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m71",
+    "name": "天箭座 M71",
+    "englishName": "Messier 71",
+    "designation": "M71",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "它的核心鬆散，重元素又比許多球狀星團豐富。過去天文學家曾為它屬於哪一類爭論多年。",
+      "mythology": "M71 是梅西耶星表中的編號，在新總表中也可用 NGC6838 查找。天箭座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 71",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-71/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6838 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=298.44212&dec=18.77839&fov=0.23575&format=jpg",
+      "alt": "天箭座 M71所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=298.44212&dec=18.77839&fov=0.23575&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6838",
+      "天箭座",
+      "球狀星團"
+    ],
+    "sky": [
+      298.44212,
+      18.77839,
+      13000
+    ],
+    "spanLy": 26.0927,
+    "details": [
+      "把亮度對顏色作圖，最明亮的主序星分布能透露年齡，補足僅憑外形分類時缺少的資訊。",
+      "從地球看，天箭座 M71距離約 13,000 光年。以圖中約 6.9 角分的視直徑估算，相當於滿月視直徑的 0.23 倍。把角度換成弧度，再乘上距離，得到約 26.09 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認天箭座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m80",
+    "name": "天蠍座 M80",
+    "englishName": "Messier 80",
+    "designation": "M80",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "核心非常擁擠，哈伯在裡面辨認出許多藍掉隊星。密集環境提高了恆星彼此近距離遭遇的機會。",
+      "mythology": "M80 是梅西耶星表中的編號，在新總表中也可用 NGC6093 查找。天蠍座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 80",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-80/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6093 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=244.26046&dec=-22.97511&fov=0.19475&format=jpg",
+      "alt": "天蠍座 M80所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=244.26046&dec=-22.97511&fov=0.19475&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6093",
+      "天蠍座",
+      "球狀星團"
+    ],
+    "sky": [
+      244.26046,
+      -22.97511,
+      28000
+    ],
+    "spanLy": 46.4258,
+    "details": [
+      "在紫外線影像中，較熱的藍星比周圍偏冷的紅巨星更突出，適合搜尋可見光下被淹沒的成員。",
+      "從地球看，天蠍座 M80距離約 28,000 光年。以圖中約 5.7 角分的視直徑估算，相當於滿月視直徑的 0.19 倍。把角度換成弧度，再乘上距離，得到約 46.43 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認天蠍座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m92",
+    "name": "武仙座 M92",
+    "englishName": "Messier 92",
+    "designation": "M92",
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "description": {
+      "science": "同在武仙座的 M13 更出名，M92 則以極低的重元素含量和古老的恆星著稱。",
+      "mythology": "M92 是梅西耶星表中的編號，在新總表中也可用 NGC6341 查找。武仙座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 92",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-92/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC6341 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=259.28029&dec=43.13653&fov=0.492&format=jpg",
+      "alt": "武仙座 M92所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=259.28029&dec=43.13653&fov=0.492&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC6341",
+      "武仙座",
+      "球狀星團"
+    ],
+    "sky": [
+      259.28029,
+      43.13653,
+      27000
+    ],
+    "spanLy": 113.0973,
+    "details": [
+      "比較兩團恆星的光譜，需要同時考慮溫度與元素含量。吸收線較弱有時只是恆星太熱，原子的狀態已經改變。",
+      "從地球看，武仙座 M92距離約 27,000 光年。以圖中約 14.4 角分的視直徑估算，相當於滿月視直徑的 0.48 倍。把角度換成弧度，再乘上距離，得到約 113.10 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認武仙座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
   }
 ]

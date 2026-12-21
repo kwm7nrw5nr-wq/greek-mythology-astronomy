@@ -61,7 +61,12 @@
     ],
     "image": {
       "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
-    }
+    },
+    "details": [
+      "銀河系的塵埃把大部分星光擋在視線之外。天文學家利用中性氫的電波訊號和恆星距離測量，一段一段拼起旋臂。我們從銀盤裡向外望，照片中的亮帶就是沿著盤面看見的大量恆星。",
+      "以銀河中心約 26,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 7.56 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
+    ]
   },
   {
     "id": "m31",
@@ -115,7 +120,12 @@
       "alt": "仙女座星系所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=10.685&dec=41.269&fov=4.6&format=jpg"
-    }
+    },
+    "details": [
+      "在暗空下，肉眼最容易看到的是中央那團柔和的亮光。長曝光後，兩側延伸出更長的盤面和暗色塵埃帶。畫面旁邊緊湊的小亮斑 M32 也是一座星系。",
+      "以仙女座星系約 2,500,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 727 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
+    ]
   },
   {
     "id": "m33",
@@ -165,7 +175,12 @@
       "alt": "三角座星系所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=23.462&dec=30.66&fov=1.9&format=jpg"
-    }
+    },
+    "details": [
+      "和仙女座星系相比，它缺少同樣突出的中央亮核。沿著旋臂能找到巨大的發光區 NGC 604，那裡的年輕大質量恆星讓周圍的氫持續發光。",
+      "以三角座星系約 3,000,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 873 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
+    ]
   },
   {
     "id": "lmc",
@@ -220,7 +235,12 @@
       "alt": "大麥哲倫星雲所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=80.89&dec=-69.756&fov=14.0&format=jpg"
-    }
+    },
+    "details": [
+      "這座鄰居裡有一條偏離中心的星棒，也有巨大而活躍的蜘蛛星雲。觀察同一個星系中的不同星團，距離差異相對小，方便比較真實亮度。",
+      "以大麥哲倫星雲約 163,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 47.4 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
+    ]
   },
   {
     "id": "smc",
@@ -270,7 +290,12 @@
       "alt": "小麥哲倫星雲所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=13.187&dec=-72.829&fov=8.0&format=jpg"
-    }
+    },
+    "details": [
+      "它與大麥哲倫星系之間有一座以氣體為主的橋。可見光裡看起來分開的兩小片星雲，在電波望遠鏡裡卻是互相牽動的系統。",
+      "以小麥哲倫星雲約 206,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 59.9 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
+    ]
   },
   {
     "id": "m51",
@@ -319,6 +344,11 @@
     },
     "aliases": [
       "渦旋星系"
+    ],
+    "details": [
+      "沿著靠近伴星系 NGC 5195 的那一條旋臂往回看，可以辨認深色塵埃帶和成串的年輕亮星。伴星系的引力擾動會改變盤面氣體分布，讓局部氣體受到壓縮，形成新的恆星。",
+      "以渦狀星系約 31,000,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 9,020 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
     ]
   },
   {
@@ -373,6 +403,11 @@
     "aliases": [
       "M87*",
       "室女座A星系"
+    ],
+    "details": [
+      "從星系中央延伸出的噴流，來自黑洞附近的磁場與高速粒子。事件視界望遠鏡拍到的亮環只佔核心極小的一部分，整座星系的照片無法直接分辨那圈光。",
+      "以室女座 A約 54,000,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 15,700 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
     ]
   },
   {
@@ -423,6 +458,1099 @@
       "alt": "草帽星系所在天區的數位巡天影像",
       "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.998&dec=-11.623&fov=0.3&format=jpg"
-    }
+    },
+    "details": [
+      "它的中央隆起很大，外圍卻有一道薄薄的塵埃環。從接近盤面的角度看，前方塵埃遮住背後星光，恰好在明亮隆起前畫出一道帽沿。",
+      "以草帽星系約 28,000,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 8,140 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
+      "觀察星系時，可以先辨認光線最集中的區域，接著沿外側找亮度突然下降的地方。暗帶可能是前景塵埃吸收了星光。將近紅外影像和可見光對照，就能看出哪些地方其實藏著許多恆星。"
+    ]
+  },
+  {
+    "id": "m32",
+    "name": "仙女座 M32",
+    "englishName": "Messier 32",
+    "designation": "M32",
+    "category": "galaxies",
+    "physical": {
+      "kind": "緻密橢圓星系"
+    },
+    "description": {
+      "science": "仙女座大星系旁的一顆橢圓亮斑，中央有密集的恆星和大質量黑洞。",
+      "mythology": "M32 是梅西耶星表中的編號，在新總表中也可用 NGC0221 查找。仙女座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 32",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-32/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC0221 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=10.67429&dec=40.86528&fov=0.26445&format=jpg",
+      "alt": "仙女座 M32所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=10.67429&dec=40.86528&fov=0.26445&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC0221",
+      "仙女座",
+      "緻密橢圓星系"
+    ],
+    "sky": [
+      10.67429,
+      40.86528,
+      2500000
+    ],
+    "spanLy": 5628.6868,
+    "details": [
+      "它的外層可能曾在近距離遭遇時被剝離。要檢驗這個想法，可以在大星系外圍搜尋化學成分相似的星流。",
+      "從地球看，仙女座 M32距離約 2,500,000 光年。以圖中約 7.74 角分的視直徑估算，相當於滿月視直徑的 0.26 倍。把角度換成弧度，再乘上距離，得到約 5,628.69 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認仙女座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m49",
+    "name": "室女座 M49",
+    "englishName": "Messier 49",
+    "designation": "M49",
+    "category": "galaxies",
+    "physical": {
+      "kind": "橢圓星系"
+    },
+    "description": {
+      "science": "平滑金黃的輪廓裡很難找到旋臂，外圍卻環繞著數量龐大的球狀星團。",
+      "mythology": "M49 是梅西耶星表中的編號，在新總表中也可用 NGC4472 查找。室女座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 49",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-49/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC4472 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.44483&dec=8.00047&fov=0.34884&format=jpg",
+      "alt": "室女座 M49所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.44483&dec=8.00047&fov=0.34884&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC4472",
+      "室女座",
+      "橢圓星系"
+    ],
+    "sky": [
+      187.44483,
+      8.00047,
+      60000000
+    ],
+    "spanLy": 178198.1166,
+    "details": [
+      "追蹤這些星團的運動，能把質量測量延伸到星系本體表面亮度太低、難以直接分析的地方。",
+      "從地球看，室女座 M49距離約 60,000,000 光年。以圖中約 10.21 角分的視直徑估算，相當於滿月視直徑的 0.34 倍。把角度換成弧度，再乘上距離，得到約 178,198.12 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認室女座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m58",
+    "name": "室女座 M58",
+    "englishName": "Messier 58",
+    "designation": "M58",
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "description": {
+      "science": "中心的長棒連著旋臂，核區還有活躍的能量來源。",
+      "mythology": "M58 是梅西耶星表中的編號，在新總表中也可用 NGC4579 查找。室女座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 58",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-58/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC4579 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.43133&dec=11.81819&fov=0.17117&format=jpg",
+      "alt": "室女座 M58所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.43133&dec=11.81819&fov=0.17117&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC4579",
+      "室女座",
+      "棒旋星系"
+    ],
+    "sky": [
+      189.43133,
+      11.81819,
+      62000000
+    ],
+    "spanLy": 90355.6954,
+    "details": [
+      "星棒旋轉時會對氣體施加力矩，讓部分氣體向內移動。中心有燃料並不保證一定形成新星，氣體還得冷卻和聚集。",
+      "從地球看，室女座 M58距離約 62,000,000 光年。以圖中約 5.01 角分的視直徑估算，相當於滿月視直徑的 0.17 倍。把角度換成弧度，再乘上距離，得到約 90,355.70 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認室女座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m60",
+    "name": "室女座 M60",
+    "englishName": "Messier 60",
+    "designation": "M60",
+    "category": "galaxies",
+    "physical": {
+      "kind": "橢圓星系"
+    },
+    "description": {
+      "science": "明亮的橢圓星系旁有一座螺旋星系 NGC 4647，兩者合稱 Arp 116。",
+      "mythology": "M60 是梅西耶星表中的編號，在新總表中也可用 NGC4649 查找。室女座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 60",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-60/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC4649 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=190.91658&dec=11.55269&fov=0.23165&format=jpg",
+      "alt": "室女座 M60所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=190.91658&dec=11.55269&fov=0.23165&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC4649",
+      "室女座",
+      "橢圓星系"
+    ],
+    "sky": [
+      190.91658,
+      11.55269,
+      54000000
+    ],
+    "spanLy": 106499.991,
+    "details": [
+      "若兩者曾經強烈交互作用，外圍可能留下扭曲或尾巴。投影上的相鄰本身不足以確定相遇過程。",
+      "從地球看，室女座 M60距離約 54,000,000 光年。以圖中約 6.78 角分的視直徑估算，相當於滿月視直徑的 0.23 倍。把角度換成弧度，再乘上距離，得到約 106,499.99 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認室女座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m63",
+    "name": "向日葵星系",
+    "englishName": "Messier 63",
+    "designation": "M63",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "短而斷續的旋臂拼出向日葵般的花紋，和渦狀星系的兩條長臂很不一樣。",
+      "mythology": "M63 是梅西耶星表中的編號，在新總表中也可用 NGC5055 查找。獵犬座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 63",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-63/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC5055 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=198.95554&dec=42.02928&fov=0.40419&format=jpg",
+      "alt": "向日葵星系所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=198.95554&dec=42.02928&fov=0.40419&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC5055",
+      "獵犬座",
+      "螺旋星系"
+    ],
+    "sky": [
+      198.95554,
+      42.02928,
+      27000000
+    ],
+    "spanLy": 92912.6027,
+    "details": [
+      "藍色亮結標示年輕恆星聚集處。換用近紅外光看較老的恆星，就能比較花瓣狀結構是否也出現在質量分布中。",
+      "從地球看，向日葵星系距離約 27,000,000 光年。以圖中約 11.83 角分的視直徑估算，相當於滿月視直徑的 0.39 倍。把角度換成弧度，再乘上距離，得到約 92,912.60 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認獵犬座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m64",
+    "name": "黑眼星系",
+    "englishName": "Messier 64",
+    "designation": "M64",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "核心前方的深色塵埃帶像一隻黑眼睛，外側氣體更朝著與內側相反的方向旋轉。",
+      "mythology": "M64 是梅西耶星表中的編號，在新總表中也可用 NGC4826 查找。后髮座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 64",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC4826 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=194.18183&dec=21.68297&fov=0.35943&format=jpg",
+      "alt": "黑眼星系所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=194.18183&dec=21.68297&fov=0.35943&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC4826",
+      "后髮座",
+      "螺旋星系"
+    ],
+    "sky": [
+      194.18183,
+      21.68297,
+      17000000
+    ],
+    "spanLy": 52022.4472,
+    "details": [
+      "這種反向運動能從光譜辨認。在兩股氣體交界的地方，碰撞壓縮有機會促成恆星誕生。",
+      "從地球看，黑眼星系距離約 17,000,000 光年。以圖中約 10.52 角分的視直徑估算，相當於滿月視直徑的 0.35 倍。把角度換成弧度，再乘上距離，得到約 52,022.45 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認后髮座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m74",
+    "name": "幽靈星系",
+    "englishName": "Messier 74",
+    "designation": "M74",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "兩條清楚的旋臂幾乎正對地球，適合沿著塵埃帶尋找新生星團。",
+      "mythology": "M74 是梅西耶星表中的編號，在新總表中也可用 NGC0628 查找。雙魚座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 74",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-74/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC0628 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=24.17396&dec=15.78367&fov=0.33791&format=jpg",
+      "alt": "幽靈星系所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=24.17396&dec=15.78367&fov=0.33791&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC0628",
+      "雙魚座",
+      "螺旋星系"
+    ],
+    "sky": [
+      24.17396,
+      15.78367,
+      32000000
+    ],
+    "spanLy": 92060.3003,
+    "details": [
+      "正面視角讓人容易辨認平面結構，代價是旋轉速度只有一小部分投向視線，推算真實轉速更依賴傾角。",
+      "從地球看，幽靈星系距離約 32,000,000 光年。以圖中約 9.89 角分的視直徑估算，相當於滿月視直徑的 0.33 倍。把角度換成弧度，再乘上距離，得到約 92,060.30 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認雙魚座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m77",
+    "name": "鯨魚座 M77",
+    "englishName": "Messier 77",
+    "designation": "M77",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "明亮的活動核心藏在塵埃後方，周圍的氣體受到強烈輻射照射。",
+      "mythology": "M77 是梅西耶星表中的編號，在新總表中也可用 NGC1068 查找。鯨魚座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 77",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-77/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC1068 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=40.66963&dec=-0.01328&fov=0.20876&format=jpg",
+      "alt": "鯨魚座 M77所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=40.66963&dec=-0.01328&fov=0.20876&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC1068",
+      "鯨魚座",
+      "螺旋星系"
+    ],
+    "sky": [
+      40.66963,
+      -0.01328,
+      45000000
+    ],
+    "spanLy": 79979.713,
+    "details": [
+      "高能輻射能沿遮蔽較少的方向逃出，照亮遠處氣體。不同方向的觀察者可能看到截然不同的核心光譜。",
+      "從地球看，鯨魚座 M77距離約 45,000,000 光年。以圖中約 6.11 角分的視直徑估算，相當於滿月視直徑的 0.2 倍。把角度換成弧度，再乘上距離，得到約 79,979.71 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認鯨魚座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m81",
+    "name": "波德星系",
+    "englishName": "Messier 81",
+    "designation": "M81",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "兩條旋臂繞著偏黃的中心展開。電波觀測還能看到它與鄰近星系之間的氫氣橋。",
+      "mythology": "M81 是梅西耶星表中的編號，在新總表中也可用 NGC3031 查找。大熊座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 81",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-81/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC3031 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=148.88821&dec=69.06531&fov=0.73902&format=jpg",
+      "alt": "波德星系所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=148.88821&dec=69.06531&fov=0.73902&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC3031",
+      "大熊座",
+      "螺旋星系"
+    ],
+    "sky": [
+      148.88821,
+      69.06531,
+      11600000
+    ],
+    "spanLy": 72986.1787,
+    "details": [
+      "這些氫氣在可見光照片裡很淡，卻記錄了潮汐拉扯。把視野拉到整個星系群，才能理解單張特寫以外的歷史。",
+      "從地球看，波德星系距離約 11,600,000 光年。以圖中約 21.63 角分的視直徑估算，相當於滿月視直徑的 0.72 倍。把角度換成弧度，再乘上距離，得到約 72,986.18 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認大熊座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m82",
+    "name": "雪茄星系",
+    "englishName": "Messier 82",
+    "designation": "M82",
+    "category": "galaxies",
+    "physical": {
+      "kind": "星暴星系"
+    },
+    "description": {
+      "science": "狹長的雪茄形星系中央正在大量形成恆星，發光氣體從盤面兩側向外噴出。",
+      "mythology": "M82 是梅西耶星表中的編號，在新總表中也可用 NGC3034 查找。大熊座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 82",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC3034 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=148.96971&dec=69.67939&fov=0.37549&format=jpg",
+      "alt": "雪茄星系所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=148.96971&dec=69.67939&fov=0.37549&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC3034",
+      "大熊座",
+      "星暴星系"
+    ],
+    "sky": [
+      148.96971,
+      69.67939,
+      12000000
+    ],
+    "spanLy": 38362.337,
+    "details": [
+      "大量年輕恆星的風和超新星把能量注入同一片氣體，推動跨越星系尺度的外流，把新合成的元素帶到盤面之外。",
+      "從地球看，雪茄星系距離約 12,000,000 光年。以圖中約 10.99 角分的視直徑估算，相當於滿月視直徑的 0.37 倍。把角度換成弧度，再乘上距離，得到約 38,362.34 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認大熊座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m83",
+    "name": "南天風車星系",
+    "englishName": "Messier 83",
+    "designation": "M83",
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "description": {
+      "science": "南天風車的旋臂布滿粉紅色發光區。天文學家在這裡記錄過多次超新星爆炸。",
+      "mythology": "M83 是梅西耶星表中的編號，在新總表中也可用 NGC5236 查找。長蛇座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 83",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-83/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC5236 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=204.25396&dec=-29.86542&fov=0.46501&format=jpg",
+      "alt": "南天風車星系所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=204.25396&dec=-29.86542&fov=0.46501&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC5236",
+      "長蛇座",
+      "棒旋星系"
+    ],
+    "sky": [
+      204.25396,
+      -29.86542,
+      15000000
+    ],
+    "spanLy": 59384.8278,
+    "details": [
+      "短壽的大質量恆星在出生地附近死亡，留下膨脹的氣殼。比較新生星區和殘骸的位置，有助追蹤恆星形成的先後。",
+      "從地球看，南天風車星系距離約 15,000,000 光年。以圖中約 13.61 角分的視直徑估算，相當於滿月視直徑的 0.45 倍。把角度換成弧度，再乘上距離，得到約 59,384.83 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認長蛇座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m94",
+    "name": "獵犬座 M94",
+    "englishName": "Messier 94",
+    "designation": "M94",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "核心外是一圈明亮的新生恆星，外側還有一層很淡的結構。",
+      "mythology": "M94 是梅西耶星表中的編號，在新總表中也可用 NGC4736 查找。獵犬座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 94",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-94/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC4736 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=192.72108&dec=41.12044&fov=0.26445&format=jpg",
+      "alt": "獵犬座 M94所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=192.72108&dec=41.12044&fov=0.26445&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC4736",
+      "獵犬座",
+      "螺旋星系"
+    ],
+    "sky": [
+      192.72108,
+      41.12044,
+      16000000
+    ],
+    "spanLy": 36023.5958,
+    "details": [
+      "不同曝光時間能把它拍成完全不同的模樣。紫外線有助找出年輕熱星，紅外線則能揭開被塵埃遮住的區域。",
+      "從地球看，獵犬座 M94距離約 16,000,000 光年。以圖中約 7.74 角分的視直徑估算，相當於滿月視直徑的 0.26 倍。把角度換成弧度，再乘上距離，得到約 36,023.60 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認獵犬座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m95",
+    "name": "獅子座 M95",
+    "englishName": "Messier 95",
+    "designation": "M95",
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "description": {
+      "science": "長棒穿過中心，兩端接上彎曲旋臂，核心附近另有一圈密集的新生恆星。",
+      "mythology": "M95 是梅西耶星表中的編號，在新總表中也可用 NGC3351 查找。獅子座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 95",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-95/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC3351 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=160.99042&dec=11.70381&fov=0.24702&format=jpg",
+      "alt": "獅子座 M95所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=160.99042&dec=11.70381&fov=0.24702&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC3351",
+      "獅子座",
+      "棒旋星系"
+    ],
+    "sky": [
+      160.99042,
+      11.70381,
+      33000000
+    ],
+    "spanLy": 69403.0177,
+    "details": [
+      "在某些半徑，氣體繞行和星棒圖樣的運動形成共振。氣體沿特定軌道聚集，能提供形成星環的條件。",
+      "從地球看，獅子座 M95距離約 33,000,000 光年。以圖中約 7.23 角分的視直徑估算，相當於滿月視直徑的 0.24 倍。把角度換成弧度，再乘上距離，得到約 69,403.02 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認獅子座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m96",
+    "name": "獅子座 M96",
+    "englishName": "Messier 96",
+    "designation": "M96",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "兩側旋臂的延伸程度不同，核心也偏離外層輪廓的幾何中心。",
+      "mythology": "M96 是梅西耶星表中的編號，在新總表中也可用 NGC3368 查找。獅子座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 96",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-96/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC3368 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=161.69058&dec=11.81994&fov=0.28222&format=jpg",
+      "alt": "獅子座 M96所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=161.69058&dec=11.81994&fov=0.28222&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC3368",
+      "獅子座",
+      "螺旋星系"
+    ],
+    "sky": [
+      161.69058,
+      11.81994,
+      35000000
+    ],
+    "spanLy": 84095.7811,
+    "details": [
+      "引力擾動可能把原本對稱的盤面拉歪。把它和同群的 M95 一起研究，有助找出鄰近星系留下的痕跡。",
+      "從地球看，獅子座 M96距離約 35,000,000 光年。以圖中約 8.26 角分的視直徑估算，相當於滿月視直徑的 0.28 倍。把角度換成弧度，再乘上距離，得到約 84,095.78 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認獅子座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m100",
+    "name": "后髮座 M100",
+    "englishName": "Messier 100",
+    "designation": "M100",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "優美的長旋臂上分布著造父變星。哈伯曾利用這些恆星測量這座星系的距離。",
+      "mythology": "M100 是梅西耶星表中的編號，在新總表中也可用 NGC4321 查找。后髮座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 100",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-100/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC4321 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=185.72846&dec=15.82181&fov=0.20842&format=jpg",
+      "alt": "后髮座 M100所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=185.72846&dec=15.82181&fov=0.20842&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC4321",
+      "后髮座",
+      "螺旋星系"
+    ],
+    "sky": [
+      185.72846,
+      15.82181,
+      56000000
+    ],
+    "spanLy": 99367.4121,
+    "details": [
+      "量出脈動週期就能推估恆星的真實光度。再和收到的亮度相比，校正塵埃吸收後就能推算距離。",
+      "從地球看，后髮座 M100距離約 56,000,000 光年。以圖中約 6.1 角分的視直徑估算，相當於滿月視直徑的 0.2 倍。把角度換成弧度，再乘上距離，得到約 99,367.41 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認后髮座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m101",
+    "name": "風車星系",
+    "englishName": "Messier 101",
+    "designation": "M101",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "正面朝向我們的風車星系，兩側旋臂並不對稱，外緣分布著特別巨大的發光氫區。",
+      "mythology": "M101 是梅西耶星表中的編號，在新總表中也可用 NGC5457 查找。大熊座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 101",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC5457 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=210.80225&dec=54.34894&fov=0.81966&format=jpg",
+      "alt": "風車星系所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=210.80225&dec=54.34894&fov=0.81966&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC5457",
+      "大熊座",
+      "螺旋星系"
+    ],
+    "sky": [
+      210.80225,
+      54.34894,
+      25000000
+    ],
+    "spanLy": 174460.2031,
+    "details": [
+      "附近伴星系的引力可能使氣體重新分布。觀測中性氫的速度，能追蹤延伸到明亮旋臂之外的擾動。",
+      "從地球看，風車星系距離約 25,000,000 光年。以圖中約 23.99 角分的視直徑估算，相當於滿月視直徑的 0.8 倍。把角度換成弧度，再乘上距離，得到約 174,460.20 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認大熊座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
+  },
+  {
+    "id": "m106",
+    "name": "獵犬座 M106",
+    "englishName": "Messier 106",
+    "designation": "M106",
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "description": {
+      "science": "除了普通旋臂，電波和 X 光還顯示另一對異常臂。核心附近的水分子發出強烈微波。",
+      "mythology": "M106 是梅西耶星表中的編號，在新總表中也可用 NGC4258 查找。獵犬座指從地球望去的天區。"
+    },
+    "sources": [
+      {
+        "title": "Hubble · Messier 106",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-106/",
+        "publisher": "NASA"
+      },
+      {
+        "title": "OpenNGC · NGC4258 座標與角尺度（轉換單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "渦狀星系",
+        "url": "galaxies.html#m51"
+      },
+      {
+        "url": "constellations.html",
+        "label": "星座與神話"
+      }
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=184.73958&dec=47.30397&fov=0.58015&format=jpg",
+      "alt": "獵犬座 M106所在天區巡天影像",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=184.73958&dec=47.30397&fov=0.58015&format=jpg",
+      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+    },
+    "aliases": [
+      "NGC4258",
+      "獵犬座",
+      "螺旋星系"
+    ],
+    "sky": [
+      184.73958,
+      47.30397,
+      24000000
+    ],
+    "spanLy": 118542.7628,
+    "details": [
+      "追蹤這些微波亮點的速度和位置變化，可以描繪環繞黑洞的薄盤，並以幾何方法獨立量出星系距離。",
+      "從地球看，獵犬座 M106距離約 24,000,000 光年。以圖中約 16.98 角分的視直徑估算，相當於滿月視直徑的 0.57 倍。把角度換成弧度，再乘上距離，得到約 118,542.76 光年的投影寬度。採用更長曝光時，原本埋在背景裡的微光也可能浮現，因此不同影像量出的邊緣會有差別。",
+      "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
+      "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認獵犬座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
+    ]
   }
 ]
