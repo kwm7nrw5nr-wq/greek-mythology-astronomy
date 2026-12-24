@@ -1552,5 +1552,1060 @@
       "試著分開看核心和外圍的顏色。大量較冷的老年恆星會讓整片星光偏黃，少數高溫年輕恆星則能在藍光裡格外搶眼。塵埃同樣會使穿過它的光變紅，需要搭配紅外線或光譜才能區分。",
       "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認獵犬座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
     ]
+  },
+  {
+    "id": "m65",
+    "name": "獅子三重星系之一",
+    "englishName": "Messier 65",
+    "designation": "M65",
+    "aliases": [
+      "NGC3623"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      169.733,
+      13.09236,
+      35000000
+    ],
+    "spanLy": 77783.507,
+    "description": {
+      "science": "一條狹長的暗帶沿著傾斜星盤延伸，明亮的核球從中央凸起。",
+      "mythology": "M65 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC3623 查到同一個目標。"
+    },
+    "details": [
+      "這座星系和 M66、NGC 3628 一起構成獅子座三重星系。三者在同一片天空裡，盤面的扭曲程度卻不相同。把照片縮到能同時容納三座星系，就容易比較各自的朝向與對稱性。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 7.64 角分，約為滿月視直徑的 0.25 倍。以約 35,000,000 光年的距離換算，照片中兩端相隔約 77,783.5 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=169.733&dec=13.09236&fov=0.26103&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=169.733&dec=13.09236&fov=0.26103&format=jpg",
+      "alt": "獅子三重星系之一的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "獅子座另一成員",
+        "url": "galaxies.html#m66"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 65",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-65/"
+      },
+      {
+        "title": "OpenNGC · NGC3623 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m66",
+    "name": "獅子座M66",
+    "englishName": "Messier 66",
+    "designation": "M66",
+    "aliases": [
+      "NGC3627"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      170.06233,
+      12.99153,
+      35000000
+    ],
+    "spanLy": 104661.5775,
+    "description": {
+      "science": "一側向外伸展的旋臂特別顯眼，外觀和附近的 M65 截然不同。",
+      "mythology": "M66 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC3627 查到同一個目標。"
+    },
+    "details": [
+      "鄰居經過時，靠近與遠離鄰居的兩側受到的引力略有不同。這種差別能把星盤拉歪，也能使氣體局部聚集。沿著旋臂追蹤藍色亮結，可以找出近期恆星形成活躍的區域。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 10.28 角分，約為滿月視直徑的 0.34 倍。以約 35,000,000 光年的距離換算，照片中兩端相隔約 104,661.6 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=170.06233&dec=12.99153&fov=0.35123&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=170.06233&dec=12.99153&fov=0.35123&format=jpg",
+      "alt": "獅子座M66的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "獅子座另一成員",
+        "url": "galaxies.html#m65"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 66",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-66/"
+      },
+      {
+        "title": "OpenNGC · NGC3627 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m88",
+    "name": "后髮座M88",
+    "englishName": "Messier 88",
+    "designation": "M88",
+    "aliases": [
+      "NGC4501"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      187.9965,
+      14.42039,
+      63000000
+    ],
+    "spanLy": 158519.5293,
+    "description": {
+      "science": "盤面傾斜的螺旋星系，緊繞的旋臂包住明亮的活動星系核。",
+      "mythology": "M88 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4501 查到同一個目標。"
+    },
+    "details": [
+      "核心附近的少量氣體在落向黑洞的途中釋放能量，照亮周圍雲氣。從星系全貌一路向內放大，可以比較分散在旋臂的年輕星團和集中在極小區域的核心光源。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 8.65 角分，約為滿月視直徑的 0.29 倍。以約 63,000,000 光年的距離換算，照片中兩端相隔約 158,519.5 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.9965&dec=14.42039&fov=0.29554&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.9965&dec=14.42039&fov=0.29554&format=jpg",
+      "alt": "后髮座M88的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 88",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-88/"
+      },
+      {
+        "title": "OpenNGC · NGC4501 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m90",
+    "name": "室女座M90",
+    "englishName": "Messier 90",
+    "designation": "M90",
+    "aliases": [
+      "NGC4569"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      189.20746,
+      13.16294,
+      59000000
+    ],
+    "spanLy": 156521.1273,
+    "description": {
+      "science": "雖然距離遙遠，它的光譜線卻偏向波長較短的藍端。",
+      "mythology": "M90 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4569 查到同一個目標。"
+    },
+    "details": [
+      "星系團裡的成員在共同的引力場中運動。若朝我們而來的速度分量大於宇宙膨脹造成的退行速度，就能看到藍移。只用紅移換算這座星系的距離會產生嚴重偏差。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 9.12 角分，約為滿月視直徑的 0.3 倍。以約 59,000,000 光年的距離換算，照片中兩端相隔約 156,521.1 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.20746&dec=13.16294&fov=0.3116&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.20746&dec=13.16294&fov=0.3116&format=jpg",
+      "alt": "室女座M90的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 90",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-90/"
+      },
+      {
+        "title": "OpenNGC · NGC4569 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m108",
+    "name": "衝浪板星系",
+    "englishName": "Messier 108",
+    "designation": "M108",
+    "aliases": [
+      "NGC3556"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "sky": [
+      167.87904,
+      55.67411,
+      46000000
+    ],
+    "spanLy": 53255.8132,
+    "description": {
+      "science": "從地球看來幾乎側向的星盤，被厚厚的塵埃分隔成許多明暗相間的小塊。",
+      "mythology": "M108 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC3556 查到同一個目標。"
+    },
+    "details": [
+      "沿盤面望去，視線會穿過大量星際物質。塵埃後方的亮星受到遮蔽，許多本來位在不同旋臂的恆星也會投影在一起。要辨認它的中央棒，得加入其他波段和氣體運動資料。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 3.98 角分，約為滿月視直徑的 0.13 倍。以約 46,000,000 光年的距離換算，照片中兩端相隔約 53,255.8 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=167.87904&dec=55.67411&fov=0.13598&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=167.87904&dec=55.67411&fov=0.13598&format=jpg",
+      "alt": "衝浪板星系的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 108",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-108/"
+      },
+      {
+        "title": "OpenNGC · NGC3556 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m109",
+    "name": "大熊座M109",
+    "englishName": "Messier 109",
+    "designation": "M109",
+    "aliases": [
+      "NGC3992"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "sky": [
+      179.39992,
+      53.37453,
+      60000000
+    ],
+    "spanLy": 140848.0706,
+    "description": {
+      "science": "一道明亮的長棒穿過核心，旋臂從兩端附近彎向外側。",
+      "mythology": "M109 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC3992 查到同一個目標。"
+    },
+    "details": [
+      "以北斗七星中的天璣定位，就能在附近找到它的方向。天璣是銀河系內的前景星，星系則在遠得多的地方。試著將地圖轉到星盤正上方，辨認棒端如何連上旋臂。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 8.07 角分，約為滿月視直徑的 0.27 倍。以約 60,000,000 光年的距離換算，照片中兩端相隔約 140,848.1 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=179.39992&dec=53.37453&fov=0.27572&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=179.39992&dec=53.37453&fov=0.27572&format=jpg",
+      "alt": "大熊座M109的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 109",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-109/"
+      },
+      {
+        "title": "OpenNGC · NGC3992 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m84",
+    "name": "室女座M84",
+    "englishName": "Messier 84",
+    "designation": "M84",
+    "aliases": [
+      "NGC4374"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "橢圓星系"
+    },
+    "sky": [
+      186.26558,
+      12.88697,
+      60000000
+    ],
+    "spanLy": 129328.8976,
+    "description": {
+      "science": "看似平滑的星光中藏著一個活動核心，電波影像能看見從兩側延伸的噴流。",
+      "mythology": "M84 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4374 查到同一個目標。"
+    },
+    "details": [
+      "哈伯曾把光譜儀對準非常靠近星系中心的氣體。光譜線在核心兩側朝相反方向偏移，顯示氣體高速旋轉。將速度和距中心的半徑結合，就能估計中央黑洞的質量。",
+      "從核心向外看，亮度會逐漸下降，最外圍的星光很容易消失在背景中。比較不同曝光時間的照片時，先對準核心和前景亮星，再尋找邊緣是否有微弱的弧線或不對稱結構。",
+      "從地球看，這個目標的長軸約占 7.41 角分，約為滿月視直徑的 0.25 倍。以約 60,000,000 光年的距離換算，照片中兩端相隔約 129,328.9 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=186.26558&dec=12.88697&fov=0.25317&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=186.26558&dec=12.88697&fov=0.25317&format=jpg",
+      "alt": "室女座M84的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 84",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-84/"
+      },
+      {
+        "title": "OpenNGC · NGC4374 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m86",
+    "name": "室女座M86",
+    "englishName": "Messier 86",
+    "designation": "M86",
+    "aliases": [
+      "NGC4406"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "早型星系"
+    },
+    "sky": [
+      186.54892,
+      12.94622,
+      52000000
+    ],
+    "spanLy": 174404.9344,
+    "description": {
+      "science": "它快速穿過室女座星系團，身後拖著一條由熱氣體形成的長尾。",
+      "mythology": "M86 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4406 查到同一個目標。"
+    },
+    "details": [
+      "星系本身和團內氣體相對運動時，迎面而來的壓力會剝離外層氣體。恆星很少直接受到這股壓力影響。因此在可見光中圓滑的輪廓，到了 X 光影像上可能完全不對稱。",
+      "從核心向外看，亮度會逐漸下降，最外圍的星光很容易消失在背景中。比較不同曝光時間的照片時，先對準核心和前景亮星，再尋找邊緣是否有微弱的弧線或不對稱結構。",
+      "從地球看，這個目標的長軸約占 11.53 角分，約為滿月視直徑的 0.38 倍。以約 52,000,000 光年的距離換算，照片中兩端相隔約 174,404.9 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=186.54892&dec=12.94622&fov=0.39394&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=186.54892&dec=12.94622&fov=0.39394&format=jpg",
+      "alt": "室女座M86的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 86",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-86/"
+      },
+      {
+        "title": "OpenNGC · NGC4406 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m89",
+    "name": "室女座M89",
+    "englishName": "Messier 89",
+    "designation": "M89",
+    "aliases": [
+      "NGC4552"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "橢圓星系"
+    },
+    "sky": [
+      188.91587,
+      12.55633,
+      50000000
+    ],
+    "spanLy": 118246.0568,
+    "description": {
+      "science": "從地球方向看幾乎是一個正圓，外圍卻有非常微弱的殼狀結構。",
+      "mythology": "M89 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4552 查到同一個目標。"
+    },
+    "details": [
+      "一顆橄欖球若把長軸正對觀察者，看起來也很圓。要推斷真實的立體形狀，得測量不同位置的恆星速度。暗淡外殼還能用來尋找過去與其他星系交會的痕跡。",
+      "從核心向外看，亮度會逐漸下降，最外圍的星光很容易消失在背景中。比較不同曝光時間的照片時，先對準核心和前景亮星，再尋找邊緣是否有微弱的弧線或不對稱結構。",
+      "從地球看，這個目標的長軸約占 8.13 角分，約為滿月視直徑的 0.27 倍。以約 50,000,000 光年的距離換算，照片中兩端相隔約 118,246.1 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=188.91587&dec=12.55633&fov=0.27777&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=188.91587&dec=12.55633&fov=0.27777&format=jpg",
+      "alt": "室女座M89的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 89",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-89/"
+      },
+      {
+        "title": "OpenNGC · NGC4552 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m91",
+    "name": "后髮座M91",
+    "englishName": "Messier 91",
+    "designation": "M91",
+    "aliases": [
+      "NGC4548"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "sky": [
+      188.86021,
+      14.49633,
+      60000000
+    ],
+    "spanLy": 96865.7735,
+    "description": {
+      "science": "明顯的星棒與較淡的旋臂相連，在梅西耶星表中是較難觀察的目標。",
+      "mythology": "M91 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4548 查到同一個目標。"
+    },
+    "details": [
+      "整座星系的光分散在一大片天空中，即使總亮度相同，也比光線集中在一點的恆星更難看清。觀察時把注意力先放在長棒，再向兩端追蹤微弱的彎曲結構。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 5.55 角分，約為滿月視直徑的 0.18 倍。以約 60,000,000 光年的距離換算，照片中兩端相隔約 96,865.8 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=188.86021&dec=14.49633&fov=0.18962&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=188.86021&dec=14.49633&fov=0.18962&format=jpg",
+      "alt": "后髮座M91的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 91",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-91/"
+      },
+      {
+        "title": "OpenNGC · NGC4548 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m98",
+    "name": "后髮座M98",
+    "englishName": "Messier 98",
+    "designation": "M98",
+    "aliases": [
+      "NGC4192"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      183.45121,
+      14.90033,
+      44000000
+    ],
+    "spanLy": 141301.8562,
+    "description": {
+      "science": "這座星系的盤面和視線夾角很小，外緣顯得又細又長。",
+      "mythology": "M98 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4192 查到同一個目標。"
+    },
+    "details": [
+      "若星盤近似圓形，觀測到的短軸與長軸比例可以粗估傾角。厚盤和中央核球會讓短軸顯得更寬，這也是同一張照片用不同亮度門檻測量時，推算角度會改變的原因。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 11.04 角分，約為滿月視直徑的 0.37 倍。以約 44,000,000 光年的距離換算，照片中兩端相隔約 141,301.9 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=183.45121&dec=14.90033&fov=0.3772&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=183.45121&dec=14.90033&fov=0.3772&format=jpg",
+      "alt": "后髮座M98的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 98",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-98/"
+      },
+      {
+        "title": "OpenNGC · NGC4192 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m99",
+    "name": "后髮座風車星系",
+    "englishName": "Messier 99",
+    "designation": "M99",
+    "aliases": [
+      "NGC4254"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      184.70667,
+      14.4165,
+      55000000
+    ],
+    "spanLy": 80634.2114,
+    "description": {
+      "science": "幾乎迎面向著我們的旋臂中，有一條比其他旋臂伸得更遠。",
+      "mythology": "M99 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4254 查到同一個目標。"
+    },
+    "details": [
+      "把影像繞核心轉半圈，原圖與旋轉後的影像無法完全重疊。這種不對稱可以量化，再與星系周圍的氣體分布比較，研究潮汐作用或高速經過團內氣體可能帶來的影響。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 5.04 角分，約為滿月視直徑的 0.17 倍。以約 55,000,000 光年的距離換算，照片中兩端相隔約 80,634.2 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=184.70667&dec=14.4165&fov=0.1722&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=184.70667&dec=14.4165&fov=0.1722&format=jpg",
+      "alt": "后髮座風車星系的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 99",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-99/"
+      },
+      {
+        "title": "OpenNGC · NGC4254 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "name": "鹿豹座NGC2403",
+    "englishName": "Caldwell 7",
+    "designation": "C7",
+    "aliases": [
+      "NGC2403"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      114.21417,
+      65.60256,
+      12000000
+    ],
+    "spanLy": 69638.6372,
+    "description": {
+      "science": "疏鬆的旋臂散布許多年輕星團，還有一大片明亮的電離氫區。",
+      "mythology": "C7 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC2403 查到同一個目標。"
+    },
+    "details": [
+      "這座星系裡曾發生明亮的超新星。把爆炸之前與之後的照片精確對齊，研究者能在舊照片上尋找消失的恆星，從原來的顏色與亮度推斷它在生命最後階段的狀態。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 19.95 角分，約為滿月視直徑的 0.66 倍。以約 12,000,000 光年的距離換算，照片中兩端相隔約 69,638.6 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=114.21417&dec=65.60256&fov=0.68162&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=114.21417&dec=65.60256&fov=0.68162&format=jpg",
+      "alt": "鹿豹座NGC2403的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 7",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-7/"
+      },
+      {
+        "title": "OpenNGC · NGC2403 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "name": "煙火星系",
+    "englishName": "Caldwell 12",
+    "designation": "C12",
+    "aliases": [
+      "NGC6946"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      308.718,
+      60.15392,
+      15000000
+    ],
+    "spanLy": 49741.8837,
+    "description": {
+      "science": "這座正面展開的星系曾多次出現超新星，因而有了煙火的外號。",
+      "mythology": "C12 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC6946 查到同一個目標。"
+    },
+    "details": [
+      "大質量恆星在短暫一生結束時可能發生核心塌縮。若一座星系近期形成大量恆星，往後便有更多這類爆炸可供觀察。前景塵埃仍會遮住一些事件，實際次數可能高於觀測紀錄。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 11.4 角分，約為滿月視直徑的 0.38 倍。以約 15,000,000 光年的距離換算，照片中兩端相隔約 49,741.9 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=308.718&dec=60.15392&fov=0.3895&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=308.718&dec=60.15392&fov=0.3895&format=jpg",
+      "alt": "煙火星系的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 12",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-12/"
+      },
+      {
+        "title": "OpenNGC · NGC6946 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c23",
+    "name": "銀色薄片星系",
+    "englishName": "Caldwell 23",
+    "designation": "C23",
+    "aliases": [
+      "NGC0891"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      35.63921,
+      42.34914,
+      35000000
+    ],
+    "spanLy": 132659.5676,
+    "description": {
+      "science": "這座側向我們的星系有一道深暗的塵埃帶，從中央隆起的前方橫越。",
+      "mythology": "C23 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC0891 查到同一個目標。"
+    },
+    "details": [
+      "盤面上方也能找到伸出的塵埃細絲。大質量恆星的風和爆炸有機會把盤內物質送到較高處。從側面看，這些偏離薄盤的結構特別容易與盤面區分。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 13.03 角分，約為滿月視直徑的 0.43 倍。以約 35,000,000 光年的距離換算，照片中兩端相隔約 132,659.6 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=35.63921&dec=42.34914&fov=0.44519&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=35.63921&dec=42.34914&fov=0.44519&format=jpg",
+      "alt": "銀色薄片星系的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 23",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-23/"
+      },
+      {
+        "title": "OpenNGC · NGC0891 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c77",
+    "name": "半人馬座A",
+    "englishName": "Caldwell 77",
+    "designation": "C77",
+    "aliases": [
+      "NGC5128",
+      "Centaurus A"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "特殊橢圓星系"
+    },
+    "sky": [
+      201.36508,
+      -43.01911,
+      11000000
+    ],
+    "spanLy": 82810.0552,
+    "description": {
+      "science": "一條厚重的塵埃帶斜切發亮的星體，中央黑洞附近還向兩極送出高速噴流。",
+      "mythology": "C77 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC5128 查到同一個目標。"
+    },
+    "details": [
+      "這座星系很可能經歷過合併。可見光裡最醒目的是暗帶，換到電波則能追蹤延伸到星系以外的巨大瓣狀結構。共同觀察兩種波段，才能比較核心活動與外圍氣體的尺度。",
+      "從核心向外看，亮度會逐漸下降，最外圍的星光很容易消失在背景中。比較不同曝光時間的照片時，先對準核心和前景亮星，再尋找邊緣是否有微弱的弧線或不對稱結構。",
+      "從地球看，這個目標的長軸約占 25.88 角分，約為滿月視直徑的 0.86 倍。以約 11,000,000 光年的距離換算，照片中兩端相隔約 82,810.1 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=201.36508&dec=-43.01911&fov=0.88423&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=201.36508&dec=-43.01911&fov=0.88423&format=jpg",
+      "alt": "半人馬座A的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 77",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-77/"
+      },
+      {
+        "title": "OpenNGC · NGC5128 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c83",
+    "name": "南天銀盤星系",
+    "englishName": "Caldwell 83",
+    "designation": "C83",
+    "aliases": [
+      "NGC4945"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "螺旋星系"
+    },
+    "sky": [
+      196.3645,
+      -49.46822,
+      12000000
+    ],
+    "spanLy": 81437.0629,
+    "description": {
+      "science": "長而窄的盤面覆著厚重塵埃，內部卻藏著強烈的核心活動。",
+      "mythology": "C83 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC4945 查到同一個目標。"
+    },
+    "details": [
+      "若只看可見光，很容易低估核心釋放的能量。較高能量的 X 光能穿透一部分遮蔽物，紅外線則能看見受熱塵埃重新放出的輻射。兩種訊號為隱藏的活動星系核提供互補線索。",
+      "試著從核心沿著長軸向外看，先找出明亮恆星集中的區域，再留意哪一側的星光突然變暗。改從側面觀察三維模型，角度會改變盤面與中央隆起重疊的程度。",
+      "從地球看，這個目標的長軸約占 23.33 角分，約為滿月視直徑的 0.78 倍。以約 12,000,000 光年的距離換算，照片中兩端相隔約 81,437.1 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=196.3645&dec=-49.46822&fov=0.79711&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=196.3645&dec=-49.46822&fov=0.79711&format=jpg",
+      "alt": "南天銀盤星系的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 83",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-83/"
+      },
+      {
+        "title": "OpenNGC · NGC4945 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
   }
 ]

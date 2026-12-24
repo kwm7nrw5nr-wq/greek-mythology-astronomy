@@ -11,7 +11,7 @@ function filtered(){const q=norm(search?.value);const list=items.filter(x=>(!par
 function fact(dl,label,value){if(value===null||value===undefined||value==="")return;const wrap=el("div");wrap.append(el("dt","",label),el("dd","",value));dl.append(wrap)}
 function detail(x){const box=el("section","astro-detail");box.id=x.id;box.setAttribute("aria-label",x.name+"詳細資料");if(new URLSearchParams(location.search).get('from')==='cosmos'){
  const back=el('a','astro-pill atlas-back','← 返回剛才的地圖');
- back.href='cosmos.html#'+x.id;
+ back.href='cosmos.html#'+(catalog==='satellites'&&['europa','hydra'].includes(x.id)?'sat-':'')+x.id;
  if(document.referrer && new URL(document.referrer).pathname.endsWith('/cosmos.html'))back.onclick=e=>{e.preventDefault();history.back()};
  box.append(back)
 }
@@ -27,8 +27,8 @@ if(x.details){
 }
 for(const [heading,body] of [["科學介紹",x.description.science],["命名與神話",x.description.mythology]])box.append(el("h4","",heading),el("p","",body));
 if(x.physical?.discoverer)box.append(el("p","astro-discoverer","發現者："+x.physical.discoverer));
-if(x.related?.length){const rel=el("div","astro-related");rel.setAttribute("aria-label",x.name+"相關通道");rel.append(el("h4","","相關通道"));const links=el("div","astro-links");if(["stars","planets","nebulae","clusters","galaxies","structures","dwarf-planets","dwarf-candidates","small-bodies"].includes(catalog)){
- const map=el("a","astro-pill","在 3D 地圖定位 ↗");map.href="cosmos.html#"+x.id;links.append(map)
+if(x.related?.length){const rel=el("div","astro-related");rel.setAttribute("aria-label",x.name+"相關通道");rel.append(el("h4","","相關通道"));const links=el("div","astro-links");if(["stars","planets","nebulae","clusters","galaxies","structures","dwarf-planets","dwarf-candidates","small-bodies","satellites"].includes(catalog)){
+ const map=el("a","astro-pill","在 3D 地圖定位 ↗");map.href="cosmos.html#"+(catalog==="satellites"&&["europa","hydra"].includes(x.id)?"sat-":"")+x.id;links.append(map)
 }
 for(const link of x.related){const a=el("a","astro-pill",link.label+" ↗");a.href=link.url;links.append(a)}rel.append(links);box.append(rel)}
 const credit=el("p","astro-image-credit","圖片來源："+(x.image?.credit||"來源待補")+"。"+(x.image?.imageId?" 影像編號："+x.image.imageId+"。":""));box.append(credit);

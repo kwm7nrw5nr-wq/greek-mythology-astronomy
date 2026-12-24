@@ -1543,5 +1543,690 @@
       "若要辨認成員，可以先把每顆恆星的顏色和亮度標在圖上。距離相近的群星會沿著恆星演化的規律排成曲線。偏離曲線的星點可能是前景星，也可能是兩顆靠得太近、光線混在一起的雙星。",
       "在圖鑑開啟巡天原圖，再對照參考資料裡的哈伯影像。先辨認武仙座這片天區中最亮的幾個特徵，再找出特寫涵蓋的範圍。地圖的光點用來表現整體形狀，無法逐顆對應照片裡的恆星。"
     ]
+  },
+  {
+    "id": "m9",
+    "name": "蛇夫座M9",
+    "englishName": "Messier 9",
+    "designation": "M9",
+    "aliases": [
+      "NGC6333"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      259.79908,
+      -18.51625,
+      25000
+    ],
+    "spanLy": 50.1782,
+    "description": {
+      "science": "銀河中心方向的塵埃削弱了這團古老星光，旁邊還有巴納德 64 暗星雲。",
+      "mythology": "M9 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC6333 查到同一個目標。"
+    },
+    "details": [
+      "在寬視野照片中，一側的星點似乎忽然消失。把可見光換成較能穿過塵埃的紅外光，部分躲在後面的星星就會重新顯現。這提供了一種分辨星團邊界與前景遮蔽的方法。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 6.9 角分，約為滿月視直徑的 0.23 倍。以約 25,000 光年的距離換算，照片中兩端相隔約 50.2 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=259.79908&dec=-18.51625&fov=0.23575&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=259.79908&dec=-18.51625&fov=0.23575&format=jpg",
+      "alt": "蛇夫座M9的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 9",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-9/"
+      },
+      {
+        "title": "OpenNGC · NGC6333 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m14",
+    "name": "蛇夫座M14",
+    "englishName": "Messier 14",
+    "designation": "M14",
+    "aliases": [
+      "NGC6402"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      264.40067,
+      -3.24592,
+      29000
+    ],
+    "spanLy": 83.514,
+    "description": {
+      "science": "星團中曾有一顆新星在短時間內大幅增亮，過了多年才從舊照片被認出。",
+      "mythology": "M14 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC6402 查到同一個目標。"
+    },
+    "details": [
+      "白矮星能從伴星身上吸走氣體。氣體在表面累積到一定程度，便可能突然發生核反應，整個系統也跟著變亮。比對歷年影像時，格外醒目的星點有時只在少數幾張照片裡出現。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 9.9 角分，約為滿月視直徑的 0.33 倍。以約 29,000 光年的距離換算，照片中兩端相隔約 83.5 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=264.40067&dec=-3.24592&fov=0.33825&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=264.40067&dec=-3.24592&fov=0.33825&format=jpg",
+      "alt": "蛇夫座M14的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 14",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-14/"
+      },
+      {
+        "title": "OpenNGC · NGC6402 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m68",
+    "name": "長蛇座M68",
+    "englishName": "Messier 68",
+    "designation": "M68",
+    "aliases": [
+      "NGC4590"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      189.86671,
+      -26.74303,
+      33000
+    ],
+    "spanLy": 63.3555,
+    "description": {
+      "science": "數量龐大的古老恆星在這裡互相吸引，共同繞著銀河系運行。",
+      "mythology": "M68 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC4590 查到同一個目標。"
+    },
+    "details": [
+      "一張照片無法直接告訴我們這個系統的深度。看似緊貼的兩點可能相隔數十光年。天文學家從許多成員的光譜量出速度分布，藉此推估維持整個系統所需的質量。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 6.6 角分，約為滿月視直徑的 0.22 倍。以約 33,000 光年的距離換算，照片中兩端相隔約 63.4 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.86671&dec=-26.74303&fov=0.2255&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.86671&dec=-26.74303&fov=0.2255&format=jpg",
+      "alt": "長蛇座M68的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 68",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-68/"
+      },
+      {
+        "title": "OpenNGC · NGC4590 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m69",
+    "name": "人馬座M69",
+    "englishName": "Messier 69",
+    "designation": "M69",
+    "aliases": [
+      "NGC6637"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      277.84679,
+      -32.34797,
+      29700
+    ],
+    "spanLy": 49.2445,
+    "description": {
+      "science": "在銀河系古老的球狀星團之中，它的重元素含量特別高。",
+      "mythology": "M69 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC6637 查到同一個目標。"
+    },
+    "details": [
+      "天文學把氫和氦以外的元素統稱為金屬。在這批恆星誕生以前，附近可能已有多代大質量恆星走完一生，把新合成的物質送回氣體裡。金屬含量因此也能透露形成環境。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 5.7 角分，約為滿月視直徑的 0.19 倍。以約 29,700 光年的距離換算，照片中兩端相隔約 49.2 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=277.84679&dec=-32.34797&fov=0.19475&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=277.84679&dec=-32.34797&fov=0.19475&format=jpg",
+      "alt": "人馬座M69的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 69",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-69/"
+      },
+      {
+        "title": "OpenNGC · NGC6637 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m75",
+    "name": "人馬座M75",
+    "englishName": "Messier 75",
+    "designation": "M75",
+    "aliases": [
+      "NGC6864"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      301.52017,
+      -21.92222,
+      67500
+    ],
+    "spanLy": 70.6858,
+    "description": {
+      "science": "遙遠而高度集中的星團，亮度在接近核心時迅速升高。",
+      "mythology": "M75 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC6864 查到同一個目標。"
+    },
+    "details": [
+      "若望遠鏡無法分開彼此靠近的星點，多顆普通恆星就會混成一顆看似特別亮的星。研究者能在原圖中加入已知亮度的模擬星點，再檢查能找回多少，估算擁擠造成的偏差。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 3.6 角分，約為滿月視直徑的 0.12 倍。以約 67,500 光年的距離換算，照片中兩端相隔約 70.7 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=301.52017&dec=-21.92222&fov=0.123&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=301.52017&dec=-21.92222&fov=0.123&format=jpg",
+      "alt": "人馬座M75的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 75",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-75/"
+      },
+      {
+        "title": "OpenNGC · NGC6864 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m79",
+    "name": "天兔座M79",
+    "englishName": "Messier 79",
+    "designation": "M79",
+    "aliases": [
+      "NGC1904"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      81.04413,
+      -24.52422,
+      41000
+    ],
+    "spanLy": 85.8702,
+    "description": {
+      "science": "許多同類星團朝銀河中心聚集，它卻出現在冬季獵戶座腳下的另一側天空。",
+      "mythology": "M79 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC1904 查到同一個目標。"
+    },
+    "details": [
+      "這個位置使它成為探索銀河外圍歷史的好對象。要判斷它是否曾經屬於其他星系，必須同時比較空間運動與元素組成，單憑它出現在冬季的天空還不能下結論。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 7.2 角分，約為滿月視直徑的 0.24 倍。以約 41,000 光年的距離換算，照片中兩端相隔約 85.9 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=81.04413&dec=-24.52422&fov=0.246&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=81.04413&dec=-24.52422&fov=0.246&format=jpg",
+      "alt": "天兔座M79的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 79",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-79/"
+      },
+      {
+        "title": "OpenNGC · NGC1904 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "m107",
+    "name": "蛇夫座M107",
+    "englishName": "Messier 107",
+    "designation": "M107",
+    "aliases": [
+      "NGC6171"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      248.133,
+      -13.05364,
+      20000
+    ],
+    "spanLy": 45.3786,
+    "description": {
+      "science": "鬆散的外層讓背景星野透了出來，中心也能分辨出許多個別星點。",
+      "mythology": "M107 是它在梅西耶星表中的編號，在《星雲和星團新總表》中可以用 NGC6171 查到同一個目標。"
+    },
+    "details": [
+      "在照片中央和邊緣各畫一個大小相同的圈，計算裡面的亮星。再到星團以外也畫一個圈，估算背景的貢獻。扣掉背景之後，就能描出成員數量如何隨半徑變化。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 7.8 角分，約為滿月視直徑的 0.26 倍。以約 20,000 光年的距離換算，照片中兩端相隔約 45.4 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=248.133&dec=-13.05364&fov=0.2665&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=248.133&dec=-13.05364&fov=0.2665&format=jpg",
+      "alt": "蛇夫座M107的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 107",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-107/"
+      },
+      {
+        "title": "OpenNGC · NGC6171 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "name": "仙王座NGC188",
+    "englishName": "Caldwell 1",
+    "designation": "C1",
+    "aliases": [
+      "NGC0188"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "sky": [
+      11.86471,
+      85.26964,
+      5400
+    ],
+    "spanLy": 27.8031,
+    "description": {
+      "science": "這一群星靠近北天極，在眾多疏散星團裡以高齡著稱。",
+      "mythology": "C1 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC0188 查到同一個目標。"
+    },
+    "details": [
+      "銀盤裡的大分子雲能在經過時擾動星團，恆星彼此交換能量也會讓外側成員慢慢逃逸。仍然聚在一起的老疏散星團，能幫助研究者了解什麼條件有利於星團長期留存。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 17.7 角分，約為滿月視直徑的 0.59 倍。以約 5,400 光年的距離換算，照片中兩端相隔約 27.8 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=11.86471&dec=85.26964&fov=0.60475&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=11.86471&dec=85.26964&fov=0.60475&format=jpg",
+      "alt": "仙王座NGC188的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 1",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-1/"
+      },
+      {
+        "title": "OpenNGC · NGC0188 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c80",
+    "name": "半人馬座ω",
+    "englishName": "Caldwell 80",
+    "designation": "C80",
+    "aliases": [
+      "NGC5139",
+      "歐米伽星團",
+      "Omega Centauri",
+      "半人馬座歐米茄"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      201.69121,
+      -47.47686,
+      17000
+    ],
+    "spanLy": 133.5177,
+    "description": {
+      "science": "巨大的球狀星團裡住著化學成分各異的恆星，並非所有成員都在同一批氣體裡誕生。",
+      "mythology": "C80 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC5139 查到同一個目標。"
+    },
+    "details": [
+      "有研究提出，它可能是一座失去外層的矮星系留下的核心。這個解釋能容納多次形成恆星的歷史。檢驗這個想法還需要把成員年齡、元素含量和繞銀河運行的軌跡一起比較。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 27 角分，約為滿月視直徑的 0.9 倍。以約 17,000 光年的距離換算，照片中兩端相隔約 133.5 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=201.69121&dec=-47.47686&fov=0.9225&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=201.69121&dec=-47.47686&fov=0.9225&format=jpg",
+      "alt": "半人馬座ω的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 80",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-80/"
+      },
+      {
+        "title": "OpenNGC · NGC5139 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c93",
+    "name": "孔雀座NGC6752",
+    "englishName": "Caldwell 93",
+    "designation": "C93",
+    "aliases": [
+      "NGC6752"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      287.71575,
+      -59.98186,
+      13000
+    ],
+    "spanLy": 49.9164,
+    "description": {
+      "science": "南天明亮的古老星團，密集核心附近有高速自轉的毫秒脈衝星。",
+      "mythology": "C93 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC6752 查到同一個目標。"
+    },
+    "details": [
+      "中子星從伴星吸收物質時也會取得角動量，因而加快自轉。觀測者記錄每一次電波脈衝抵達的時刻，便有機會量出引力環境對脈衝星運動造成的細微變化。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 13.2 角分，約為滿月視直徑的 0.44 倍。以約 13,000 光年的距離換算，照片中兩端相隔約 49.9 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=287.71575&dec=-59.98186&fov=0.451&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=287.71575&dec=-59.98186&fov=0.451&format=jpg",
+      "alt": "孔雀座NGC6752的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 93",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-93/"
+      },
+      {
+        "title": "OpenNGC · NGC6752 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c96",
+    "name": "南天蜂巢星團",
+    "englishName": "Caldwell 96",
+    "designation": "C96",
+    "aliases": [
+      "NGC2516"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "sky": [
+      119.52942,
+      -60.75347,
+      1000
+    ],
+    "spanLy": 7.0686,
+    "description": {
+      "science": "船底座的亮星群在低倍率下格外醒目，分散的亮星之間還夾著顏色不同的成員。",
+      "mythology": "C96 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC2516 查到同一個目標。"
+    },
+    "details": [
+      "一部分恆星已膨脹成偏紅的巨星，其他成員仍然偏藍。共同出生並不意味著同時老去，質量較大的恆星用掉核心燃料的速度更快，所以會先離開主序帶。",
+      "在巡天圖中先找出最明亮的幾顆星，再對照哈伯的局部特寫。星點越擁擠，分辨個別成員就越困難。星團成員到地球的距離大致相同，因此適合用來比較恆星本身的亮度與顏色。",
+      "從地球看，這個目標的長軸約占 24.3 角分，約為滿月視直徑的 0.81 倍。以約 1,000 光年的距離換算，照片中兩端相隔約 7.1 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=119.52942&dec=-60.75347&fov=0.83025&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=119.52942&dec=-60.75347&fov=0.83025&format=jpg",
+      "alt": "南天蜂巢星團的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "武仙座球狀星團",
+        "url": "clusters.html#m13"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 96",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-96/"
+      },
+      {
+        "title": "OpenNGC · NGC2516 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
   }
 ]

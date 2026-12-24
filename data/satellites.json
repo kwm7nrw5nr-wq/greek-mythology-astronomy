@@ -6,7 +6,9 @@
     "designation": "Saturn V",
     "aliases": [
       "Saturn V",
-      "土衛V"
+      "土衛V",
+      "土衛五",
+      "土衛5"
     ],
     "category": "satellite",
     "image": {
@@ -23,7 +25,8 @@
       "diameterKm": 1527,
       "orbitalPeriodDays": 4.518,
       "discoveryYear": 1672,
-      "discoverer": "喬瓦尼·多梅尼科·卡西尼"
+      "discoverer": "喬瓦尼·多梅尼科·卡西尼",
+      "kind": "天然衛星"
     },
     "description": {
       "science": "土星第二大衛星，表面遍布撞擊坑與明亮冰質地形。",
@@ -87,7 +90,19 @@
         "title": "Rhea: Full Moon (PIA07763)",
         "publisher": "NASA/JPL Photojournal",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA07763"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 527200,
+    "orbitalTilt": 0.3,
+    "phase": 209.5,
+    "details": [
+      "地圖以約 527,200 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 4.518 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -97,7 +112,9 @@
     "designation": "Saturn VIII",
     "aliases": [
       "Saturn VIII",
-      "土衛VIII"
+      "土衛VIII",
+      "土衛八",
+      "土衛8"
     ],
     "category": "satellite",
     "image": {
@@ -114,7 +131,8 @@
       "diameterKm": 1469,
       "orbitalPeriodDays": 79.3215,
       "discoveryYear": 1671,
-      "discoverer": "喬瓦尼·多梅尼科·卡西尼"
+      "discoverer": "喬瓦尼·多梅尼科·卡西尼",
+      "kind": "天然衛星"
     },
     "description": {
       "science": "表面明暗差異極大，赤道附近還有醒目的山脊。",
@@ -182,7 +200,19 @@
         "title": "Global View of Iapetus' Dichotomy (PIA11690)",
         "publisher": "NASA/JPL Photojournal",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA11690"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 3561700,
+    "orbitalTilt": 7.6,
+    "phase": 415.8,
+    "details": [
+      "地圖以約 3,561,700 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 79.3215 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -192,7 +222,9 @@
     "designation": "Saturn VII",
     "aliases": [
       "Saturn VII",
-      "土衛VII"
+      "土衛VII",
+      "土衛七",
+      "土衛7"
     ],
     "category": "satellite",
     "image": {
@@ -209,7 +241,8 @@
       "diameterKm": 270,
       "orbitalPeriodDays": 21.2766,
       "discoveryYear": 1848,
-      "discoverer": "威廉·邦德、喬治·邦德與威廉·拉塞爾"
+      "discoverer": "威廉·邦德、喬治·邦德與威廉·拉塞爾",
+      "kind": "天然衛星"
     },
     "description": {
       "science": "外形不規則，表面多孔洞狀撞擊坑，呈現海綿般的外觀。",
@@ -277,7 +310,19 @@
         "title": "Hyperion: Sponge-like Surface (PIA07761)",
         "publisher": "NASA/JPL Photojournal",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA07761"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 1481500,
+    "orbitalTilt": 0.6,
+    "phase": 424.0,
+    "details": [
+      "地圖以約 1,481,500 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 21.2766 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -287,7 +332,9 @@
     "designation": "Saturn III",
     "aliases": [
       "Saturn III",
-      "土衛III"
+      "土衛III",
+      "土衛三",
+      "土衛3"
     ],
     "category": "satellite",
     "image": {
@@ -304,7 +351,8 @@
       "diameterKm": 1062,
       "orbitalPeriodDays": 1.888,
       "discoveryYear": 1684,
-      "discoverer": "喬瓦尼·多梅尼科·卡西尼"
+      "discoverer": "喬瓦尼·多梅尼科·卡西尼",
+      "kind": "天然衛星"
     },
     "description": {
       "science": "以水冰為主，具有巨大的奧德修斯撞擊坑與伊薩卡峽谷。",
@@ -368,7 +416,19 @@
         "title": "Ancient Rift (PIA10460)",
         "publisher": "NASA/JPL Photojournal",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA10460"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 295000,
+    "orbitalTilt": 1.1,
+    "phase": 608.3,
+    "details": [
+      "地圖以約 295,000 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 1.888 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -378,7 +438,9 @@
     "designation": "Saturn IX",
     "aliases": [
       "Saturn IX",
-      "土衛IX"
+      "土衛IX",
+      "土衛九",
+      "土衛9"
     ],
     "category": "satellite",
     "image": {
@@ -395,7 +457,8 @@
       "diameterKm": 213,
       "orbitalPeriodDays": 550.48,
       "discoveryYear": 1899,
-      "discoverer": "威廉·亨利·皮克林"
+      "discoverer": "威廉·亨利·皮克林",
+      "kind": "天然衛星"
     },
     "description": {
       "science": "土星外側的不規則衛星，沿逆行軌道運行，表面顏色較暗。",
@@ -459,7 +522,19 @@
         "title": "Phoebe Hi-Resolution Mosaic (PIA06073)",
         "publisher": "NASA/JPL Photojournal",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA06073"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 12929400,
+    "orbitalTilt": 175.2,
+    "phase": 741.0,
+    "details": [
+      "地圖以約 12,929,400 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 550.48 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -469,7 +544,9 @@
     "designation": "Saturn VI",
     "aliases": [
       "Saturn VI",
-      "土衛VI"
+      "土衛VI",
+      "土衛六",
+      "土衛6"
     ],
     "category": "satellite",
     "image": {
@@ -486,7 +563,8 @@
       "diameterKm": 5149.5,
       "orbitalPeriodDays": 15.945,
       "discoveryYear": 1655,
-      "discoverer": "克里斯蒂安·惠更斯"
+      "discoverer": "克里斯蒂安·惠更斯",
+      "kind": "天然衛星"
     },
     "description": {
       "science": "土星最大衛星，具有濃厚大氣與由甲烷、乙烷形成的湖海。",
@@ -545,7 +623,19 @@
         "title": "Hazy Orange Orb (PIA14602)",
         "publisher": "NASA/JPL Photojournal",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA14602"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 1221900,
+    "orbitalTilt": 0.3,
+    "phase": 168.6,
+    "details": [
+      "地圖以約 1,221,900 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 15.945 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -555,7 +645,9 @@
     "designation": "Earth I",
     "aliases": [
       "月球",
-      "Moon"
+      "Moon",
+      "月亮",
+      "太陰"
     ],
     "category": "satellite",
     "physical": {
@@ -563,7 +655,8 @@
       "diameterKm": 3475,
       "orbitalPeriodDays": 27.322,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "地球唯一的天然衛星，表面保留大量撞擊紀錄。",
@@ -595,7 +688,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA00405",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA00405"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 384400,
+    "orbitalTilt": 5.16,
+    "phase": 578.5,
+    "details": [
+      "地圖以約 384,400 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 27.322 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -613,7 +718,8 @@
       "diameterKm": 22.5,
       "orbitalPeriodDays": 0.319,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "火星較大的不規則衛星，軌道非常接近火星。",
@@ -645,7 +751,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA10369",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA10369"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 9375,
+    "orbitalTilt": 1.1,
+    "phase": 575.2,
+    "details": [
+      "地圖以約 9,375 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 0.319 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -663,7 +781,8 @@
       "diameterKm": 12.4,
       "orbitalPeriodDays": 1.263,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "火星較小的天然衛星，外形不規則。",
@@ -695,7 +814,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA10368",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA10368"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 23457,
+    "orbitalTilt": 1.8,
+    "phase": 259.3,
+    "details": [
+      "地圖以約 23,457 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 1.263 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -713,7 +844,8 @@
       "diameterKm": 3643,
       "orbitalPeriodDays": 1.769,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "太陽系火山活動最活躍的天體之一。",
@@ -753,7 +885,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA02308",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA02308"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 421800,
+    "orbitalTilt": 0.0,
+    "phase": 380.0,
+    "details": [
+      "地圖以約 421,800 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 1.769 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -763,7 +907,8 @@
     "designation": "Jupiter II",
     "aliases": [
       "歐羅巴",
-      "Europa"
+      "Europa",
+      "木衛二"
     ],
     "category": "satellite",
     "physical": {
@@ -771,7 +916,8 @@
       "diameterKm": 3122,
       "orbitalPeriodDays": 3.551,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冰殼下可能有全球性液態海洋。",
@@ -811,7 +957,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA19048",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA19048"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 671100,
+    "orbitalTilt": 0.5,
+    "phase": 574.4,
+    "details": [
+      "地圖以約 671,100 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 3.551 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -829,7 +987,8 @@
       "diameterKm": 5268,
       "orbitalPeriodDays": 7.155,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "太陽系最大衛星，擁有自身磁場。",
@@ -869,7 +1028,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA00716",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA00716"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 1070400,
+    "orbitalTilt": 0.2,
+    "phase": 581.6,
+    "details": [
+      "地圖以約 1,070,400 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 7.155 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -887,7 +1058,8 @@
       "diameterKm": 4821,
       "orbitalPeriodDays": 16.689,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "古老而密布撞擊坑的冰質衛星。",
@@ -931,7 +1103,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA03456",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA03456"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 1882700,
+    "orbitalTilt": 0.3,
+    "phase": 440.3,
+    "details": [
+      "地圖以約 1,882,700 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 16.689 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -949,7 +1133,8 @@
       "diameterKm": 504,
       "orbitalPeriodDays": 1.37,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冰殼裂隙噴出水冰羽流，地下可能有海洋。",
@@ -1005,7 +1190,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA08386",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA08386"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 238400,
+    "orbitalTilt": 0.0,
+    "phase": 176.5,
+    "details": [
+      "地圖以約 238,400 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 1.37 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1023,7 +1220,8 @@
       "diameterKm": 396,
       "orbitalPeriodDays": 0.942,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "巨大赫歇爾撞擊坑是最醒目的地形。",
@@ -1079,7 +1277,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA12570",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA12570"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 186000,
+    "orbitalTilt": 1.6,
+    "phase": 501.90000000000003,
+    "details": [
+      "地圖以約 186,000 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 0.942 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1097,7 +1307,8 @@
       "diameterKm": 1123,
       "orbitalPeriodDays": 2.737,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冰質衛星，表面有明亮斷層與撞擊坑。",
@@ -1153,7 +1364,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA07769",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA07769"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 377700,
+    "orbitalTilt": 0.0,
+    "phase": 328.0,
+    "details": [
+      "地圖以約 377,700 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 2.737 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1171,7 +1394,8 @@
       "diameterKm": 472,
       "orbitalPeriodDays": 1.413,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "表面具有斷崖、溝槽與拼接般的地質地形。",
@@ -1199,7 +1423,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA18185",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA18185"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 129846,
+    "orbitalTilt": 4.4,
+    "phase": 328.70000000000005,
+    "details": [
+      "地圖以約 129,846 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 1.413 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1217,7 +1453,8 @@
       "diameterKm": 1578,
       "orbitalPeriodDays": 8.706,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "天王星最大衛星，具有峽谷與撞擊地形。",
@@ -1245,7 +1482,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA01979",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA01979"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 436298,
+    "orbitalTilt": 0.1,
+    "phase": 281.6,
+    "details": [
+      "地圖以約 436,298 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 8.706 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1263,7 +1512,8 @@
       "diameterKm": 2707,
       "orbitalPeriodDays": 5.877,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "以逆行軌道環繞海王星，表面曾觀測到噴流。",
@@ -1295,7 +1545,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA00317",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA00317"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 354800,
+    "orbitalTilt": 157.3,
+    "phase": 240.7,
+    "details": [
+      "地圖以約 354,800 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 5.877 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1313,7 +1575,8 @@
       "diameterKm": 1212,
       "orbitalPeriodDays": 6.387,
       "discoveryYear": null,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冥王星最大的衛星，兩者形成特殊的雙天體系統。",
@@ -1361,7 +1624,19 @@
         "publisher": "NASA/JPL",
         "title": "Photojournal PIA19954",
         "url": "https://photojournal.jpl.nasa.gov/catalog/PIA19954"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 19600,
+    "orbitalTilt": 0.0,
+    "phase": 304.1,
+    "details": [
+      "地圖以約 19,600 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 6.387 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1380,7 +1655,8 @@
       "diameterKm": 420,
       "orbitalPeriodDays": 1.122,
       "discoveryYear": 1989,
-      "discoverer": "航海家二號（Voyager 2）影像團隊"
+      "discoverer": "航海家二號（Voyager 2）影像團隊",
+      "kind": "天然衛星"
     },
     "description": {
       "science": "海王星第二大衛星，也是最大的內側衛星。外形不規則，表面非常暗且布滿撞擊坑；最大撞擊坑名為 Pharos。約每 27 小時繞海王星一圈，1989 年由航海家二號發現。",
@@ -1432,7 +1708,19 @@
         "publisher": "IAU/USGS",
         "title": "Gazetteer of Planetary Nomenclature",
         "url": "https://planetarynames.wr.usgs.gov/Page/Planets"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 117700,
+    "orbitalTilt": 0.6,
+    "phase": 1010.0999999999999,
+    "details": [
+      "地圖以約 117,700 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 1.122 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1450,7 +1738,8 @@
       "diameterKm": 16,
       "orbitalPeriodDays": 20.16,
       "discoveryYear": 2012,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冥王星的小型衛星，2012 年由哈伯太空望遠鏡觀測發現。",
@@ -1497,7 +1786,19 @@
         "publisher": "NASA",
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 43200,
+    "orbitalTilt": 0.0,
+    "phase": 680.6,
+    "details": [
+      "地圖以約 43,200 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 20.16 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1515,7 +1816,8 @@
       "diameterKm": 40,
       "orbitalPeriodDays": 24.85,
       "discoveryYear": 2005,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冥王星的小型衛星，2005 年由哈伯太空望遠鏡發現。",
@@ -1562,7 +1864,19 @@
         "publisher": "NASA",
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 49300,
+    "orbitalTilt": 0.0,
+    "phase": 369.59999999999997,
+    "details": [
+      "地圖以約 49,300 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 24.85 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1580,7 +1894,8 @@
       "diameterKm": 19,
       "orbitalPeriodDays": 32.17,
       "discoveryYear": 2011,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冥王星的小型衛星，2011 年由哈伯太空望遠鏡發現。",
@@ -1623,7 +1938,19 @@
         "publisher": "NASA",
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 58300,
+    "orbitalTilt": 0.4,
+    "phase": 622.5,
+    "details": [
+      "地圖以約 58,300 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 32.17 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1641,7 +1968,8 @@
       "diameterKm": 51,
       "orbitalPeriodDays": 38.2,
       "discoveryYear": 2005,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "冥王星的小型衛星，2005 年由哈伯太空望遠鏡發現。",
@@ -1684,7 +2012,19 @@
         "publisher": "NASA",
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
+      },
+      {
+        "title": "衛星平均軌道根數",
+        "publisher": "NASA JPL",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
       }
+    ],
+    "orbitKm": 65200,
+    "orbitalTilt": 0.3,
+    "phase": 588.6,
+    "details": [
+      "地圖以約 65,200 公里作為公轉半徑，這裡用平均軌道半長軸來近似圓軌道。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 38.2 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1702,7 +2042,8 @@
       "diameterKm": 310,
       "orbitalPeriodDays": 49.46,
       "discoveryYear": 2005,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "妊神星較大的已知衛星。",
@@ -1731,6 +2072,12 @@
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
       }
+    ],
+    "orbitKm": 49900,
+    "phase": 3425,
+    "details": [
+      "地圖以約 49,900 公里作為公轉半徑作為展示用的概略尺度，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 49.46 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1748,7 +2095,8 @@
       "diameterKm": 170,
       "orbitalPeriodDays": 18.28,
       "discoveryYear": 2005,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "妊神星較小的已知衛星。",
@@ -1777,6 +2125,12 @@
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
       }
+    ],
+    "orbitKm": 25700,
+    "phase": 3562,
+    "details": [
+      "地圖以約 25,700 公里作為公轉半徑作為展示用的概略尺度，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 18.28 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1794,7 +2148,8 @@
       "diameterKm": null,
       "orbitalPeriodDays": null,
       "discoveryYear": 2015,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "鳥神星目前已知的天然衛星，2015 年由哈伯太空望遠鏡觀測發現。",
@@ -1818,6 +2173,12 @@
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
       }
+    ],
+    "orbitKm": 21000,
+    "phase": 3699,
+    "details": [
+      "地圖以約 21,000 公里作為公轉半徑作為展示用的概略尺度，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "本站尚無確定公轉週期，地圖上保持相對母星的位置。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
   {
@@ -1835,7 +2196,8 @@
       "diameterKm": null,
       "orbitalPeriodDays": 15.79,
       "discoveryYear": 2005,
-      "discoverer": null
+      "discoverer": null,
+      "kind": "天然衛星"
     },
     "description": {
       "science": "鬩神星的已知天然衛星，2005 年發現。",
@@ -1863,6 +2225,12 @@
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
       }
+    ],
+    "orbitKm": 37300,
+    "phase": 3836,
+    "details": [
+      "地圖以約 37,300 公里作為公轉半徑作為展示用的概略尺度，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "開啟時間控制，讓模擬時間走過 15.79 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   }
 ]

@@ -875,5 +875,377 @@
       "星雲的顏色也提供線索。電子與質子重新結合後，氫原子能在特定波長放出紅光。電離的氧則能在藍綠光附近發出明亮譜線。透過只讓特定波長通過的濾鏡，可以分別描繪氣體分布。",
       "對照巡天照與太空望遠鏡照片時，先找出相同的亮星，再看暗帶和亮邊有沒有對齊。不同濾鏡的訊號可以指定不同的顯示色，照片上的顏色不一定等於肉眼從近處看到的顏色。"
     ]
+  },
+  {
+    "id": "c2",
+    "name": "蝴蝶結星雲",
+    "englishName": "Caldwell 2",
+    "designation": "C2",
+    "aliases": [
+      "NGC0040"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "sky": [
+      3.25429,
+      72.52194,
+      3500
+    ],
+    "spanLy": 0.8145,
+    "description": {
+      "science": "明亮的紅色殼層包圍著一顆持續向外吹送氣體的高溫核心。",
+      "mythology": "C2 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC0040 查到同一個目標。"
+    },
+    "details": [
+      "快速恆星風追上先前拋出的慢速氣體，在兩者相遇的地方壓縮出發光薄殼。不同方向的氣體密度並不均勻，所以照片兩端看起來像被拉開的結，外圈也帶著缺口。",
+      "把巡天影像和哈伯的局部特寫並排看，先用周圍的星點辨認方向，再找出最亮的邊緣。不同濾鏡收集的光線波段有別，因此即使構圖相似，浮現的氣體輪廓與顏色仍可能相差很大。",
+      "從地球看，這個目標的長軸約占 0.8 角分，約為滿月視直徑的 0.027 倍。以約 3,500 光年的距離換算，照片中兩端相隔約 0.8 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=3.25429&dec=72.52194&fov=0.02733&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=3.25429&dec=72.52194&fov=0.02733&format=jpg",
+      "alt": "蝴蝶結星雲的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 2",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-2/"
+      },
+      {
+        "title": "OpenNGC · NGC0040 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "name": "鳶尾花星雲",
+    "englishName": "Caldwell 4",
+    "designation": "C4",
+    "aliases": [
+      "NGC7023"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "反射星雲"
+    },
+    "sky": [
+      315.39842,
+      68.16956,
+      1400
+    ],
+    "spanLy": 4.0724,
+    "description": {
+      "science": "仙王座的一顆亮星照亮附近塵埃，藍色薄霧向暗雲裡層層展開。",
+      "mythology": "C4 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC7023 查到同一個目標。"
+    },
+    "details": [
+      "塵埃顆粒較容易把短波長的光散射到視線裡，形成常見的藍色。在這片星雲裡還能看到偏紅的發光區域，提示某些顆粒吸收高能光後，會再以更長的波長釋放能量。",
+      "把巡天影像和哈伯的局部特寫並排看，先用周圍的星點辨認方向，再找出最亮的邊緣。不同濾鏡收集的光線波段有別，因此即使構圖相似，浮現的氣體輪廓與顏色仍可能相差很大。",
+      "從地球看，這個目標的長軸約占 10 角分，約為滿月視直徑的 0.33 倍。以約 1,400 光年的距離換算，照片中兩端相隔約 4.1 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=315.39842&dec=68.16956&fov=0.34167&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=315.39842&dec=68.16956&fov=0.34167&format=jpg",
+      "alt": "鳶尾花星雲的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 4",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-4/"
+      },
+      {
+        "title": "OpenNGC · NGC7023 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "name": "泡泡星雲",
+    "englishName": "Caldwell 11",
+    "designation": "C11",
+    "aliases": [
+      "NGC7635"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "發射星雲"
+    },
+    "sky": [
+      350.19,
+      61.21236,
+      7000
+    ],
+    "spanLy": 30.5433,
+    "description": {
+      "science": "一顆大質量恆星吹出的強風吹開周圍的氣體，留下近乎圓形的亮邊。",
+      "mythology": "C11 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC7635 查到同一個目標。"
+    },
+    "details": [
+      "吹出氣泡的恆星看起來偏離幾何中心。附近雲氣密度不均，往稀薄方向推進比較容易，碰上濃密氣體時則容易堆積。亮邊和柱狀暗雲一起保存了兩者相互作用的痕跡。",
+      "把巡天影像和哈伯的局部特寫並排看，先用周圍的星點辨認方向，再找出最亮的邊緣。不同濾鏡收集的光線波段有別，因此即使構圖相似，浮現的氣體輪廓與顏色仍可能相差很大。",
+      "從地球看，這個目標的長軸約占 15 角分，約為滿月視直徑的 0.5 倍。以約 7,000 光年的距離換算，照片中兩端相隔約 30.5 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=350.19&dec=61.21236&fov=0.5125&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=350.19&dec=61.21236&fov=0.5125&format=jpg",
+      "alt": "泡泡星雲的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 11",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-11/"
+      },
+      {
+        "title": "OpenNGC · NGC7635 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "name": "閃爍星雲",
+    "englishName": "Caldwell 15",
+    "designation": "C15",
+    "aliases": [
+      "NGC6826"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "sky": [
+      296.20046,
+      50.52503,
+      2200
+    ],
+    "spanLy": 0.2688,
+    "description": {
+      "science": "透過望遠鏡凝視中心時，周圍的薄霧似乎消失。將視線稍稍移開，霧氣又浮現了。",
+      "mythology": "C15 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC6826 查到同一個目標。"
+    },
+    "details": [
+      "視網膜中央適合辨認明亮細節，周邊的桿狀細胞對昏暗光線更敏感。所謂閃爍主要來自觀察方式。連續曝光的相機能把中央亮星和較暗的外殼同時記錄下來。",
+      "把巡天影像和哈伯的局部特寫並排看，先用周圍的星點辨認方向，再找出最亮的邊緣。不同濾鏡收集的光線波段有別，因此即使構圖相似，浮現的氣體輪廓與顏色仍可能相差很大。",
+      "從地球看，這個目標的長軸約占 0.42 角分，約為滿月視直徑的 0.014 倍。以約 2,200 光年的距離換算，照片中兩端相隔約 0.3 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=296.20046&dec=50.52503&fov=0.01435&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=296.20046&dec=50.52503&fov=0.01435&format=jpg",
+      "alt": "閃爍星雲的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 15",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-15/"
+      },
+      {
+        "title": "OpenNGC · NGC6826 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c22",
+    "name": "藍雪球星雲",
+    "englishName": "Caldwell 22",
+    "designation": "C22",
+    "aliases": [
+      "NGC7662"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "sky": [
+      351.47458,
+      42.53494,
+      2500
+    ],
+    "spanLy": 0.2036,
+    "description": {
+      "science": "這顆仙女座方向的小藍球，放大後可以分辨出內外兩層發光的氣殼。",
+      "mythology": "C22 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC7662 查到同一個目標。"
+    },
+    "details": [
+      "中心高溫恆星發出的紫外線讓氣體游離。氧離子的特定譜線在藍綠光附近很強，為小望遠鏡下的顏色提供線索。不同離子的影像還能描出氣殼內部的溫度和電離差異。",
+      "把巡天影像和哈伯的局部特寫並排看，先用周圍的星點辨認方向，再找出最亮的邊緣。不同濾鏡收集的光線波段有別，因此即使構圖相似，浮現的氣體輪廓與顏色仍可能相差很大。",
+      "從地球看，這個目標的長軸約占 0.28 角分，約為滿月視直徑的 0.0093 倍。以約 2,500 光年的距離換算，照片中兩端相隔約 0.2 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=351.47458&dec=42.53494&fov=0.00957&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=351.47458&dec=42.53494&fov=0.00957&format=jpg",
+      "alt": "藍雪球星雲的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "環狀星雲",
+        "url": "nebulae.html#m57"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 22",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-22/"
+      },
+      {
+        "title": "OpenNGC · NGC7662 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  {
+    "id": "c33",
+    "name": "東面紗星雲",
+    "englishName": "Caldwell 33",
+    "designation": "C33",
+    "aliases": [
+      "NGC6992"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "超新星殘骸"
+    },
+    "sky": [
+      314.07946,
+      31.74275,
+      2000
+    ],
+    "spanLy": 34.9066,
+    "description": {
+      "science": "長長的發光弧線與西面紗星雲分列同一個古老爆炸殘骸的兩側。",
+      "mythology": "C33 是它在考德威爾星表中的編號，在《星雲和星團新總表》中可以用 NGC6992 查到同一個目標。"
+    },
+    "details": [
+      "震波掃過不同密度的氣體時，前進速度會改變。把相隔多年的高解析影像疊在一起，可以找出細絲向外移動了多少。配合距離估計，天球上的微小位移就能換成實際速度。",
+      "把巡天影像和哈伯的局部特寫並排看，先用周圍的星點辨認方向，再找出最亮的邊緣。不同濾鏡收集的光線波段有別，因此即使構圖相似，浮現的氣體輪廓與顏色仍可能相差很大。",
+      "從地球看，這個目標的長軸約占 60 角分，約為滿月視直徑的 2 倍。以約 2,000 光年的距離換算，照片中兩端相隔約 34.9 光年。這是投影在天空上的寬度，沿著視線方向延伸的部分無法直接從照片量出。",
+      "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=314.07946&dec=31.74275&fov=2.05&format=jpg",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=314.07946&dec=31.74275&fov=2.05&format=jpg",
+      "alt": "東面紗星雲的巡天影像",
+      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+    },
+    "related": [
+      {
+        "label": "西面紗星雲",
+        "url": "nebulae.html#veil"
+      },
+      {
+        "label": "星座與神話",
+        "url": "constellations.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 33",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-33/"
+      },
+      {
+        "title": "OpenNGC · NGC6992 座標與角尺度（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
   }
 ]

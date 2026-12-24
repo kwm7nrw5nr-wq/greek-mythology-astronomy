@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#050915">
 <title>宇宙尺度探索｜從神話到星空</title>
 <link rel="stylesheet" href="css/cosmos.css">
+<script src="js/surfaces.js" defer></script>
 <script src="js/cosmos.js" defer></script>
 </head>
 <body>
@@ -14,16 +15,23 @@
 <header>
 <a class="brand" href="index.html" title="回到首頁"><svg viewBox="0 0 42 42" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="21" cy="21" r="14"/><ellipse cx="21" cy="21" rx="22" ry="6" transform="rotate(-34 21 21)"/><circle cx="21" cy="21" r="4" fill="currentColor"/><circle cx="33" cy="8" r="2" fill="currentColor"/></svg><span>從神話到星空</span></a>
 <div class="actions">
-<button id="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>搜尋天體</button>
+<button id="modes" aria-label="切換探索模式">一般探索</button>
+<button id="search" aria-label="搜尋天體"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>搜尋天體</span></button>
 <button id="layers" aria-label="地圖設定"><svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg></button>
 <button id="help" aria-label="操作與資料說明">?</button>
 </div>
 </header>
 <section class="readout">
-<div class="eyebrow">COSMIC SCALE EXPLORER</div>
+<div class="eyebrow">COSMIC SCALE EXPLORER　/　02</div>
 <h1 id="stage">宇宙尺度探索</h1>
 <div class="measure"><span></span><output id="ruler"></output></div>
 </section>
+<div id="context" hidden>
+<button id="clock" hidden>時間與光照</button>
+<button id="pause" hidden>暫停</button>
+<button id="topView" hidden>俯視</button><button id="edgeView" hidden>側視</button>
+<button id="story" hidden>星座故事</button>
+</div>
 <div class="tools">
 <button id="back" hidden title="返回上一個視角" aria-label="返回上一個視角">↶<small>返回</small></button>
 <button id="plus" aria-label="放大">＋</button>
@@ -47,20 +55,45 @@
 <div id="stops"></div>
 </div>
 </footer>
+<dialog id="modeMenu"><div class="heading"><h2>探索模式</h2><button aria-label="關閉">×</button></div>
+<div class="modes">
+<button data-mode="normal"><b>一般探索</b><span>一路從太陽拉遠到可觀測宇宙</span></button>
+<button data-mode="sky"><b>星座觀測</b><span>從地球看 88 星座，點選星座閱讀故事</span></button>
+<button data-mode="solar"><b>太陽系</b><span>選擇行星或衛星，觀察日照與公轉</span></button>
+<button data-mode="web"><b>宇宙結構</b><span>星系群、長城、空洞與宇宙網</span></button>
+</div>
+<p>「返回」可回到切換前的鏡頭。用右上角圖層鍵調整顯示細節。</p>
+</dialog>
+<dialog id="timeMenu"><div class="heading"><h2>時間與光照</h2><button aria-label="關閉">×</button></div>
+<p id="dayCount"></p>
+<label>模擬速度<select id="speed"><option value="0.005">每秒 7.2 分鐘</option><option selected value=".0416666666667">每秒 1 小時</option><option value=".25">每秒 6 小時</option><option value="1">每秒 1 天</option><option value="10">每秒 10 天</option></select></label>
+<div class="buttons"><button id="play">▶ 播放</button><button id="hour">＋6 小時</button><button id="day">＋1 天</button><button id="resetTime">重設</button></div>
+<h3>選擇視角</h3><div class="buttons"><button id="noon">向陽面</button><button id="dusk">晨昏線</button><button id="midnight">背陽面</button></div>
+<div class="buttons"><button id="earthDemo">地球晝夜</button><button id="eclipseDemo">日食示範</button></div>
+<p>點選播放後可直接旋轉鏡頭。日食示範將月球放在日地之間，按播放可看月影移動。模擬採簡化軌道和示意相位，不能用來預報日時與食帶。</p>
+</dialog>
 <dialog id="finder"><div class="heading"><h2>探索天體</h2><button aria-label="關閉">×</button></div>
 <input id="query" type="search" autocomplete="off" placeholder="輸入中文、英文或編號，如 M31、古柏帶" aria-label="搜尋天體">
 <div id="results"></div></dialog>
 <dialog id="options"><div class="heading"><h2>地圖設定</h2><button aria-label="關閉">×</button></div>
+<label>模型品質<select id="quality"><option value="fine">精細外觀</option><option value="simple">簡化示意</option></select></label>
+<label>顯示標尺<input id="measure" type="checkbox" checked></label>
+<label>星座連線<input id="lines" type="checkbox" checked></label>
+<label>星座名稱<input id="skyNames" type="checkbox" checked></label>
 <label>天體名稱<input id="names" type="checkbox" checked></label>
 <label>行星與選取天體軌道<input id="orbits" type="checkbox" checked></label>
 <label>放大微小天體標記<input id="markers" type="checkbox" checked></label>
-<p>關閉放大後，依直徑繪製太陽、行星和已知直徑的小天體。遠方星點、星雲與結構保留示意符號。</p>
+<p>星座連線和星座名稱只會在星座模式出現。關閉放大後，依直徑繪製太陽、行星和已知直徑的小天體。遠方星點、星雲與結構保留示意符號。</p>
 <a href="nebulae.html">瀏覽深空圖鑑 ↗</a></dialog>
 <dialog id="guide"><div class="heading"><h2>如何閱讀這張星圖</h2><button aria-label="關閉">×</button></div>
 <p>拖曳轉動視角，向下滾動或雙指捏合就能拉遠。也可以使用方向鍵和 ＋／−。下方是對數尺度，每走相同長度，視野會放大相同倍數。點選刻度名稱能直達該處，途中觸碰地圖就能停下。</p>
 <p>左上角線段表示焦點平面的長度。1 天文單位（AU）約為日地平均距離。1 光年約為 63,241 AU。點選標記或搜尋可移動焦點，按「返回」逐步還原上一個視角，按太陽鍵回到起點。</p>
+<h3>切換模式與時間</h3>
+<p>星座模式以地球為觀測點，拖曳改變方向，用雙指調整視野，點亮星座後按「星座故事」。星座連線是辨認圖案的輔助線。這裡展示整個天球，未套用當地時間或地平線。星表與連線取自 <a href="media/sky-license.txt">D3-Celestial（Olaf Frohn）</a>。</p>
+<p>選取行星或衛星後按「時間與光照」，可以控制自轉、公轉和觀察方向。地表亮度依朝向太陽的角度改變。地球使用 NASA Earth Observatory 的 <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/">Blue Marble（2004 年 7 月）</a> 和 <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble（2016 年）</a>，月球使用 <a href="https://svs.gsfc.nasa.gov/4720/">NASA／GSFC／Arizona State University 月面色圖</a>。影像經縮小，不代表即時天氣與燈火。其他表面紋理、轉軸和初始朝向採教學示意。</p>
+<p>衛星採簡化圓軌道，主要半徑依 <a href="https://ssd.jpl.nasa.gov/sats/elem/">JPL 平均軌道根數</a>，海王星外部分衛星為近似值。日食示範單獨設定月球相位與軌道面，依遮蔽幾何估算陰影漸層。其他衛星的食象與反射光未逐一模擬。</p>
 <h3>哪些位置有觀測依據？</h3>
-<p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>計算 J2000 時刻的近似位置，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意，微小球體預設放大以利點選。</p>
+<p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>從 J2000 近似位置按公轉週期推進，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意，微小球體預設放大以利點選。</p>
 <p>恆星和深空天體依赤經、赤緯與概略距離定位，詳見各圖鑑。南門二 A、B 共用系統位置。星點配色、背景星場、小行星帶、古柏帶、內外歐特雲、銀河旋臂及星系的姿態與外形為示意。</p>
 <p>從本星系群往外，結構的形狀與中心多為概念定位，金色曲線表示匯流方向。宇宙網由程序生成，未逐一還原巡天星系。帶狀區的亮度和粒子大小經放大，內外歐特雲的形狀與分界為假說。最外圈表示<a href="structures.html#observable">可觀測宇宙</a>的共動尺度。</p>
 <p><a href="small-bodies.html">小天體與外圍</a>　<a href="stars.html">恆星</a>　<a href="nebulae.html">星雲</a>　<a href="clusters.html">星團</a>　<a href="galaxies.html">星系</a>　<a href="structures.html">宇宙結構</a></p>
