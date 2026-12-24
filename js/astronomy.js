@@ -48,7 +48,13 @@ function diagram(x){
  for(let i=0;i<480;i++)dot(rand()*640-320,rand()*360-180,rand()*1.3,"#d8e1ff80");
  ctx.globalCompositeOperation="lighter";
  const glow=(u,v,r,c)=>{const g=ctx.createRadialGradient(u,v,0,u,v,r);g.addColorStop(0,c);g.addColorStop(1,"#00000000");dot(u,v,r,g)};
- if(x.category==="small-bodies"){
+ if(x.id==='arrokoth'){
+  for(const [cx,cy,w,h] of [[-78,0,104,93],[97,-6,78,68]]){
+   const color=ctx.createRadialGradient(cx-25,cy-30,4,cx,cy,w);
+   color.addColorStop(0,'#d98e68');color.addColorStop(1,'#5b2a22');
+   ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(cx,cy,w,h,-.13,0,2*pi);ctx.fill()
+  }
+ }else if(x.category==="small-bodies"){
   for(let i=0;i<1200;i++){
    const a=rand()*2*pi,t=rand(),r=120+t*106;
    if(x.region){const b=x.id==='outer-oort'?Math.acos(2*rand()-1):pi/2+(rand()-.5)*(x.id==='inner-oort'?1.22:.18);

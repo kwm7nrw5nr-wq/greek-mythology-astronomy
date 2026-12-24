@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050915">
 <title>宇宙尺度探索｜從神話到星空</title>
-<link rel="stylesheet" href="css/cosmos.css">
-<script src="js/surfaces.js" defer></script>
-<script src="js/cosmos.js" defer></script>
+<link rel="stylesheet" href="css/cosmos.css?v=shape4">
+<script src="js/surfaces.js?v=shape4" defer></script>
+<script src="js/cosmos.js?v=shape4" defer></script>
 </head>
 <body>
 <main>
@@ -27,6 +27,7 @@
 <div class="measure"><span></span><output id="ruler"></output></div>
 </section>
 <div id="context" hidden>
+<button id="sunBearing" hidden title="拉遠看太陽與這顆天體"><span id="sunArrow">➜</span><span id="sunText">太陽</span></button>
 <button id="clock" hidden>時間與光照</button>
 <button id="pause" hidden>暫停</button>
 <button id="topView" hidden>俯視</button><button id="edgeView" hidden>側視</button>
@@ -92,6 +93,8 @@
 <p>星座模式以地球為觀測點，拖曳改變方向，用雙指調整視野，點亮星座後按「星座故事」。星座連線是辨認圖案的輔助線。這裡展示整個天球，未套用當地時間或地平線。星表與連線取自 <a href="media/sky-license.txt">D3-Celestial（Olaf Frohn）</a>。</p>
 <p>選取行星或衛星後按「時間與光照」，可以控制自轉、公轉和觀察方向。地表亮度依朝向太陽的角度改變。地球使用 NASA Earth Observatory 的 <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/">Blue Marble（2004 年 7 月）</a> 和 <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble（2016 年）</a>，月球使用 <a href="https://svs.gsfc.nasa.gov/4720/">NASA／GSFC／Arizona State University 月面色圖</a>。影像經縮小，不代表即時天氣與燈火。其他表面紋理、轉軸和初始朝向採教學示意。</p>
 <p>衛星採簡化圓軌道，主要半徑依 <a href="https://ssd.jpl.nasa.gov/sats/elem/">JPL 平均軌道根數</a>，海王星外部分衛星為近似值。日食示範單獨設定月球相位與軌道面，依遮蔽幾何估算陰影漸層。其他衛星的食象與反射光未逐一模擬。</p>
+<p>近看行星、衛星或小天體時，金色箭頭指向太陽在畫面上的投影。按下箭頭即可拉遠看日距，再按「返回」回到近景。太陽在鏡頭後方時，向陽面正對你。太陽在天體後方時，可能被遮住。遠處太陽的亮點會放大以利辨認。</p>
+<p>阿羅科特採兩瓣近似模型。妊神星、部分衛星和小行星的軸比與起伏為形貌示意，欠缺自轉資料時以示意速度展示。球形天體旋轉時仍然保持圓形輪廓。</p>
 <h3>哪些位置有觀測依據？</h3>
 <p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>從 J2000 近似位置按公轉週期推進，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意，微小球體預設放大以利點選。</p>
 <p>恆星和深空天體依赤經、赤緯與概略距離定位，詳見各圖鑑。南門二 A、B 共用系統位置。星點配色、背景星場、小行星帶、古柏帶、內外歐特雲、銀河旋臂及星系的姿態與外形為示意。</p>

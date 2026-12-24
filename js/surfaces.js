@@ -83,13 +83,105 @@ function createSurfaces(refresh){
   if(id==='mimas'||id==='ceres'){oval(394,192,35,32,'#eee7ce');oval(394,192,31,29,'#6f6963');oval(395,190,6,5,'#fff9dc')}
   const result={w,h,p:b.getImageData(0,0,w,h).data};maps.set(id,result);return result
  }
+ // Body-fixed meshes. The scale of each axis is relative to the display radius.
+ // Arrokoth uses two unequal lobes. Other irregular surfaces are illustrative.
+ const profiles={
+  haumea:[1.36,1.03,.61,0],eros:[1.58,.61,.53,.077],ida:[1.54,.76,.56,.12],
+  phobos:[1.18,.98,.82,.068],deimos:[1.2,.93,.82,.065],hyperion:[1.28,.99,.76,.115],
+  proteus:[1.04,1,.95,.048],miranda:[1,.99,.97,.018],phoebe:[1.06,1,.96,.045],
+  styx:[1.4,.79,.64,.08],nix:[1.22,.84,.78,.08],kerberos:[1.42,.77,.72,.08],'sat-hydra':[1.3,.94,.7,.09],
+  hiiaka:[1.07,1,.87,.035],namaka:[1.1,.96,.86,.047],bennu:[1,1,.91,.035],
+  vesta:[1.09,1.04,.89,.034],varuna:[1.29,.87,.78,.02],gaspra:[1.44,.87,.72,.086],
+  mathilde:[1.19,.96,.88,.129],chariklo:[1.08,.98,.86,.025],pallas:[1.05,1.02,.92,.025],
+  ceres:[1.024,1.024,.955,.005],jupiter:[1.022,1.022,.955,0],saturn:[1.035,1.035,.933,0],
+  uranus:[1.008,1.008,.985,0],neptune:[1.006,1.006,.989,0]
+ };
+ const meshes=new Map();
+ function buildShape(o,fine){
+  const id=o.id,contact=id==='arrokoth',profile=profiles[id]||(o.key==='small-bodies'?[1.13,.98,.87,.069]:null);
+  if(!profile&&!contact)return null;
+  const key=id+fine;
+  if(meshes.has(key))return meshes.get(key);
+  const bands=fine?46:23,n=2*bands,verts=[],faces=[];
+  const lobes=contact?[[-7.45,10.3,9.95,4.7],[10.05,7.7,6.9,4.9]]:[[0,...profile]];
+  const seed=Array.from(id).reduce((s,c)=>s+c.charCodeAt(0),0);
+  for(let part=0;part<lobes.length;part++){
+   const [offset,A,B,C,rough=.022]=lobes[part],scale=contact?1/17.85:1,base=verts.length;
+   for(let j=0;j<=bands;j++)for(let i=0;i<n;i++){
+    const lon=i*tau/n-PI,lat=(j/bands-.5)*PI,u=cos(lat)*cos(lon),v=cos(lat)*sin(lon),w=sin(lat);
+    let f=1+rough*(.56*sin(4*u+seed+v*3)+.42*cos(5*v+3*w+seed)+.29*sin(11*w+u*6)+.18*cos(17*v-9*u));
+    if(id==='bennu')f+=.082*Math.exp(-abs(w)*9);
+    if(id==='phobos'||id==='mathilde')f-=.14*Math.exp(-18*((u-.89)**2+(v+.42)**2+w*w));
+    if(id==='eros'||id==='ida')f-=.21*Math.exp(-14*u*u);
+    const bend=id==='eros'?.26*(2*u*u-1):id==='ida'?.18*sin(u*4):0;
+    verts.push({p:[(offset+A*u*f)*scale,(B*v*f+bend)*scale,C*w*f*scale],normal:[0,0,0],part,
+     s:i/n,t:1-j/bands});
+    if(j){
+     const a=base+(j-1)*n+i,b=base+(j-1)*n+(i+1)%n;
+     if(j>1)faces.push([a,b,a+n]);
+     if(j<bands)faces.push([b,b+n,a+n])
+    }
+   }
+  }
+  for(const face of faces){
+   const [a,b,c]=face.map(i=>verts[i].p),N=cross(b.map((v,i)=>v-a[i]),c.map((v,i)=>v-a[i]));
+   for(const i of face)for(let k=0;k<3;k++)verts[i].normal[k]+=N[k]
+  }
+  for(const v of verts)v.normal=norm(v.normal);
+  const mesh={verts,faces,lobes,contact};meshes.set(key,mesh);return mesh
+ }
+ function solid(mesh,map,size,p,U,V,pole,angle,cam,light,id){
+  const ca=cos(angle*tau),sa=sin(angle*tau);
+  const u=U.map((x,i)=>x*ca+V[i]*sa),v=V.map((x,i)=>x*ca-U[i]*sa);
+  const A=cam(u),B=cam(v),C=cam(pole),L=[dot(light,u),dot(light,v),dot(light,pole)];
+  const depth=new Float32Array(size*size).fill(-Infinity);
+  const {verts,faces,contact,lobes}=mesh;
+  for(const pt of verts){
+   const [x,y,z]=pt.p,h=size/3.5;
+   pt.x=size/2+h*(A[0]*x+B[0]*y+C[0]*z);
+   pt.y=size/2+h*(A[1]*x+B[1]*y+C[1]*z);
+   pt.z=A[2]*x+B[2]*y+C[2]*z;
+   let mu=max(0,dot(pt.normal,L));
+   if(contact&&mu>0){
+    const [off,a,b,c]=lobes[1-pt.part],q=[(17.85*x-off)/a,17.85*y/b,17.85*z/c],l=[L[0]/a,L[1]/b,L[2]/c];
+    const t=-dot(q,l)/dot(l,l);
+    if(t>0&&dot(q,q)-t*t*dot(l,l)<1)mu*=.025
+   }
+   if(id==='saturn'&&z*L[2]<0){
+    const d=-z/L[2],rad=hypot(x+d*L[0],y+d*L[1]);
+    if(rad>1.25&&rad<2.29&&abs(rad-1.96)>.04)mu*=.17
+   }
+   pt.light=.085+sqrt(mu)*(contact?1.25:1.02);
+   if(contact&&abs(x-.15)<.054)pt.light*=1.47
+  }
+  for(const [i,j,k] of faces){
+   const a=verts[i],b=verts[j],c=verts[k];
+   const dx=b.x-a.x,dy=b.y-a.y,ex=c.x-a.x,ey=c.y-a.y,D=dx*ey-dy*ex;
+   if(D>=-1e-7)continue;
+   const x0=max(0,floor(min(a.x,b.x,c.x))),x1=min(size-1,max(a.x,b.x,c.x));
+   const y0=max(0,floor(min(a.y,b.y,c.y))),y1=min(size-1,max(a.y,b.y,c.y));
+   const seam=max(a.s,b.s,c.s)-min(a.s,b.s,c.s)>.5;
+   const sa=seam&&!a.s?1:a.s,sb=seam&&!b.s?1:b.s,sc=seam&&!c.s?1:c.s;
+   for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){
+    const u=x+.5-a.x,v=y+.5-a.y,t=(u*ey-v*ex)/D,w=(dx*v-dy*u)/D,q=1-t-w;
+    if(min(t,w,q)<-1e-6)continue;
+    const h=y*size+x,z=q*a.z+t*b.z+w*c.z;
+    if(z<=depth[h])continue;
+    depth[h]=z;
+    const m=4*(min(map.h-1,floor(map.h*sat(q*a.t+t*b.t+w*c.t)))*map.w+min(map.w-1,floor(map.w*sat(q*sa+t*sb+w*sc))));
+    const br=q*a.light+t*b.light+w*c.light;
+    p[4*h]=map.p[m]*br;p[4*h+1]=map.p[m+1]*br;p[4*h+2]=map.p[m+2]*br+6;p[4*h+3]=255
+   }
+  }
+ }
  function draw(ctx,o,x,y,r,basis,days,fine,shadow){
   const id=o.id,[X,Y,Z]=basis,light=norm(o.pos.map(v=>-v)),pole=o.pole;
   const U=norm(cross([0,1,0],pole)),V=cross(pole,U);
   const cam=v=>[dot(X,v),dot(Y,v),dot(Z,v)];
   const [lx,ly,lz]=cam(light),[ax,ay,az]=cam(pole),[ux,uy,uz]=cam(U),[vx,vy,vz]=cam(V);
   const tex=material(o),map=(id==='earth'?maps.get('day'):id==='moon'?maps.get('moon'):null)||tex;
-  const night=id==='earth'&&maps.get('night'),size=min(fine?560:192,max(36,Math.ceil(2*r*(fine?1.25:.82))));
+  const mesh=buildShape(o,fine);
+  const night=id==='earth'&&maps.get('night'),size=min(fine?560:192,max(36,Math.ceil((mesh?3.5:2)*r*(fine?1.25:.82))));
   if(surface.width!==size){surface.width=surface.height=size}
   const out=g.createImageData(size,size),p=out.data,atmos=id==='earth'||id==='titan'||id==='venus';
   const angle=(days/(o.spin||1)+o.prime)%1;
@@ -98,7 +190,7 @@ function createSurfaces(refresh){
   function ring(front){
    const tilt=atan2(ax,-ay),vertical=abs(az);
    ctx.save();ctx.translate(x,y);ctx.rotate(tilt);
-   const start=(az<0)===front?0:PI;
+   const start=(az>0)===front?0:PI;
    for(let i=0;i<68;i++){
     const b=1.21+i*.016;
     if(id==='saturn'?(i>45&&i<49||i===60):!(i===34||i===39||id==='uranus'&&i%9===0))continue;
@@ -107,7 +199,8 @@ function createSurfaces(refresh){
    }ctx.restore()
   }
   if(rings)ring(false);
-  for(let j=0;j<size;j++)for(let i=0;i<size;i++){
+  if(mesh)solid(mesh,map,size,p,U,V,pole,angle,cam,light,id);
+  else for(let j=0;j<size;j++)for(let i=0;i<size;i++){
    const a=(2*i+1)/size-1,b=(2*j+1)/size-1,rr=a*a+b*b;
    if(rr>1)continue;
    const c=sqrt(1-rr),h=ax*a+ay*b+az*c;
@@ -138,16 +231,8 @@ function createSurfaces(refresh){
   }
   g.putImageData(out,0,0);
   ctx.save();ctx.translate(x,y);
-  if(id==='haumea')ctx.scale(1,.61);
-  if(['eros','ida','arrokoth','phobos','deimos','hyperion'].includes(o.localId))ctx.scale(1,.69);
-  if(o.key==='small-bodies'||['phobos','deimos','hyperion'].includes(o.localId)){
-   ctx.beginPath();
-   for(let i=0;i<120;i++){
-    const a=i*tau/120,b=r*(id==='arrokoth'?1-.62*sin(a)**10:.93+.052*sin(3*a+angle*tau)+.018*cos(7*a));
-    ctx.lineTo(b*cos(a),b*sin(a))
-   }ctx.closePath();ctx.clip()
-  }
-  ctx.drawImage(surface,-r,-r,2*r,2*r);ctx.restore();
+  const half=mesh?1.75*r:r;
+  ctx.drawImage(surface,-half,-half,2*half,2*half);ctx.restore();
   if(rings)ring(true)
  }
  return draw

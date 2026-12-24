@@ -143,3 +143,8 @@ body[data-mode=sky] #selection{bottom:max(68px,env(safe-area-inset-bottom))}
  #context{top:58px;left:auto;right:60px}#selection,#selection:has(details[open]){width:38%;bottom:98px}
  .readout h1{max-width:47vw;font-size:19px}.brand span{display:none}
 }
+
+#context #sunBearing{color:#ffdc91;border-color:#ffce6970;gap:6px}
+#sunArrow{display:inline-block;line-height:1;font-size:16px}
+#context{flex-wrap:wrap;max-width:calc(100vw - 76px)}
+@media(max-height:570px){#context{max-width:55vw;justify-content:end}}
