@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050915">
 <title>宇宙尺度探索｜從神話到星空</title>
-<link rel="stylesheet" href="css/cosmos.css?v=orbit5">
-<script src="js/body-gl.js?v=orbit5" defer></script>
-<script src="js/surfaces.js?v=orbit5" defer></script>
-<script src="js/cosmos.js?v=orbit5" defer></script>
+<link rel="stylesheet" href="css/cosmos.css?v=scale6">
+<script src="js/body-gl.js?v=scale6" defer></script>
+<script src="js/surfaces.js?v=scale6" defer></script>
+<script src="js/cosmos.js?v=scale6" defer></script>
 </head>
 <body>
 <main>
@@ -23,7 +23,7 @@
 </div>
 </header>
 <section class="readout">
-<div class="eyebrow">COSMIC SCALE EXPLORER　/　03</div>
+<div class="eyebrow">COSMIC SCALE EXPLORER　/　04</div>
 <h1 id="stage">宇宙尺度探索</h1>
 <div class="measure"><span></span><output id="ruler"></output></div>
 </section>
@@ -85,8 +85,8 @@
 <label>星座名稱<input id="skyNames" type="checkbox" checked></label>
 <label>天體名稱<input id="names" type="checkbox" checked></label>
 <label>行星與選取天體軌道<input id="orbits" type="checkbox" checked></label>
-<label>放大微小天體標記<input id="markers" type="checkbox" checked></label>
-<p>星座連線和星座名稱只會在星座模式出現。關閉放大後，依直徑繪製太陽、行星和已知直徑的小天體。遠方星點、星雲與結構保留示意符號。</p>
+<label>微小天體定位符號 ◇<input id="markers" type="checkbox" checked></label>
+<p>星座連線和星座名稱只會在星座模式出現。天體與軌道共用比例尺。菱形只標示位置，關閉後可單獨觀察天體大小。星雲、星團與大尺度結構保留中心標記。</p>
 <a href="nebulae.html">瀏覽深空圖鑑 ↗</a></dialog>
 <dialog id="guide"><div class="heading"><h2>如何閱讀這張星圖</h2><button aria-label="關閉">×</button></div>
 <p>拖曳轉動視角，向下滾動或雙指捏合就能拉遠。也可以使用方向鍵和 ＋／−。下方是對數尺度，每走相同長度，視野會放大相同倍數。點選刻度名稱能直達該處，途中觸碰地圖就能停下。</p>
@@ -95,12 +95,12 @@
 <p>星座模式以地球為觀測點，拖曳改變方向，用雙指調整視野，點亮星座後按「星座故事」。星座連線是辨認圖案的輔助線。這裡展示整個天球，未套用當地時間或地平線。星表與連線取自 <a href="media/sky-license.txt">D3-Celestial（Olaf Frohn）</a>。</p>
 <p>選取行星或衛星後按「時間與光照」，可以控制自轉、公轉和觀察方向。地表亮度依朝向太陽的角度改變。地球使用 NASA Earth Observatory 的 <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/">Blue Marble（2004 年 7 月）</a> 和 <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble（2016 年）</a>，月球使用 <a href="https://svs.gsfc.nasa.gov/4720/">NASA／GSFC／Arizona State University 月面色圖</a>。影像經縮小，不代表即時天氣與燈火。其他表面紋理、轉軸和初始朝向採教學示意。</p>
 <p>衛星採簡化圓軌道，主要半徑依 <a href="https://ssd.jpl.nasa.gov/sats/elem/">JPL 平均軌道根數</a>，海王星外部分衛星為近似值。日食示範單獨設定月球相位與軌道面，依遮蔽幾何估算陰影漸層。其他衛星的食象與反射光未逐一模擬。</p>
-<p>近看行星、衛星或小天體時，金色箭頭指向太陽在畫面上的投影。按下箭頭即可與太陽同框，再按「返回」回到近景。太陽在鏡頭後方時，向陽面正對你。太陽在天體後方時，可能被遮住。遠處太陽的亮點會放大以利辨認。</p>
+<p>近看行星、衛星或小天體時，金色箭頭指向太陽在畫面上的投影。按下箭頭即可與太陽同框，再按「返回」回到近景。太陽在鏡頭後方時，向陽面正對你。太陽在天體後方時，可能被遮住。太陽小到難以辨認時，可用金色菱形找到它。</p>
 <p>按「衛星同框」看行星和附近的衛星，或選取一顆衛星後按「母星同框」。播放時間可看它們繞行，按「返回」可還原視角。遠離母星的衛星可能超出群體視野，請搜尋名稱單獨定位。</p>
-<p>預設放大微小天體，方便觀察外形。比較大小時，請到地圖設定關閉「放大微小天體標記」。此時部分天體可能小於一個像素。日冕、黑子、衛星表面與赤道脊皆為教學示意。</p>
+<p>球體按資料中的直徑繪製，不規則天體以平均直徑或長軸為基準。拉遠時，天體可能小於一個像素。點選菱形或搜尋名稱即可飛近。未收錄直徑的恆星只標位置。日冕、地貌、環的亮度與細部紋理為示意。</p>
 <p>阿羅科特採兩瓣近似模型。妊神星、部分衛星和小行星的軸比與起伏為形貌示意，欠缺自轉資料時以示意速度展示。球形天體旋轉時仍然保持圓形輪廓。</p>
 <h3>哪些位置有觀測依據？</h3>
-<p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>從 J2000 近似位置按公轉週期推進，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意，微小球體預設放大以利點選。</p>
+<p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>從 J2000 近似位置按公轉週期推進，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意。</p>
 <p>恆星和深空天體依赤經、赤緯與概略距離定位，詳見各圖鑑。南門二 A、B 共用系統位置。星點配色、背景星場、小行星帶、古柏帶、內外歐特雲、銀河旋臂及星系的姿態與外形為示意。</p>
 <p>從本星系群往外，結構的形狀與中心多為概念定位，金色曲線表示匯流方向。宇宙網由程序生成，未逐一還原巡天星系。帶狀區的亮度和粒子大小經放大，內外歐特雲的形狀與分界為假說。最外圈表示<a href="structures.html#observable">可觀測宇宙</a>的共動尺度。</p>
 <p><a href="small-bodies.html">小天體與外圍</a>　<a href="stars.html">恆星</a>　<a href="nebulae.html">星雲</a>　<a href="clusters.html">星團</a>　<a href="galaxies.html">星系</a>　<a href="structures.html">宇宙結構</a></p>

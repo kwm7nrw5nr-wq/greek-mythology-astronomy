@@ -2,6 +2,7 @@
 // precise even when the world camera uses light-years. Reuse one WebGL context.
 function createBodyGL(refresh){
  const canvas=document.createElement('canvas');
+ canvas.width=canvas.height=1;
  const gl=canvas.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true});
  if(!gl)return null;
  let program,uniforms;
@@ -130,7 +131,9 @@ function createBodyGL(refresh){
  return function(ctx,o,x,y,r,mesh,map,night,view,light,shadow,air,extent){
   if(gl.isContextLost())return false;
   const side=Math.min(1280,Math.ceil(r*extent*2*Math.min(2,devicePixelRatio||1)/64)*64);
-  if(canvas.width!==side||canvas.height!==side)canvas.width=canvas.height=side;
+  // Reuse the largest buffer. Shrinking it for each moon discards GPU storage.
+  if(canvas.width<side)canvas.width=canvas.height=Math.min(1280,Math.ceil(side/256)*256);
+  if(gl.isContextLost()||gl.drawingBufferWidth<side||gl.drawingBufferHeight<side)return false;
   gl.viewport(0,0,side,side);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
   bind(mesh);texture(map,0);texture(night||map,1);
   const u=uniforms;
@@ -142,7 +145,9 @@ function createBodyGL(refresh){
   gl.uniform1i(u.saturn,o.id==='saturn');gl.uniform1i(u.contact,mesh.contact);
   gl.drawArrays(gl.TRIANGLES,0,mesh.faces.length*3);
   const h=r*extent;
-  ctx.drawImage(canvas,x-h,y-h,2*h,2*h);
+  // The viewport starts at lower left, drawImage source coordinates at upper left.
+  if(gl.isContextLost())return false;
+  ctx.drawImage(canvas,0,canvas.height-side,side,side,x-h,y-h,2*h,2*h);
   return true
  }
 }

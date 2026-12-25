@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const grid=document.getElementById("astro-grid"),status=document.getElementById("astro-status");if(!grid||!status)return;
-const catalog=document.currentScript?.dataset.catalog||"satellites";const url="data/"+catalog+".json?v=orbit5";
+const catalog=document.currentScript?.dataset.catalog||"satellites";const url="data/"+catalog+".json?v=scale6";
 const search=document.getElementById("astro-search"),parent=document.getElementById("astro-parent"),sort=document.getElementById("astro-sort");
 const labels={sun:"太陽",earth:"地球",mars:"火星",jupiter:"木星",saturn:"土星",uranus:"天王星",neptune:"海王星",pluto:"冥王星",haumea:"妊神星",makemake:"鳥神星",eris:"鬩神星"};
 let items=[],openId=null;const collator=new Intl.Collator("zh-Hant",{numeric:true,sensitivity:"base"});
@@ -19,7 +19,7 @@ box.append(el("h3","",x.name+" · "+x.englishName));const dl=el("dl","astro-fact
 if(x.sky)fact(dl,x.id==="milky-way"?"到銀河中心（約）":"距太陽（約）",x.sky[2].toLocaleString("zh-TW")+" 光年");
 fact(dl,"尺度與位置",x.physical?.scale);
 fact(dl,x.physical?.periodLabel,x.physical?.periodText);
-fact(dl,"所屬天體",labels[x.physical?.parentBody]||x.physical?.parentBody);if(x.physical?.catalogSatelliteCount!==undefined)fact(dl,"本站收錄衛星數",x.physical.catalogSatelliteCount+" 顆");if(x.physical?.catalogPlanetCount!==undefined)fact(dl,"本站收錄行星數",x.physical.catalogPlanetCount+" 顆");fact(dl,"平均直徑（約）",x.physical?.diameterKm?x.physical.diameterKm.toLocaleString("zh-TW")+" 公里":null);fact(dl,catalog==="comets"?"繞太陽公轉週期（約）":"公轉週期（約）",x.physical?.orbitalPeriodDays?(x.physical.orbitalPeriodDays>=365.25?(Math.round(x.physical.orbitalPeriodDays/365.25*100)/100).toLocaleString("zh-TW")+" 地球年":x.physical.orbitalPeriodDays.toLocaleString("zh-TW")+" 地球日"):null);fact(dl,"發現年份",x.physical?.discoveryYear);if(x.spectralType){const wrap=el("div");wrap.append(el("dt","","光譜分類"));const dd=el("dd"),a=el("a","",x.spectralType+" ↗");a.href="stellar-spectra.html#type-"+x.spectralType[0].toLowerCase();dd.append(a);wrap.append(dd);dl.append(wrap)}box.append(dl);
+fact(dl,"所屬天體",labels[x.physical?.parentBody]||x.physical?.parentBody);if(x.physical?.catalogSatelliteCount!==undefined)fact(dl,"本站收錄衛星數",x.physical.catalogSatelliteCount+" 顆");if(x.physical?.catalogPlanetCount!==undefined)fact(dl,"本站收錄行星數",x.physical.catalogPlanetCount+" 顆");fact(dl,["vega","altair"].includes(x.id)?"赤道直徑（約）":"平均直徑（約）",x.physical?.diameterKm?x.physical.diameterKm.toLocaleString("zh-TW")+" 公里":null);fact(dl,catalog==="comets"?"繞太陽公轉週期（約）":"公轉週期（約）",x.physical?.orbitalPeriodDays?(x.physical.orbitalPeriodDays>=365.25?(Math.round(x.physical.orbitalPeriodDays/365.25*100)/100).toLocaleString("zh-TW")+" 地球年":x.physical.orbitalPeriodDays.toLocaleString("zh-TW")+" 地球日"):null);fact(dl,"發現年份",x.physical?.discoveryYear);if(x.spectralType){const wrap=el("div");wrap.append(el("dt","","光譜分類"));const dd=el("dd"),a=el("a","",x.spectralType+" ↗");a.href="stellar-spectra.html#type-"+x.spectralType[0].toLowerCase();dd.append(a);wrap.append(dd);dl.append(wrap)}box.append(dl);
 if(x.details){
  const fold=el('details','astro-essay');fold.append(el('summary','','詳細介紹'));
  for(const text of x.details)fold.append(el('p','',text));

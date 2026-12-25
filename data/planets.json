@@ -233,7 +233,7 @@
       "parentBody": "sun",
       "diameterKm": 139820,
       "orbitalPeriodDays": 4333,
-      "catalogSatelliteCount": 6
+      "catalogSatelliteCount": 8
     },
     "description": {
       "science": "太陽系最大行星，擁有大紅斑與眾多衛星。",
@@ -286,6 +286,14 @@
       {
         "label": "太陽（太陽系中心）",
         "url": "stars.html#sun"
+      },
+      {
+        "label": "衛星：墨提斯",
+        "url": "satellites.html#metis"
+      },
+      {
+        "label": "衛星：阿德拉斯忒亞",
+        "url": "satellites.html#adrastea"
       }
     ],
     "sources": [

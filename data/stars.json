@@ -383,7 +383,8 @@
     "category": "star",
     "physical": {
       "periodLabel": "天狼星 A、B互繞週期",
-      "periodText": "約 50.13 地球年"
+      "periodText": "約 50.13 地球年",
+      "diameterKm": 2390000
     },
     "description": {
       "science": "夜空中視星等最亮的恆星。主星旁藏著一顆白矮星，兩者繞共同質心運轉。",
@@ -413,6 +414,11 @@
         "title": "The Sirius System and its Astrophysical Puzzles: Hubble Space Telescope and Ground-Based Astrometry",
         "publisher": "arxiv.org",
         "url": "https://arxiv.org/abs/1703.10625"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Sirius 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Sirius"
       }
     ],
     "spectralType": "A1V",
@@ -428,6 +434,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=101.287&dec=-16.716&fov=1.6&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 1.7144 倍。此處只呈現主星，沒有把伴星合併成一顆大球。",
       "天狼星的光譜型是 A1V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把天狼星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 8.6 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.7585 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -439,7 +446,9 @@
     "englishName": "Vega",
     "designation": "α Lyr",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 3800000
+    },
     "description": {
       "science": "天琴座的藍白色亮星。把它和牛郎星、天津四連起來，就能找出夏季大三角。",
       "mythology": "東亞傳說裡的織女隔著銀河遙望牛郎。希臘傳統則把天琴座與奧菲斯的琴相連。"
@@ -472,6 +481,11 @@
         "title": "Summer Triangle · Deneb",
         "publisher": "nightsky.jpl.NASA",
         "url": "https://nightsky.jpl.nasa.gov/documents/215/NightSkyNotes_Aug2020_Deneb.pdf#page=1"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Vega 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Vega"
       }
     ],
     "spectralType": "A0V",
@@ -487,6 +501,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=279.235&dec=38.784&fov=1.5&format=jpg"
     },
     "details": [
+      "它自轉很快，赤道比兩極鼓起。地圖採赤道半徑約為太陽的 2.726 倍，並以扁球近似。",
       "織女星的光譜型是 A0V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把織女星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 25.3 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.2578 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -498,7 +513,9 @@
     "englishName": "Altair",
     "designation": "α Aql",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 2800000
+    },
     "description": {
       "science": "天鷹座的亮星，距離比織女星近。夏季大三角的三個頂點其實分散在不同深度。",
       "mythology": "又叫河鼓二。七夕故事稱它為牛郎，天鷹座在希臘故事中則常代表宙斯的神鷹。"
@@ -531,6 +548,11 @@
         "title": "Summer Triangle · Deneb",
         "publisher": "nightsky.jpl.NASA",
         "url": "https://nightsky.jpl.nasa.gov/documents/215/NightSkyNotes_Aug2020_Deneb.pdf#page=1"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Altair 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Altair"
       }
     ],
     "spectralType": "A7V",
@@ -549,6 +571,7 @@
       "河鼓二"
     ],
     "details": [
+      "它自轉很快，赤道比兩極鼓起。地圖採赤道半徑約為太陽的 2.008 倍，並以扁球近似。",
       "牛郎星的光譜型是 A7V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把牛郎星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 16.8 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.3883 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -560,7 +583,9 @@
     "englishName": "Deneb",
     "designation": "α Cyg",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 192000000
+    },
     "description": {
       "science": "天鵝座的白色超巨星。距離估計差異很大，地圖採用約 2,600 光年，遠比夏季大三角的另外兩顆星遙遠。",
       "mythology": "Deneb 源於阿拉伯語的尾巴，對應天鵝的尾端。中文的「津」指渡口。"
@@ -589,6 +614,11 @@
         "title": "Summer Triangle · Deneb",
         "publisher": "nightsky.jpl.NASA",
         "url": "https://nightsky.jpl.nasa.gov/documents/215/NightSkyNotes_Aug2020_Deneb.pdf#page=1"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Deneb 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Deneb"
       }
     ],
     "spectralType": "A2Ia",
@@ -604,6 +634,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=310.358&dec=45.28&fov=1.3&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 138 倍。這是其中一組估值。距離、觀測波段和恆星大氣的邊界定義都可能影響結果。",
       "天津四的光譜型是 A2Ia。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把天津四移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 2,600 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.002509 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -617,7 +648,8 @@
     "category": "star",
     "physical": {
       "periodLabel": "北極星 Aa、Ab互繞週期",
-      "periodText": "約 30 地球年"
+      "periodText": "約 30 地球年",
+      "diameterKm": 64400000
     },
     "description": {
       "science": "目前靠近北天極，適合用來辨認北方。主星是造父變星，亮度脈動和伴星公轉各有自己的週期。",
@@ -643,6 +675,11 @@
         "title": "The Journal of The Royal Astronomical Society of Canada",
         "publisher": "rasc.ca",
         "url": "https://rasc.ca/sites/default/files/publications/jrasc2018-oct-lr.pdf#page=9"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Polaris 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Polaris"
       }
     ],
     "spectralType": "F7Ib",
@@ -661,6 +698,7 @@
       "勾陳一"
     ],
     "details": [
+      "地圖取半徑約為太陽的 46.27 倍。此處只呈現主星，沒有把伴星合併成一顆大球。這是其中一組估值。距離、觀測波段和恆星大氣的邊界定義都可能影響結果。",
       "北極星的光譜型是 F7Ib。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把北極星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 447 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.01459 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -672,7 +710,9 @@
     "englishName": "Betelgeuse",
     "designation": "α Ori",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 1020000000
+    },
     "description": {
       "science": "獵戶座肩部的紅超巨星，亮度會變化。它的大氣層延伸很遠，距離與大小仍有不確定性。",
       "mythology": "俄里翁在星圖中高舉手臂。參宿四的橙紅色，與他腳邊藍白色的參宿七遙相對照。"
@@ -709,6 +749,11 @@
         "title": "Time Travel: Observing Cosmic History",
         "publisher": "NASA",
         "url": "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/time-travel-observing-cosmic-history/"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Betelgeuse 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Betelgeuse"
       }
     ],
     "spectralType": "M2I",
@@ -724,6 +769,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=88.793&dec=7.407&fov=1.4&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 730 倍。這是其中一組估值。距離、觀測波段和恆星大氣的邊界定義都可能影響結果。",
       "參宿四的光譜型是 M2I。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把參宿四移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 700 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.009319 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -735,7 +781,9 @@
     "englishName": "Rigel",
     "designation": "β Ori",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 103000000
+    },
     "description": {
       "science": "獵戶座的藍超巨星。它距離我們數百光年，卻依然是冬夜很容易認出的亮星。",
       "mythology": "Rigel 的名稱來自阿拉伯語的腳，在星圖上正好位於獵人的腳邊。"
@@ -759,6 +807,11 @@
         "title": "50 Brightest Stars",
         "publisher": "astropixels.com",
         "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Rigel 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Rigel"
       }
     ],
     "spectralType": "B8Ia",
@@ -774,6 +827,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=78.635&dec=-8.202&fov=1.5&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 74.1 倍。此處只呈現主星，沒有把伴星合併成一顆大球。這是其中一組估值。距離、觀測波段和恆星大氣的邊界定義都可能影響結果。",
       "參宿七的光譜型是 B8Ia。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把參宿七移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 770 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.008471 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -785,7 +839,9 @@
     "englishName": "Antares",
     "designation": "α Sco",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 947000000
+    },
     "description": {
       "science": "天蠍座的紅超巨星。它的主星溫度較低，旁邊還有一顆顏色偏藍的伴星。",
       "mythology": "Antares 可解作「阿瑞斯的對手」，源自它與火星相似的紅色。"
@@ -813,6 +869,11 @@
         "title": "50 Brightest Stars",
         "publisher": "astropixels.com",
         "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Antares 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Antares"
       }
     ],
     "spectralType": "M1I",
@@ -828,6 +889,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=247.352&dec=-26.432&fov=1.6&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 680 倍。此處只呈現主星，沒有把伴星合併成一顆大球。這是其中一組估值。距離、觀測波段和恆星大氣的邊界定義都可能影響結果。",
       "心宿二的光譜型是 M1I。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把心宿二移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 605 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.01078 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -839,7 +901,9 @@
     "englishName": "Arcturus",
     "designation": "α Boo",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 35400000
+    },
     "description": {
       "science": "牧夫座的橙色巨星。順著北斗七星斗柄的弧線向外延長，可以找到它，再往前便是角宿一。",
       "mythology": "Arcturus 的希臘語源有守熊者之意，呼應它在大熊座附近的位置。"
@@ -863,6 +927,11 @@
         "title": "50 Brightest Stars",
         "publisher": "astropixels.com",
         "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Arcturus 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Arcturus"
       }
     ],
     "spectralType": "K2III",
@@ -878,6 +947,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=213.915&dec=19.182&fov=1.4&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 25.4 倍。",
       "大角星的光譜型是 K2III。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把大角星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 36.7 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.1777 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -891,7 +961,8 @@
     "category": "star",
     "physical": {
       "periodLabel": "南河三 A、B互繞週期",
-      "periodText": "約 40.84 地球年"
+      "periodText": "約 40.84 地球年",
+      "diameterKm": 2850000
     },
     "description": {
       "science": "小犬座的亮星，也有一顆白矮星伴星。它和天狼星、參宿四構成冬季大三角。",
@@ -921,6 +992,11 @@
         "title": "Hubble Space Telescope Astrometry of the Procyon System",
         "publisher": "arxiv.org",
         "url": "https://arxiv.org/abs/1510.00485"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Procyon 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Procyon"
       }
     ],
     "spectralType": "F5IV-V",
@@ -936,6 +1012,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=114.825&dec=5.225&fov=1.5&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 2.043 倍。此處只呈現主星，沒有把伴星合併成一顆大球。",
       "南河三的光譜型是 F5IV-V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把南河三移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 11.4 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.5722 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -947,7 +1024,9 @@
     "englishName": "Aldebaran",
     "designation": "α Tau",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 62800000
+    },
     "description": {
       "science": "金牛座的橙色巨星。它看似鑲在畢星團的 V 字上，實際距離只有星團的一半左右。",
       "mythology": "這顆紅亮的星常被視作公牛的眼睛。名字則有追隨昴星團之意。"
@@ -980,6 +1059,11 @@
         "title": "The core of the Hyades star cluster",
         "publisher": "ESA",
         "url": "https://www.esa.int/media/the-core-of-the-hyades-star-cluster"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Aldebaran 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Aldebaran"
       }
     ],
     "spectralType": "K5III",
@@ -995,6 +1079,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=68.98&dec=16.509&fov=2.0&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 45.1 倍。",
       "畢宿五的光譜型是 K5III。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把畢宿五移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 65.1 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.1002 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -1006,7 +1091,9 @@
     "englishName": "Pollux",
     "designation": "β Gem",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 12500000
+    },
     "description": {
       "science": "雙子座的橙色巨星。雖然編號是 β，視亮度卻高於同星座的 α 星北河二。",
       "mythology": "Pollux 與 Castor 是希臘羅馬傳說中的一對兄弟，分別對應北河三和北河二。"
@@ -1030,6 +1117,11 @@
         "title": "50 Brightest Stars",
         "publisher": "astropixels.com",
         "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Pollux 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Pollux_(star)"
       }
     ],
     "spectralType": "K0III",
@@ -1045,6 +1137,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=116.329&dec=28.026&fov=1.2&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 8.97 倍。",
       "北河三的光譜型是 K0III。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把北河三移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 33.7 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.1936 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -1058,7 +1151,8 @@
     "category": "star",
     "physical": {
       "periodLabel": "角宿一主星與伴星互繞週期",
-      "periodText": "約 4.015 地球日"
+      "periodText": "約 4.015 地球日",
+      "diameterKm": 10400000
     },
     "description": {
       "science": "室女座的緊密雙星。兩顆高溫恆星僅需約四天就能互繞一圈，光譜可透露它們的運動。",
@@ -1092,6 +1186,11 @@
         "title": "Spica · Orbital elements",
         "publisher": "aanda.org",
         "url": "https://www.aanda.org/articles/aa/pdf/2013/08/aa21909-13.pdf#page=2"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Spica 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Spica"
       }
     ],
     "spectralType": "B1V",
@@ -1107,6 +1206,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=201.298&dec=-11.161&fov=1.3&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 7.47 倍。此處只呈現主星，沒有把伴星合併成一顆大球。",
       "角宿一的光譜型是 B1V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把角宿一移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 260 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.02509 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -1118,7 +1218,9 @@
     "englishName": "Fomalhaut",
     "designation": "α PsA",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 2570000
+    },
     "description": {
       "science": "南魚座的白色亮星，與織女星的距離估計都接近 25 光年，但從地球看去方向不同。",
       "mythology": "名字源自阿拉伯語的魚口，對應南魚座張口接水的位置。"
@@ -1138,6 +1240,11 @@
         "title": "50 Brightest Stars",
         "publisher": "astropixels.com",
         "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Fomalhaut 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Fomalhaut"
       }
     ],
     "spectralType": "A3V",
@@ -1153,6 +1260,7 @@
       "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=344.413&dec=-29.622&fov=1.4&format=jpg"
     },
     "details": [
+      "地圖取半徑約為太陽的 1.842 倍。此處只呈現主星，沒有把伴星合併成一顆大球。",
       "北落師門的光譜型是 A3V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把北落師門移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 25.1 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.2599 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
@@ -1164,7 +1272,9 @@
     "englishName": "Canopus",
     "designation": "α Car",
     "category": "star",
-    "physical": {},
+    "physical": {
+      "diameterKm": 102000000
+    },
     "description": {
       "science": "船底座的亮星，夜空視亮度僅次於天狼星。在臺灣觀測時，它只會升到南方較低的天空。",
       "mythology": "船底座曾是巨大南船座的一部分，南船即伊阿宋與英雄們尋找金羊毛的阿爾戈號。"
@@ -1184,6 +1294,11 @@
         "title": "50 Brightest Stars",
         "publisher": "astropixels.com",
         "url": "https://www.astropixels.com/stars/brightstars.html"
+      },
+      {
+        "publisher": "Wikipedia",
+        "title": "Canopus 半徑與觀測文獻",
+        "url": "https://en.wikipedia.org/wiki/Canopus"
       }
     ],
     "spectralType": "F0Ib",
@@ -1202,6 +1317,7 @@
       "南極老人星"
     ],
     "details": [
+      "地圖取半徑約為太陽的 73.3 倍。",
       "老人星的光譜型是 F0Ib。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把老人星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 310 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.02104 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"

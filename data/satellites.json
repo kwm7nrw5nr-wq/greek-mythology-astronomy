@@ -2145,7 +2145,7 @@
     "category": "satellite",
     "physical": {
       "parentBody": "makemake",
-      "diameterKm": null,
+      "diameterKm": 160,
       "orbitalPeriodDays": null,
       "discoveryYear": 2015,
       "discoverer": null,
@@ -2172,12 +2172,18 @@
         "publisher": "NASA",
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
+      },
+      {
+        "publisher": "NASA",
+        "title": "S/2015 (136472) 1 直徑估計資料",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-discovers-moon-orbiting-the-dwarf-planet-makemake/"
       }
     ],
     "orbitKm": 21000,
     "phase": 3699,
     "details": [
-      "地圖以約 21,000 公里作為公轉半徑作為展示用的概略尺度，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "地圖採用的估計直徑約為 160 公里。這是根據亮度與假設的表面反照率推算的數值，實際大小仍有不確定性。",
+      "地圖以約 21,000 公里作為公轉半徑的概略值，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
       "本站尚無確定公轉週期，地圖上保持相對母星的位置。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
@@ -2193,7 +2199,7 @@
     "category": "satellite",
     "physical": {
       "parentBody": "eris",
-      "diameterKm": null,
+      "diameterKm": 615,
       "orbitalPeriodDays": 15.79,
       "discoveryYear": 2005,
       "discoverer": null,
@@ -2224,12 +2230,18 @@
         "publisher": "NASA",
         "title": "Solar System Exploration",
         "url": "https://science.nasa.gov/solar-system/moons/"
+      },
+      {
+        "publisher": "The Planetary Science Journal",
+        "title": "Dysnomia 直徑估計資料",
+        "url": "https://doi.org/10.3847/PSJ/ace52a"
       }
     ],
     "orbitKm": 37300,
     "phase": 3836,
     "details": [
-      "地圖以約 37,300 公里作為公轉半徑作為展示用的概略尺度，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
+      "地圖採用的估計直徑約為 615 公里。不同熱模型會得到不同的直徑。比較母星與衛星時，請留意估計值的不確定性。",
+      "地圖以約 37,300 公里作為公轉半徑的概略值，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
       "開啟時間控制，讓模擬時間走過 15.79 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
   },
@@ -2423,7 +2435,7 @@
       }
     ],
     "details": [
-      "轉到赤道附近，再和土衛十五比較。潘的赤道脊集中在較窄的緯度帶。地圖放大了衛星，環縫寬度與表面起伏也經過簡化。",
+      "轉到赤道附近，再和土衛十五比較。潘的赤道脊集中在較窄的緯度帶。地圖簡化了環縫寬度與衛星的表面起伏。",
       "地圖以約 133,600 公里為公轉半徑，繞土星一圈約需 0.575 個地球日。初始方位為示意，軌道簡化為圓形。"
     ]
   },
@@ -2683,6 +2695,142 @@
     "details": [
       "從天王星切到衛星同框，觀察外側的奧伯龍與內側的米蘭達。讓模擬前進一天，內側衛星會繞過較大的角度。",
       "地圖以約 583,511 公里為公轉半徑，繞天王星一圈約需 13.463 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
+  },
+  {
+    "id": "metis",
+    "name": "墨提斯",
+    "englishName": "Metis",
+    "designation": "Jupiter XVI",
+    "aliases": [
+      "木衛十六",
+      "木衛16",
+      "木衛XVI",
+      "S/1979 J3"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "jupiter",
+      "diameterKm": 43,
+      "orbitalPeriodDays": 0.294779,
+      "discoveryYear": 1979,
+      "discoverer": "航海家號科學團隊",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "木衛十六是木星最內側的衛星。它的輪廓細長而不規則，沿著木星主環的外側區域運行，繞一圈只要約七小時。",
+      "mythology": "希臘神話中，墨提斯以智慧著稱。宙斯害怕她的後代奪權，吞下懷孕的墨提斯。後來，雅典娜從宙斯的頭部誕生。"
+    },
+    "orbitKm": 128000,
+    "phase": 166,
+    "orbitalTilt": 0,
+    "modelColor": "#a48874",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：木星",
+        "url": "planets.html#jupiter"
+      },
+      {
+        "label": "鄰近衛星：木衛十五",
+        "url": "satellites.html#adrastea"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Metis",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/metis/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "從木星中心算起，墨提斯與木衛十五的平均軌道半徑只差約 1,000 公里。切到母星同框，試著分辨兩條幾乎重疊的軌道。",
+      "軌道以木星為中心，採用平均半徑與週期近似為圓。衛星的表面顏色、凹凸和方位為示意。"
+    ]
+  },
+  {
+    "id": "adrastea",
+    "name": "阿德拉斯忒亞",
+    "englishName": "Adrastea",
+    "designation": "Jupiter XV",
+    "aliases": [
+      "木衛十五",
+      "木衛15",
+      "木衛XV",
+      "S/1979 J1"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "jupiter",
+      "diameterKm": 16.4,
+      "orbitalPeriodDays": 0.29826,
+      "discoveryYear": 1979,
+      "discoverer": "航海家號科學團隊",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "木衛十五在木星主環外緣附近運行，體積比鄰近的木衛十六小。微小撞擊揚起的塵埃能脫離這些小衛星，補充木星環的物質。",
+      "mythology": "希臘神話中，瑞亞為了保護幼年的宙斯，將他交給克里特島的仙女阿德拉斯忒亞照料，躲過父親克洛諾斯的追捕。"
+    },
+    "orbitKm": 129000,
+    "phase": 214.5,
+    "orbitalTilt": 0,
+    "modelColor": "#b09982",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：木星",
+        "url": "planets.html#jupiter"
+      },
+      {
+        "label": "鄰近衛星：木衛十六",
+        "url": "satellites.html#metis"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Adrastea",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/adrastea/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "開啟時間控制，比較兩顆衛星的角速度。外側的木衛十五每圈多花約五分鐘。經過許多圈，這點時間差會累積成明顯的角度差。",
+      "軌道以木星為中心，採用平均半徑與週期近似為圓。衛星的表面顏色、凹凸和方位為示意。"
     ]
   }
 ]

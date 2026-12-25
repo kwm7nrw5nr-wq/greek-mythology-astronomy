@@ -7,7 +7,7 @@
     "category": "dwarf-candidate",
     "physical": {
       "parentBody": "sun",
-      "diameterKm": null,
+      "diameterKm": 995,
       "orbitalPeriodDays": 4604342,
       "discoveryYear": 2003,
       "kind": "矮行星候選天體"
@@ -53,6 +53,11 @@
         "title": "90377 Sedna (2003 VB12) · 軌道與物理參數",
         "publisher": "NASA JPL",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=90377"
+      },
+      {
+        "publisher": "Astronomy & Astrophysics",
+        "title": "Sedna 直徑估計資料",
+        "url": "https://www.aanda.org/articles/aa/pdf/2012/05/aa18874-12.pdf"
       }
     ],
     "elements": [
@@ -65,6 +70,7 @@
     ],
     "epochJD": "2461200.5",
     "details": [
+      "地圖採用的估計直徑約為 995 公里。赫雪爾太空望遠鏡觀測它發出的熱輻射，再用熱模型推算大小。",
       "把賽德娜的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 76.18 天文單位變到遠日點的 1011.25 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 935.07 個單位。",
       "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 176.19 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
       "公轉一圈約需 12,678.58 年。它的軌道面相對黃道傾斜約 11.93 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
@@ -79,7 +85,7 @@
     "category": "dwarf-candidate",
     "physical": {
       "parentBody": "sun",
-      "diameterKm": null,
+      "diameterKm": 1230,
       "orbitalPeriodDays": 201253,
       "discoveryYear": 2007,
       "kind": "矮行星候選天體"
@@ -135,6 +141,11 @@
         "title": "225088 Gonggong (2007 OR10) · 軌道與物理參數",
         "publisher": "NASA JPL",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=225088"
+      },
+      {
+        "publisher": "The Astronomical Journal",
+        "title": "Gonggong 直徑估計資料",
+        "url": "https://doi.org/10.3847/1538-3881/ac1f91"
       }
     ],
     "elements": [
@@ -147,6 +158,7 @@
     ],
     "epochJD": "2461200.5",
     "details": [
+      "地圖採用的估計直徑約為 1,230 公里。估計大小時，需要同時考慮表面反光的能力。",
       "把共工星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 33.15 天文單位變到遠日點的 100.58 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 67.44 個單位。",
       "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 9.21 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
       "公轉一圈約需 546.79 年。它的軌道面相對黃道傾斜約 30.90 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
@@ -161,7 +173,7 @@
     "category": "dwarf-candidate",
     "physical": {
       "parentBody": "sun",
-      "diameterKm": null,
+      "diameterKm": 1086,
       "orbitalPeriodDays": 104462,
       "discoveryYear": 2002,
       "kind": "矮行星候選天體"
@@ -216,6 +228,11 @@
         "title": "50000 Quaoar (2002 LM60) · 軌道與物理參數",
         "publisher": "NASA JPL",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=50000"
+      },
+      {
+        "publisher": "IAA-CSIC",
+        "title": "Quaoar 直徑估計資料",
+        "url": "https://archive.iaa.csic.es/publications/two-rings-50000-quaoar"
       }
     ],
     "elements": [
@@ -228,6 +245,7 @@
     ],
     "epochJD": "2461200.5",
     "details": [
+      "地圖採用的估計直徑約為 1,086 公里。這是投影面積相同的圓所對應的直徑。兩道環距中心約 2,520 與 4,057 公里。試著從側面看，兩道環會重疊成一條細線。",
       "把創神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 41.64 天文單位變到遠日點的 44.68 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 3.04 個單位。",
       "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.15 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
       "公轉一圈約需 283.51 年。它的軌道面相對黃道傾斜約 7.99 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
@@ -242,7 +260,7 @@
     "category": "dwarf-candidate",
     "physical": {
       "parentBody": "sun",
-      "diameterKm": null,
+      "diameterKm": 910,
       "orbitalPeriodDays": 89121,
       "discoveryYear": 2004,
       "kind": "矮行星候選天體"
@@ -292,6 +310,11 @@
         "title": "90482 Orcus (2004 DW) · 軌道與物理參數",
         "publisher": "NASA JPL",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=90482"
+      },
+      {
+        "publisher": "Johnston’s Archive",
+        "title": "Orcus 直徑估計資料",
+        "url": "https://www.johnstonsarchive.net/astro/astmoons/am-90482.html"
       }
     ],
     "elements": [
@@ -304,6 +327,7 @@
     ],
     "epochJD": "2461200.5",
     "details": [
+      "地圖採用的估計直徑約為 910 公里。這個數值只描述主星，未把衛星算進去。",
       "把亡神星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 30.69 天文單位變到遠日點的 48.06 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 17.37 個單位。",
       "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 2.45 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
       "公轉一圈約需 247.10 年。它的軌道面相對黃道傾斜約 20.56 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
@@ -318,7 +342,7 @@
     "category": "dwarf-candidate",
     "physical": {
       "parentBody": "sun",
-      "diameterKm": null,
+      "diameterKm": 796,
       "orbitalPeriodDays": 98983,
       "discoveryYear": 2002,
       "kind": "矮行星候選天體"
@@ -368,6 +392,11 @@
         "title": "307261 Mani (2002 MS4) · 軌道與物理參數",
         "publisher": "NASA JPL",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=307261"
+      },
+      {
+        "publisher": "Astronomy & Astrophysics",
+        "title": "Máni 直徑估計資料",
+        "url": "https://doi.org/10.1051/0004-6361/202346892"
       }
     ],
     "elements": [
@@ -380,6 +409,7 @@
     ],
     "epochJD": "2461200.5",
     "details": [
+      "地圖採用的估計直徑約為 796 公里。恆星在它背後消失多久，取決於觀測者所在的位置。把不同地點的觀測結果合在一起，就能描出投影輪廓。這裡採等面積圓的直徑。",
       "把瑪尼星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 35.42 天文單位變到遠日點的 47.75 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 12.33 個單位。",
       "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.82 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
       "公轉一圈約需 268.21 年。它的軌道面相對黃道傾斜約 17.70 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
@@ -394,7 +424,7 @@
     "category": "dwarf-candidate",
     "physical": {
       "parentBody": "sun",
-      "diameterKm": null,
+      "diameterKm": 846,
       "orbitalPeriodDays": 100809,
       "discoveryYear": 2004,
       "kind": "矮行星候選天體"
@@ -444,6 +474,11 @@
         "title": "120347 Salacia (2004 SB60) · 軌道與物理參數",
         "publisher": "NASA JPL",
         "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=120347"
+      },
+      {
+        "publisher": "MNRAS",
+        "title": "Salacia 直徑估計資料",
+        "url": "https://doi.org/10.1093/mnras/stag2125"
       }
     ],
     "elements": [
@@ -456,6 +491,7 @@
     ],
     "epochJD": "2461200.5",
     "details": [
+      "地圖採用的估計直徑約為 846 公里。主星與衛星的反光能力會影響由亮度推算的直徑。",
       "把薩拉西亞星的軌道想成一條橢圓，太陽坐在其中一個焦點。沿著這條路徑，距離從近日點的 37.66 天文單位變到遠日點的 46.45 天文單位。以地球到太陽的平均距離當作一個單位，兩端相差約 8.80 個單位。",
       "距離會改變地表收到的能量。同樣大小、正對太陽的一塊平面，移到近日點時接收的陽光約為遠日點的 1.52 倍。這個比值只看日照，表面溫度還會受到反光能力、自轉和熱量傳導影響。",
       "公轉一圈約需 272.73 年。它的軌道面相對黃道傾斜約 23.93 度。試著拉遠到能看見軌道，再轉動視角，從側面找出穿越黃道的兩處交點。平面圖上看似相交的軌道，在空間裡往往隔得很遠。",
