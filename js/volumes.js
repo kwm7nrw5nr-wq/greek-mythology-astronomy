@@ -1,4 +1,4 @@
-// V06. One deterministic object-space distribution per catalogue entry.
+// V07. One deterministic object-space distribution per catalogue entry.
 // Camera distance only changes the projected scale. The measured quantities
 // are image colours and sky-plane positions, not line-of-sight distances.
 function createVolumes(objects,refresh){
@@ -67,7 +67,14 @@ function createVolumes(objects,refresh){
   const cluster=o.key==='clusters',open=cluster&&o.physical.kind.includes('疏散');
   const galaxy=o.key==='galaxies',milky=o.id==='milky-way',horse=o.id==='horsehead';
   const round=galaxy&&(/橢圓/.test(o.physical.kind)||o.id==='m86');
-  const shell=/行星狀|超新星/.test(o.physical.kind)||o.id==='c11';
+  const id=o.id,planetary=o.physical.kind.includes('行星狀');
+  const filament=id==='veil'||id==='c33';
+  const bipolar=id==='butterfly'||id==='m76'||id==='m27';
+  // Approximate inner and outer emitting radii in units of the image width.
+  // These vary with the field of view of each observation.
+  const shells=({cat:[.112,.245],c15:[.139,.35],c22:[.192,.337],
+    c39:[.103,.263],c2:[.087,.18],c11:[.254,.29],m1:[.21,.337]})[id];
+  const phase=[...id].reduce((a,ch)=>a*1.17+ch.charCodeAt(0),0);
   const size=cluster?540:456,k=min(1,size/max(img.width,img.height));
   const c=document.createElement('canvas'),w=c.width=Math.round(img.width*k),h=c.height=Math.round(img.height*k);
   const context=c.getContext('2d'),N=max(w,h);
@@ -90,6 +97,9 @@ function createVolumes(objects,refresh){
   if(galaxy&&!milky){o.normal=vec(sn*slope,-cs*slope,1);o.edge=vec(cs,sn,0)}
   const stars=galaxy?[]:findStars(lum,pixels,w,h,N,open,cluster,random);
 
+  // Keep a compact central source near the nebular centre.
+  if(planetary)for(const star of stars)if(hypot(star[0],star[1])<.035)star[2]*=.035;
+
   // Globular cores contain unresolved sources. Sample a concentrated,
   // spherical envelope around the resolved stars, with stable luminosities.
   if(cluster&&!open){
@@ -102,6 +112,27 @@ function createVolumes(objects,refresh){
   // stratified samples integrate its near/far halves. After projection a
   // compact Gaussian approximation integrates neighbouring footprints.
   const pos=new Float32Array(w*h*4),rgba=new Uint8Array(w*h*4);
+  // Displace neighbouring parcels together, without shifting the
+  // photographed sky coordinates. The same folds persist through a turn.
+  const noise=new Float32Array(32**3);
+  if(!cluster&&!galaxy){
+   let state=seed;
+   for(let i=0;i<noise.length;i++){
+    state=(Math.imul(1664525,state)+1013904223)>>>0;
+    noise[i]=state/2147483648-1
+   }
+  }
+  function field(x,y,z){
+   const i=floor(x),j=floor(y),k=floor(z);
+   const a=smooth(x-i),b=smooth(y-j),c=smooth(z-k);
+   const l=i&31,r=(i+1)&31,t=(j&31)*32,d=((j+1)&31)*32;
+   const f=(k&31)*1024,g=((k+1)&31)*1024;
+   return (1-c)*((1-b)*((1-a)*noise[f+t+l]+a*noise[f+t+r])+b*((1-a)*noise[f+d+l]+a*noise[f+d+r]))
+         +c*((1-b)*((1-a)*noise[g+t+l]+a*noise[g+t+r])+b*((1-a)*noise[g+d+l]+a*noise[g+d+r]))
+  }
+  function flow(u,v,z){
+   return z+.035*field(u*8,v*8,z*11)+.019*field(u*21,v*21,z*25)+.009*field(u*46,v*46,z*54)
+  }
   let count=0;
   for(let j=0;j<h;j++)for(let i=0;i<w;i++){
    const p=i+j*w,l=lum[p],u=(i+.5-w/2)/N,v=(j+.5-h/2)/N;
@@ -128,24 +159,77 @@ function createVolumes(objects,refresh){
     s=(.010+.046*core)*(milky?1:1.12);
     weight*=.26+.74*core*density*density;
     if(o.physical.kind.includes('不規則'))s+=.05
-   }else if(horse){
-    z=.124-.23*smooth((l-51)/92)+knot;s=.046
-   }else if(shell){
-    // An expanding envelope, with front and back walls.
-    const r=sqrt(max(0,.147-rad*rad))*.68;
-    z=knot*.4;s=.023;
-    if(o.id==='butterfly'||o.id==='m76'){
-     const axis=o.id==='butterfly'?v*.82-u*.57:u;
-     // Bipolar lobes widen away from the equatorial waist.
-     z=axis*.38+knot*.42;
-     s=.026+.33*abs(axis)
-    }else z+=(random()<.5?1:-1)*r
+   }else if(id==='helix'){
+    // Inner disk and a differently inclined outer ring. The long axis
+    // follows the red arcs. Sample their depth separately from the disk.
+    const along=.81*u-.586*v,cross=.586*u+.81*v;
+    const ring=(.055+.72*smooth((rad-.115)/.16))*exp(-cross*cross*20);
+    if(random()<ring){
+     const arc=.96*sqrt(max(0,(.31+.085*(random()-.5))**2-along*along-.4*cross*cross));
+     z=(random()<sat(.5+2.6*cross)?arc:-arc)+knot*.52;
+     s=.071
+    }else{
+     z=-.37*cross+.25*knot;
+     s=.043+.082*exp(-rad*rad*22)+.023*density
+    }
+   }else if(id==='m57'){
+    // A dense equatorial torus around elongated, diffuse
+    // gas seen almost end-on. Preserve the observed ellipse.
+    const r=hypot(.94*u+.34*v,1.27*(.94*v-.34*u));
+    const blue=sat((pixels[p*4+2]-pixels[p*4]+28)/105);
+    z=.14*v+.27*knot;
+    if(random()<max(.84*blue,1-smooth((r-.132)/.095))){
+     const span=.38*sqrt(max(.018,1-(r/.248)**2));
+     z+=(random()*2-1)*span;s=.052
+    }else s=.055+.056*sqrt(max(0,1-((r-.235)/.115)**2))
+   }else if(bipolar){
+    const axis=id==='butterfly'?v*.82-u*.57:id==='m27'?.86*v+.51*u:.92*u-.39*v;
+    z=axis*(id==='m27'?.22:.38)+knot*.49;
+    s=(id==='m27'?.108:.044)+.32*abs(axis)*smooth((.51-rad)/.25)
+   }else if(shells){
+    // Finite, nested envelopes. Distribute emission throughout each
+    // sightline as well as near the expanding rim, avoiding two copies
+    // of the source photo even where the field cuts off a shell.
+    const r=id==='c11'?hypot(u-.077,v-.063):id==='c2'?hypot(u+.1,v):rad;
+    const [inner,outer]=shells;
+    const nested=id==='c39';
+    const innerFraction=nested?.94*(1-smooth((r-.095)/.045)):.74*(1-smooth((r-inner*.69)/(.48*inner)));
+    const radius=random()<innerFraction?inner:outer;
+    const depth=sqrt(max(0,radius*radius*(.84+random()*.42)-r*r));
+    const rim=random()<(id==='m1'?.27:id==='c11'?.64:.48);
+    z=.52*knot+(rim?(random()<.5?-1:1)*.8:random()*1.6-.8)*depth;
+    s=.023+.17*radius+.023*smooth((r-outer)/.12);
+    if(nested){
+     z+=.22*u-.15*v;
+     s*=.78
+    }else if(id==='c11'){
+     // Offset bubble against a broader patch of surrounding emission.
+     const background=smooth((r-.235)/.108);
+     z=z*(1-background)+background*(knot+.17*u-.15*v);
+     s+=.062*background
+    }
+   }else if(filament){
+    // The Veil fields show fragments of a much larger remnant.
+    z=(id==='veil'?.31*v:-.23*u)+1.15*knot+.029*sin(27*u-15*v);
+    s=.02+.031*(1-density)
    }else{
-    z=knot*1.5+(density-.5)*.086;s=.048+.047*density;
-    if(o.id==='m16')z+=.11*(1-density)
+    // Irregular clouds with a broad, tapered flow and smaller folds.
+    const fold=.045*sin(8*u+4*v+phase+1.6*sin(7*v))+.026*cos(13*v-9*u+phase);
+    z=.59*knot+fold+.019*sin(23*u-14*v+phase)+(density-.5)*.06;
+    s=(.066+.065*density)*(.58+.42*smooth((.49-rad)/.29));
+    if(horse){z+=.091-.168*smooth((l-51)/92);s*=.74}
+    if(id==='m16')z+=.11*(1-density)
    }
    const q=count++*4;
-   pos[q]=u;pos[q+1]=v;pos[q+2]=z+s*(random()+random()-.45);pos[q+3]=z-s*(random()+random()-.45);
+   pos[q]=u;pos[q+1]=v;
+   if(cluster||galaxy){
+    pos[q+2]=z+s*(random()+random()-.45);pos[q+3]=z-s*(random()+random()-.45)
+   }else{
+    // Two continuous half-distributions with maximum density at the
+    // midplane. Both samples share the same sky position and total flux.
+    pos[q+2]=flow(u,v,z+s*1.68*abs(random()-random()));
+    pos[q+3]=flow(u,v,z-s*1.68*abs(random()-random()))
+   }
    if(milky&&random()<.048*weight*density){
     const t=random();
     stars.push([u,v,pos[q+2],.09+.25*random(),t<.4?1:.72,.86,t<.4?.59:1])
@@ -201,6 +285,7 @@ function createVolumes(objects,refresh){
   // along the reference plane. Interpolate radii to avoid angular steps.
   const side=hypot(a[2],a[5]);
   const radius=cluster?2.8:width/448*(.25+(galaxy?2.35:3.15)*side);
+  const attenuation=cluster||galaxy?3.3:3.3-1.36*side*side;
   const mix=cluster?1:smooth(side*1.7);
   if(c.width!==n){c.width=c.height=n;m.frame=context.createImageData(n,n)}
   const out=m.frame.data;
@@ -215,7 +300,7 @@ function createVolumes(objects,refresh){
    if(w<.003){out[j+3]=0;continue}
    const gain=(cluster?(open?1.11:.9):1.08+.12*sat(w-1))/w;
    for(let h=1;h<=3;h++)out[j+h-1]=(grid[j+h]*(1-mix)+soft[j+h]*mix)*gain;
-   out[j+3]=255*(1-exp(-w*(cluster?(open?1.9:1.72):3.3)))*(galaxy?smooth(w/.275):1);
+   out[j+3]=255*(1-exp(-w*(cluster?(open?1.9:1.72):attenuation)))*(galaxy?smooth(w/.275):1);
    if(grazing){
     const x=((j/4)%n-n/2+.5)/width,y=(floor(j/4/n)-n/2+.5)/width;
     const height=(x*a[2]+y*a[5])/side,length=(x*a[5]-y*a[2])/side;
