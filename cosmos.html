@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050915">
 <title>宇宙尺度探索｜從神話到星空</title>
-<link rel="stylesheet" href="css/cosmos.css?v=shape4">
-<script src="js/surfaces.js?v=shape4" defer></script>
-<script src="js/cosmos.js?v=shape4" defer></script>
+<link rel="stylesheet" href="css/cosmos.css?v=orbit5">
+<script src="js/body-gl.js?v=orbit5" defer></script>
+<script src="js/surfaces.js?v=orbit5" defer></script>
+<script src="js/cosmos.js?v=orbit5" defer></script>
 </head>
 <body>
 <main>
@@ -22,12 +23,13 @@
 </div>
 </header>
 <section class="readout">
-<div class="eyebrow">COSMIC SCALE EXPLORER　/　02</div>
+<div class="eyebrow">COSMIC SCALE EXPLORER　/　03</div>
 <h1 id="stage">宇宙尺度探索</h1>
 <div class="measure"><span></span><output id="ruler"></output></div>
 </section>
 <div id="context" hidden>
 <button id="sunBearing" hidden title="拉遠看太陽與這顆天體"><span id="sunArrow">➜</span><span id="sunText">太陽</span></button>
+<button id="family" hidden>衛星同框</button>
 <button id="clock" hidden>時間與光照</button>
 <button id="pause" hidden>暫停</button>
 <button id="topView" hidden>俯視</button><button id="edgeView" hidden>側視</button>
@@ -77,7 +79,7 @@
 <input id="query" type="search" autocomplete="off" placeholder="輸入中文、英文或編號，如 M31、古柏帶" aria-label="搜尋天體">
 <div id="results"></div></dialog>
 <dialog id="options"><div class="heading"><h2>地圖設定</h2><button aria-label="關閉">×</button></div>
-<label>模型品質<select id="quality"><option value="fine">精細外觀</option><option value="simple">簡化示意</option></select></label>
+<label>模型品質<select id="quality"><option value="fine">精細立體</option><option value="simple">省電模式</option></select></label>
 <label>顯示標尺<input id="measure" type="checkbox" checked></label>
 <label>星座連線<input id="lines" type="checkbox" checked></label>
 <label>星座名稱<input id="skyNames" type="checkbox" checked></label>
@@ -93,7 +95,9 @@
 <p>星座模式以地球為觀測點，拖曳改變方向，用雙指調整視野，點亮星座後按「星座故事」。星座連線是辨認圖案的輔助線。這裡展示整個天球，未套用當地時間或地平線。星表與連線取自 <a href="media/sky-license.txt">D3-Celestial（Olaf Frohn）</a>。</p>
 <p>選取行星或衛星後按「時間與光照」，可以控制自轉、公轉和觀察方向。地表亮度依朝向太陽的角度改變。地球使用 NASA Earth Observatory 的 <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/">Blue Marble（2004 年 7 月）</a> 和 <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble（2016 年）</a>，月球使用 <a href="https://svs.gsfc.nasa.gov/4720/">NASA／GSFC／Arizona State University 月面色圖</a>。影像經縮小，不代表即時天氣與燈火。其他表面紋理、轉軸和初始朝向採教學示意。</p>
 <p>衛星採簡化圓軌道，主要半徑依 <a href="https://ssd.jpl.nasa.gov/sats/elem/">JPL 平均軌道根數</a>，海王星外部分衛星為近似值。日食示範單獨設定月球相位與軌道面，依遮蔽幾何估算陰影漸層。其他衛星的食象與反射光未逐一模擬。</p>
-<p>近看行星、衛星或小天體時，金色箭頭指向太陽在畫面上的投影。按下箭頭即可拉遠看日距，再按「返回」回到近景。太陽在鏡頭後方時，向陽面正對你。太陽在天體後方時，可能被遮住。遠處太陽的亮點會放大以利辨認。</p>
+<p>近看行星、衛星或小天體時，金色箭頭指向太陽在畫面上的投影。按下箭頭即可與太陽同框，再按「返回」回到近景。太陽在鏡頭後方時，向陽面正對你。太陽在天體後方時，可能被遮住。遠處太陽的亮點會放大以利辨認。</p>
+<p>按「衛星同框」看行星和附近的衛星，或選取一顆衛星後按「母星同框」。播放時間可看它們繞行，按「返回」可還原視角。遠離母星的衛星可能超出群體視野，請搜尋名稱單獨定位。</p>
+<p>預設放大微小天體，方便觀察外形。比較大小時，請到地圖設定關閉「放大微小天體標記」。此時部分天體可能小於一個像素。日冕、黑子、衛星表面與赤道脊皆為教學示意。</p>
 <p>阿羅科特採兩瓣近似模型。妊神星、部分衛星和小行星的軸比與起伏為形貌示意，欠缺自轉資料時以示意速度展示。球形天體旋轉時仍然保持圓形輪廓。</p>
 <h3>哪些位置有觀測依據？</h3>
 <p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>從 J2000 近似位置按公轉週期推進，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意，微小球體預設放大以利點選。</p>

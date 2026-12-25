@@ -233,7 +233,7 @@
       "parentBody": "sun",
       "diameterKm": 139820,
       "orbitalPeriodDays": 4333,
-      "catalogSatelliteCount": 4
+      "catalogSatelliteCount": 6
     },
     "description": {
       "science": "太陽系最大行星，擁有大紅斑與眾多衛星。",
@@ -276,6 +276,14 @@
         "url": "satellites.html#callisto"
       },
       {
+        "label": "衛星：阿瑪爾忒亞",
+        "url": "satellites.html#amalthea"
+      },
+      {
+        "label": "衛星：忒柏",
+        "url": "satellites.html#thebe"
+      },
+      {
         "label": "太陽（太陽系中心）",
         "url": "stars.html#sun"
       }
@@ -302,7 +310,7 @@
       "parentBody": "sun",
       "diameterKm": 116460,
       "orbitalPeriodDays": 10759,
-      "catalogSatelliteCount": 9
+      "catalogSatelliteCount": 11
     },
     "description": {
       "science": "以明亮的冰質行星環聞名的氣態巨行星。",
@@ -365,6 +373,14 @@
         "url": "satellites.html#dione"
       },
       {
+        "label": "衛星：潘",
+        "url": "satellites.html#pan"
+      },
+      {
+        "label": "衛星：阿特拉斯",
+        "url": "satellites.html#atlas"
+      },
+      {
         "label": "太陽（太陽系中心）",
         "url": "stars.html#sun"
       }
@@ -391,7 +407,7 @@
       "parentBody": "sun",
       "diameterKm": 50724,
       "orbitalPeriodDays": 30687,
-      "catalogSatelliteCount": 2
+      "catalogSatelliteCount": 5
     },
     "description": {
       "science": "自轉軸傾角極大，呈現特殊的側躺自轉。",
@@ -424,6 +440,18 @@
       {
         "label": "衛星：泰坦妮亞",
         "url": "satellites.html#titania"
+      },
+      {
+        "label": "衛星：艾瑞爾",
+        "url": "satellites.html#ariel"
+      },
+      {
+        "label": "衛星：烏姆柏里爾",
+        "url": "satellites.html#umbriel"
+      },
+      {
+        "label": "衛星：奧伯龍",
+        "url": "satellites.html#oberon"
       },
       {
         "label": "太陽（太陽系中心）",

@@ -2232,5 +2232,457 @@
       "地圖以約 37,300 公里作為公轉半徑作為展示用的概略尺度，方位和傾角為示意。試著拉遠到母星也入鏡，觀察兩者的相對位置。",
       "開啟時間控制，讓模擬時間走過 15.79 天，衛星就會大致繞行一圈。公轉相位與表面朝向僅供示意，不適合用來預報掩星時刻。"
     ]
+  },
+  {
+    "id": "amalthea",
+    "name": "阿瑪爾忒亞",
+    "englishName": "Amalthea",
+    "designation": "Jupiter V",
+    "aliases": [
+      "木衛五",
+      "木衛5",
+      "木衛V",
+      "阿瑪爾忒婭"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "jupiter",
+      "diameterKm": 167,
+      "orbitalPeriodDays": 0.499918,
+      "discoveryYear": 1892,
+      "discoverer": "E. E. Barnard",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "木衛五呈暗紅色，長軸特別突出。它在伊娥軌道內側運行，約半個地球日就繞木星一圈。",
+      "mythology": "名字來自希臘神話中哺育幼年宙斯的阿瑪爾忒亞。不同版本把她描寫成母山羊或照顧宙斯的仙女。"
+    },
+    "orbitKm": 181400,
+    "phase": 177,
+    "orbitalTilt": 0.4,
+    "modelColor": "#ba664d",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：木星",
+        "url": "planets.html#jupiter"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Amalthea",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/amalthea/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "從長軸方向望去，木衛五顯得短而圓。向側面轉動，才看得出它細長的輪廓。圖鑑所列的平均直徑無法單獨描述這種差異。",
+      "地圖以約 181,400 公里為公轉半徑，繞木星一圈約需 0.500 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
+  },
+  {
+    "id": "thebe",
+    "name": "忒柏",
+    "englishName": "Thebe",
+    "designation": "Jupiter XIV",
+    "aliases": [
+      "木衛十四",
+      "木衛14",
+      "木衛XIV",
+      "忒貝",
+      "忒比"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "jupiter",
+      "diameterKm": 98.6,
+      "orbitalPeriodDays": 0.676105,
+      "discoveryYear": 1979,
+      "discoverer": "Voyager Science Team",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "木衛十四是木星內側的四顆小衛星中最外面的一顆。伽利略號近拍影像顯示，它的表面有相當大的撞擊坑。",
+      "mythology": "名字取自希臘神話中與宙斯有關的女神忒柏。"
+    },
+    "orbitKm": 221900,
+    "phase": 62,
+    "orbitalTilt": 1.1,
+    "modelColor": "#957467",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：木星",
+        "url": "planets.html#jupiter"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Thebe",
+        "url": "https://science.nasa.gov/jupiter/jupiter-moons/thebe/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "點選「同框」後開啟時間控制，讓模擬前進六小時。木衛十四與木衛五的相對方向會改變，因為兩者的公轉週期不同。",
+      "地圖以約 221,900 公里為公轉半徑，繞木星一圈約需 0.676 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
+  },
+  {
+    "id": "pan",
+    "name": "潘",
+    "englishName": "Pan",
+    "designation": "Saturn XVIII",
+    "aliases": [
+      "土衛十八",
+      "土衛18",
+      "土衛XVIII",
+      "牧神星",
+      "潘神"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "saturn",
+      "diameterKm": 28,
+      "orbitalPeriodDays": 0.575051,
+      "discoveryYear": 1990,
+      "discoverer": "M. R. Showalter",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "土衛十八在土星 A 環的恩克環縫內運行。赤道附近有一道突出的脊，從側面看，輪廓像一顆有摺邊的餃子。",
+      "mythology": "潘是希臘神話中守護牧人與羊群的神，常手持排笛。這個名字也讓人聯想到它用引力影響環中粒子的方式。"
+    },
+    "orbitKm": 133600,
+    "phase": 106,
+    "orbitalTilt": 0,
+    "modelColor": "#eacda6",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：土星",
+        "url": "planets.html#saturn"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Pan",
+        "url": "https://science.nasa.gov/saturn/moons/pan/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "轉到赤道附近，再和土衛十五比較。潘的赤道脊集中在較窄的緯度帶。地圖放大了衛星，環縫寬度與表面起伏也經過簡化。",
+      "地圖以約 133,600 公里為公轉半徑，繞土星一圈約需 0.575 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
+  },
+  {
+    "id": "atlas",
+    "name": "阿特拉斯",
+    "englishName": "Atlas",
+    "designation": "Saturn XV",
+    "aliases": [
+      "土衛十五",
+      "土衛15",
+      "土衛XV",
+      "亞特拉斯"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "saturn",
+      "diameterKm": 30.2,
+      "orbitalPeriodDays": 0.604602,
+      "discoveryYear": 1980,
+      "discoverer": "Voyager Science Team",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "土衛十五緊鄰土星 A 環外緣，赤道一帶寬而平，兩極之間的厚度較小。從側面看，整體像一只飛碟。",
+      "mythology": "名字取自希臘神話中擎起天空的泰坦阿特拉斯。"
+    },
+    "orbitKm": 137700,
+    "phase": 288,
+    "orbitalTilt": 0,
+    "modelColor": "#ddc4a1",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：土星",
+        "url": "planets.html#saturn"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Atlas",
+        "url": "https://science.nasa.gov/saturn/moons/atlas/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "從極區上方看，這顆衛星的外緣接近圓形。轉到側面，寬闊的赤道脊才會變得明顯。試著比較潘的赤道脊與它的差異。",
+      "地圖以約 137,700 公里為公轉半徑，繞土星一圈約需 0.605 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
+  },
+  {
+    "id": "ariel",
+    "name": "艾瑞爾",
+    "englishName": "Ariel",
+    "designation": "Uranus I",
+    "aliases": [
+      "天衛一",
+      "天衛1",
+      "天衛I",
+      "愛麗兒",
+      "艾里爾"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "uranus",
+      "diameterKm": 1157.8,
+      "orbitalPeriodDays": 2.520379,
+      "discoveryYear": 1851,
+      "discoverer": "W. Lassell",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "在天王星最大的五顆衛星中，天衛一的表面最明亮。峽谷切過古老地表，留下冰殼變形的線索。",
+      "mythology": "艾瑞爾是莎士比亞《暴風雨》中的精靈。蒲柏的《秀髮劫》裡也有同名的精靈。"
+    },
+    "orbitKm": 190929,
+    "phase": 25,
+    "orbitalTilt": 0,
+    "modelColor": "#d6d8da",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：天王星",
+        "url": "planets.html#uranus"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Ariel",
+        "url": "https://science.nasa.gov/uranus/moons/ariel/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "天衛一和天衛二的直徑相近，明暗卻很不同。把兩者都切到向陽面，比較同樣照明條件下的外觀。",
+      "地圖以約 190,929 公里為公轉半徑，繞天王星一圈約需 2.520 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
+  },
+  {
+    "id": "umbriel",
+    "name": "烏姆柏里爾",
+    "englishName": "Umbriel",
+    "designation": "Uranus II",
+    "aliases": [
+      "天衛二",
+      "天衛2",
+      "天衛II",
+      "安布里爾",
+      "烏姆布里爾"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "uranus",
+      "diameterKm": 1169.4,
+      "orbitalPeriodDays": 4.144177,
+      "discoveryYear": 1851,
+      "discoverer": "W. Lassell",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "天衛二的表面暗而多坑。航海家二號在暗色地表上拍到一道明亮的環，成因仍有待釐清。",
+      "mythology": "烏姆柏里爾來自英國詩人亞歷山大・蒲柏的《秀髮劫》，是詩中性情陰鬱的精靈。"
+    },
+    "orbitKm": 265986,
+    "phase": 146,
+    "orbitalTilt": 0.1,
+    "modelColor": "#79747b",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：天王星",
+        "url": "planets.html#uranus"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Umbriel",
+        "url": "https://science.nasa.gov/uranus/moons/umbriel/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "模型用一圈亮斑標出這種明暗對比。亮環是地表上的特徵，旋轉視角時會跟著地表移動，從背面便看不到。",
+      "地圖以約 265,986 公里為公轉半徑，繞天王星一圈約需 4.144 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
+  },
+  {
+    "id": "oberon",
+    "name": "奧伯龍",
+    "englishName": "Oberon",
+    "designation": "Uranus IV",
+    "aliases": [
+      "天衛四",
+      "天衛4",
+      "天衛IV",
+      "奧伯隆"
+    ],
+    "category": "satellite",
+    "physical": {
+      "parentBody": "uranus",
+      "diameterKm": 1522.8,
+      "orbitalPeriodDays": 13.463237,
+      "discoveryYear": 1787,
+      "discoverer": "W. Herschel",
+      "kind": "天然衛星"
+    },
+    "description": {
+      "science": "天衛四位於天王星五大衛星的最外側。密集的撞擊坑保存了長時間遭受撞擊的紀錄。",
+      "mythology": "奧伯龍是莎士比亞《仲夏夜之夢》中的精靈王。劇中的精靈女王泰坦妮亞也有一顆以她為名的衛星。"
+    },
+    "orbitKm": 583511,
+    "phase": 72,
+    "orbitalTilt": 0.1,
+    "modelColor": "#a9978a",
+    "image": {
+      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+    },
+    "related": [
+      {
+        "label": "母天體：天王星",
+        "url": "planets.html#uranus"
+      }
+    ],
+    "sources": [
+      {
+        "publisher": "NASA",
+        "title": "Oberon",
+        "url": "https://science.nasa.gov/uranus/moons/oberon/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星平均軌道根數",
+        "url": "https://ssd.jpl.nasa.gov/sats/elem/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星物理參數",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+      },
+      {
+        "publisher": "JPL",
+        "title": "衛星發現紀錄",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html"
+      }
+    ],
+    "details": [
+      "從天王星切到衛星同框，觀察外側的奧伯龍與內側的米蘭達。讓模擬前進一天，內側衛星會繞過較大的角度。",
+      "地圖以約 583,511 公里為公轉半徑，繞天王星一圈約需 13.463 個地球日。初始方位為示意，軌道簡化為圓形。"
+    ]
   }
 ]

@@ -1,26 +1,34 @@
-// CPU sphere shader. The view basis and vectors toward the Sun use the map's equatorial frame.
+// Shared body-fixed materials and meshes for WebGL and software rasterization. The view basis and vectors toward the Sun use the map's equatorial frame.
 function createSurfaces(refresh){
  const {sin,cos,sqrt,abs,PI,floor,min,max,atan2,asin,hypot}=Math,tau=2*PI;
  const maps=new Map(),loading=new Set(),surface=document.createElement('canvas'),g=surface.getContext('2d');
  const sat=(v)=>max(0,min(1,v)),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
  const norm=a=>a.map(n=>n/(hypot(...a)||1)),cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x];
+ let gpu;
+ function remember(key,value){
+  maps.delete(key);maps.set(key,value);
+  if(maps.size>20)maps.delete([...maps.keys()].find(k=>!['day','night','moon'].includes(k)));
+  return value
+ }
  function load(name){
   if(loading.has(name))return;
   loading.add(name);
   const img=new Image();img.onload=()=>{
    const c=document.createElement('canvas');c.width=img.width;c.height=img.height;
    const b=c.getContext('2d');b.drawImage(img,0,0);
-   maps.set(name,{w:c.width,h:c.height,p:b.getImageData(0,0,c.width,c.height).data});refresh()
+   remember(name,{w:c.width,h:c.height,p:b.getImageData(0,0,c.width,c.height).data});refresh()
   };img.src='media/'+name+'.webp'
  }
- function material(o){
+ function material(o,preview){
   const id=o.id;
   const isStar=o.key==='stars';
   if(id==='earth'){load('day');load('night')}
   if(id==='moon')load('moon');
+  const key=preview?id+'-preview':id;
   if(maps.has(id))return maps.get(id);
+  if(maps.has(key))return maps.get(key);
   // Body-fixed longitude and latitude textures. No lighting is baked into the material.
-  const w=768,h=384,c=document.createElement('canvas');c.width=w;c.height=h;
+  const w=preview?128:768,h=w/2,c=document.createElement('canvas');c.width=w;c.height=h;
   const b=c.getContext('2d'),buf=b.createImageData(w,h),p=buf.data;
   let seed=Array.from(id).reduce((s,k)=>(s*31+k.charCodeAt(0))>>>0,7);
   const random=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296);
@@ -28,11 +36,13 @@ function createSurfaces(refresh){
   const giant=['jupiter','saturn','neptune','uranus','venus','titan'].includes(id);
   for(let j=0;j<h;j++)for(let i=0;i<w;i++){
    const x=tau*i/w,y=PI*(j/h-.5),k=(j*w+i)*4;
-   const f=sin(9*x+sin(19*y)+2*sin(6*x+11*y))*.35+sin(6*y+4*cos(x*3))*.42+sin(27*x+9*sin(y*8))*.13+(random()-.5)*.21;
+   const latitude=cos(y);
+   const f=latitude*(sin(9*x+sin(19*y)+2*sin(6*x+11*y))*.35+sin(6*y+4*cos(x*3))*.42+sin(27*x+9*sin(y*8))*.13)+(random()-.5)*.21;
    let v=.94+f*.27,r=R,a=G,l=B;
    if(isStar){
     const giant=o.spectralType.includes('I'),cells=giant?5:34;
-    const filaments=sin(cells*x+.7*sin(3*cells*y))+cos(cells*y+.65*sin(cells*x));
+    const u=latitude*cos(x)*cells,beltY=latitude*sin(x)*cells,z=sin(y)*cells;
+    const filaments=sin(u+1.5*sin(3*beltY+z))+cos(z+beltY+.85*sin(2*u-beltY));
     v=1.05+f*(giant?.21:.1)+filaments*.061+(random()-.5)*.19;
     if(o.spectralType[0]==='M'){a+=23;l+=8}
    }else if(giant){
@@ -52,7 +62,21 @@ function createSurfaces(refresh){
    else if(id==='earth'){r=26;a=79;l=144}
    p[k]=r*v;p[k+1]=a*v;p[k+2]=l*v;p[k+3]=255
   }
+  if(preview)return remember(key,{w,h,p});
   b.putImageData(buf,0,0);
+  if(id==='sun'){
+   // Active regions are attached to solar longitude and rotate with the photosphere.
+   for(let i=0;i<17;i++){
+    const x=36+random()*(w-72),y=h*(.5+(i%2?1:-1)*(.04+.13*random()));
+    for(let j=0;j<8;j++){
+     const a=x+random()*21-11,d=y+random()*11-5,r=1+random()**3*4;
+     oval(a,d,1.6*r,r,'#b4492880');oval(a,d,r,r*.68,'#551a08a8')
+    }
+   }
+  }
+  if(id==='umbriel'){
+   oval(360,184,16,14,'#e3dbcb');oval(360,184,12,10,'#514956')
+  }
   function oval(x,y,rx,ry,fill,angle=0){
    b.fillStyle=fill;b.beginPath();b.ellipse(x,y,rx,ry,angle,0,tau);b.fill()
   }
@@ -69,7 +93,7 @@ function createSurfaces(refresh){
    }
    for(let n=0;n<30;n++)oval(random()*w,250+random()*18,random()*7+2,random()*3+1,'#fff4d499')
   }
-  if(id==='sat-europa'||id==='enceladus'||id==='ganymede'){
+  if(id==='ariel'||id==='sat-europa'||id==='enceladus'||id==='ganymede'){
    b.strokeStyle=id==='sat-europa'?'#782d1d99':'#34577677';
    for(let n=0;n<170;n++){
     let x=random()*w,y=random()*h;b.lineWidth=random()*1.6;
@@ -81,11 +105,21 @@ function createSurfaces(refresh){
    b.fillStyle='#eeddc8';b.beginPath();b.moveTo(390,263);b.bezierCurveTo(255,168,374,139,390,192);b.bezierCurveTo(439,133,523,180,390,263);b.fill()
   }
   if(id==='mimas'||id==='ceres'){oval(394,192,35,32,'#eee7ce');oval(394,192,31,29,'#6f6963');oval(395,190,6,5,'#fff9dc')}
-  const result={w,h,p:b.getImageData(0,0,w,h).data};maps.set(id,result);return result
+  // Blend longitude into a single value at each pole to avoid radial streaks.
+  const pixels=b.getImageData(0,0,w,h).data;
+  for(let j=0;j<20;j++)for(const row of [j,h-1-j])for(let channel=0;channel<3;channel++){
+   const start=row*w*4+channel;
+   let average=0;
+   for(let i=start;i<start+4*w;i+=4)average+=pixels[i]/w;
+   for(let i=start;i<start+4*w;i+=4)pixels[i]=average+(pixels[i]-average)*j/20
+  }
+  return remember(key,{w,h,p:pixels})
  }
  // Body-fixed meshes. The scale of each axis is relative to the display radius.
  // Arrokoth uses two unequal lobes. Other irregular surfaces are illustrative.
  const profiles={
+  pan:[1.03,.94,.75,.043],atlas:[1.04,1,.63,.025],
+  amalthea:[1.47,.89,.78,.086],thebe:[1.18,.99,.84,.078],
   haumea:[1.36,1.03,.61,0],eros:[1.58,.61,.53,.077],ida:[1.54,.76,.56,.12],
   phobos:[1.18,.98,.82,.068],deimos:[1.2,.93,.82,.065],hyperion:[1.28,.99,.76,.115],
   proteus:[1.04,1,.95,.048],miranda:[1,.99,.97,.018],phoebe:[1.06,1,.96,.045],
@@ -97,19 +131,23 @@ function createSurfaces(refresh){
   uranus:[1.008,1.008,.985,0],neptune:[1.006,1.006,.989,0]
  };
  const meshes=new Map();
- function buildShape(o,fine){
+ function buildShape(o,fine,round=false){
   const id=o.id,contact=id==='arrokoth',profile=profiles[id]||(o.key==='small-bodies'?[1.13,.98,.87,.069]:null);
-  if(!profile&&!contact)return null;
-  const key=id+fine;
+  if(!profile&&!contact&&!round)return null;
+  const key=(round?'sphere':id)+fine;
   if(meshes.has(key))return meshes.get(key);
   const bands=fine?46:23,n=2*bands,verts=[],faces=[];
-  const lobes=contact?[[-7.45,10.3,9.95,4.7],[10.05,7.7,6.9,4.9]]:[[0,...profile]];
+  const lobes=contact?[[-7.45,10.65,9.95,4.7],[9.85,7.9,6.9,4.9]]:[[0,...(profile||[1,1,1,0])]];
   const seed=Array.from(id).reduce((s,c)=>s+c.charCodeAt(0),0);
   for(let part=0;part<lobes.length;part++){
    const [offset,A,B,C,rough=.022]=lobes[part],scale=contact?1/17.85:1,base=verts.length;
    for(let j=0;j<=bands;j++)for(let i=0;i<n;i++){
     const lon=i*tau/n-PI,lat=(j/bands-.5)*PI,u=cos(lat)*cos(lon),v=cos(lat)*sin(lon),w=sin(lat);
     let f=1+rough*(.56*sin(4*u+seed+v*3)+.42*cos(5*v+3*w+seed)+.29*sin(11*w+u*6)+.18*cos(17*v-9*u));
+    if(id==='pan'||id==='atlas'){
+     const width=id==='pan'?.15:.27;
+     f+=(id==='pan'?.24:.32)*Math.exp(-abs(w)/width)
+    }
     if(id==='bennu')f+=.082*Math.exp(-abs(w)*9);
     if(id==='phobos'||id==='mathilde')f-=.14*Math.exp(-18*((u-.89)**2+(v+.42)**2+w*w));
     if(id==='eros'||id==='ida')f-=.21*Math.exp(-14*u*u);
@@ -128,7 +166,9 @@ function createSurfaces(refresh){
    for(const i of face)for(let k=0;k<3;k++)verts[i].normal[k]+=N[k]
   }
   for(const v of verts)v.normal=norm(v.normal);
-  const mesh={verts,faces,lobes,contact};meshes.set(key,mesh);return mesh
+  const mesh={verts,faces,lobes,contact};meshes.set(key,mesh);
+  if(meshes.size>12)meshes.delete(meshes.keys().next().value);
+  return mesh
  }
  function solid(mesh,map,size,p,U,V,pole,angle,cam,light,id){
   const ca=cos(angle*tau),sa=sin(angle*tau);
@@ -179,11 +219,10 @@ function createSurfaces(refresh){
   const U=norm(cross([0,1,0],pole)),V=cross(pole,U);
   const cam=v=>[dot(X,v),dot(Y,v),dot(Z,v)];
   const [lx,ly,lz]=cam(light),[ax,ay,az]=cam(pole),[ux,uy,uz]=cam(U),[vx,vy,vz]=cam(V);
-  const tex=material(o),map=(id==='earth'?maps.get('day'):id==='moon'?maps.get('moon'):null)||tex;
-  const mesh=buildShape(o,fine);
+  const tex=material(o,r<25),map=(id==='earth'?maps.get('day'):id==='moon'?maps.get('moon'):null)||tex;
+  const mesh=buildShape(o,fine&&r>=42);
   const night=id==='earth'&&maps.get('night'),size=min(fine?560:192,max(36,Math.ceil((mesh?3.5:2)*r*(fine?1.25:.82))));
-  if(surface.width!==size){surface.width=surface.height=size}
-  const out=g.createImageData(size,size),p=out.data,atmos=id==='earth'||id==='titan'||id==='venus';
+  const atmos=id==='earth'||id==='titan'||id==='venus';
   const angle=(days/(o.spin||1)+o.prime)%1;
   const rings=id==='saturn'||id==='uranus'||id==='haumea'||id==='chariklo'||id==='quaoar';
   const shade=shadow&&cam(shadow.offset),ldot=dot(light,pole);
@@ -199,6 +238,24 @@ function createSurfaces(refresh){
    }ctx.restore()
   }
   if(rings)ring(false);
+  if(fine&&r>=20&&typeof createBodyGL==='function'){
+   try{
+    if(gpu===undefined)gpu=createBodyGL(refresh);
+    if(gpu){
+     const ca=cos(tau*angle),sa=sin(tau*angle);
+     const axes=[U.map((a,i)=>a*ca+V[i]*sa),V.map((a,i)=>a*ca-U[i]*sa),pole];
+     const local=v=>axes.map(axis=>dot(axis,v));
+     const eclipse=shadow&&{...shadow,offset:local(shadow.offset)};
+     const extent=mesh?(['eros','ida','gaspra','haumea','amalthea','styx','kerberos'].includes(id)?1.78:1.45):1.005;
+     if(gpu(ctx,o,x,y,r,mesh||buildShape(o,true,true),map,night,axes.map(cam),local(light),eclipse,atmos,extent)){
+      if(rings)ring(true);
+      return
+     }
+    }
+   }catch(error){console.warn('使用軟體繪圖',error);gpu=null}
+  }
+  if(surface.width!==size){surface.width=surface.height=size}
+  const out=g.createImageData(size,size),p=out.data;
   if(mesh)solid(mesh,map,size,p,U,V,pole,angle,cam,light,id);
   else for(let j=0;j<size;j++)for(let i=0;i<size;i++){
    const a=(2*i+1)/size-1,b=(2*j+1)/size-1,rr=a*a+b*b;
