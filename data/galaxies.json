@@ -60,7 +60,10 @@
       26000.0
     ],
     "image": {
-      "credit": "本站繪製的結構示意圖，形狀與配色僅供辨識"
+      "src": "https://cdn.eso.org/images/screen/eso1339g.jpg",
+      "catalogUrl": "https://www.eso.org/public/images/eso1339g/",
+      "credit": "NASA/JPL-Caltech/ESO/R. Hurt · CC BY 4.0（藝術示意圖）",
+      "alt": "從銀河系外俯視棒狀核心和旋臂的藝術示意圖"
     },
     "details": [
       "銀河系的塵埃把大部分星光擋在視線之外。天文學家利用中性氫的電波訊號和恆星距離測量，一段一段拼起旋臂。我們從銀盤裡向外望，照片中的亮帶就是沿著盤面看見的大量恆星。",
@@ -506,10 +509,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=10.67429&dec=40.86528&fov=0.26445&format=jpg",
-      "alt": "仙女座 M32所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=10.67429&dec=40.86528&fov=0.26445&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/elliptical/Hubble_M32_str2_flat_FINAL_2026.jpg?w=800",
+      "alt": "仙女座 M32的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-32/",
+      "credit": "NASA, ESA, B. Williams (University of Washington); Image Processing: Gladys Kober (NASA/Catholic University of America)"
     },
     "aliases": [
       "NGC0221",
@@ -634,10 +637,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.43133&dec=11.81819&fov=0.17117&format=jpg",
-      "alt": "室女座 M58所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.43133&dec=11.81819&fov=0.17117&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/spiral/Hubble_M58_1_flat_FINAL.jpg?w=800",
+      "alt": "室女座 M58的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-58/",
+      "credit": "NASA, ESA, D. Thilker (The Johns Hopkins University); Image Processing: Gladys Kober (NASA/Catholic University of America)"
     },
     "aliases": [
       "NGC4579",
@@ -762,10 +765,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=198.95554&dec=42.02928&fov=0.40419&format=jpg",
-      "alt": "向日葵星系所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=198.95554&dec=42.02928&fov=0.40419&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/potw1536a-jpg.webp?w=800",
+      "alt": "向日葵星系的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-63/",
+      "credit": "ESA/Hubble & NASA"
     },
     "aliases": [
       "NGC5055",
@@ -1582,10 +1585,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=169.733&dec=13.09236&fov=0.26103&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=169.733&dec=13.09236&fov=0.26103&format=jpg",
-      "alt": "獅子三重星系之一的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/potw1352a-1-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-65/",
+      "alt": "獅子三重星系之一的觀測影像",
+      "credit": "ESA/Hubble & NASA"
     },
     "related": [
       {
@@ -1644,10 +1647,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=170.06233&dec=12.99153&fov=0.35123&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=170.06233&dec=12.99153&fov=0.35123&format=jpg",
-      "alt": "獅子座M66的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/heic1006a-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-66/",
+      "alt": "獅子座M66的觀測影像",
+      "credit": "NASA, ESA and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration; Acknowledgment: Davide De Martin and Robert Gendler"
     },
     "related": [
       {
@@ -1706,10 +1709,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.9965&dec=14.42039&fov=0.29554&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=187.9965&dec=14.42039&fov=0.29554&format=jpg",
-      "alt": "后髮座M88的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/spiral/Hubble_M88_potm2605a.jpg?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-88/",
+      "alt": "后髮座M88的觀測影像",
+      "credit": "ESA/Hubble & NASA, D. Thilker"
     },
     "related": [
       {
@@ -1768,10 +1771,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.20746&dec=13.16294&fov=0.3116&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=189.20746&dec=13.16294&fov=0.3116&format=jpg",
-      "alt": "室女座M90的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2024/10/hubble-m90-potw2442a.jpg?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-90/",
+      "alt": "室女座M90的觀測影像",
+      "credit": "ESA/Hubble & NASA, D. Thilker, J. Lee and the PHANGS-HST Team"
     },
     "related": [
       {
@@ -1830,10 +1833,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=167.87904&dec=55.67411&fov=0.13598&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=167.87904&dec=55.67411&fov=0.13598&format=jpg",
-      "alt": "衝浪板星系的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2018/03/hubble-m108-1-flat-final-new.jpg?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-108/",
+      "alt": "衝浪板星系的觀測影像",
+      "credit": "NASA, ESA, and H. Bond (The Pennsylvania State University); Processing: Gladys Kober (NASA/Catholic University of America)"
     },
     "related": [
       {
@@ -1892,10 +1895,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=179.39992&dec=53.37453&fov=0.27572&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=179.39992&dec=53.37453&fov=0.27572&format=jpg",
-      "alt": "大熊座M109的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/06/hubble-m109-wfc3-2flat-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-109/",
+      "alt": "大熊座M109的觀測影像",
+      "credit": "NASA, ESA, and J. Walsh (Texas A&M University); Processing: Gladys Kober (NASA/Catholic University of America)"
     },
     "related": [
       {
@@ -2607,5 +2610,176 @@
         "url": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     ]
+  },
+  {
+    "id": "m110",
+    "name": "仙女座伴星系 M110",
+    "englishName": "Messier 110",
+    "designation": "M110",
+    "aliases": [
+      "NGC0205",
+      "NGC 205"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "矮橢圓星系"
+    },
+    "sky": [
+      10.092,
+      41.68531,
+      2700000
+    ],
+    "spanLy": 12739.1582,
+    "description": {
+      "science": "仙女座大星系旁有一座輪廓柔和的伴星系。它沒有醒目的旋臂，核心附近卻帶著暗色的塵埃斑塊。",
+      "mythology": "Messier 110 是星表的索引。用 NGC0205 也能找到這個天體。"
+    },
+    "details": [
+      "把方向轉向 M31，再比較另一個伴星系 M32。兩者看似都是光滑的橢圓，恆星聚集的程度卻有差異。",
+      "星表長軸約 16.22 角分，距離約 2,700,000 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 110",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-110/"
+      },
+      {
+        "title": "OpenNGC · NGC0205 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      }
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/m110.png?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-110/",
+      "credit": "NASA, ESA, STScI and D. Geisler (Universidad de Concepción)",
+      "alt": "仙女座伴星系 M110的觀測影像"
+    }
+  },
+  {
+    "id": "c65",
+    "name": "玉夫座星系",
+    "englishName": "Caldwell 65",
+    "designation": "C65",
+    "aliases": [
+      "NGC0253",
+      "NGC 253"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "sky": [
+      11.888,
+      -25.28822,
+      10000000
+    ],
+    "spanLy": 77928.9511,
+    "description": {
+      "science": "這座星系的盤面大幅傾斜。沿著長軸看，暗塵像一道道裂縫穿過密集的恆星。",
+      "mythology": "Caldwell 65 是星表的索引。用 NGC0253 也能找到這個天體。"
+    },
+    "details": [
+      "在恆星誕生活躍的中心，許多年輕恆星和超新星釋放能量，推動氣體往盤面外流。",
+      "星表長軸約 26.79 角分，距離約 10,000,000 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 65",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-65/"
+      },
+      {
+        "title": "OpenNGC · NGC0253 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      }
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c65-1-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-65/",
+      "credit": "NASA, ESA, J. Dalcanton and B. Williams (University of Washington), T.A. Rector/University of Alaska Anchorage, T. Abbott, and NOAO/AURA/NSF",
+      "alt": "玉夫座星系的觀測影像"
+    }
+  },
+  {
+    "id": "c5",
+    "name": "隱藏星系 IC 342",
+    "englishName": "Caldwell 5",
+    "designation": "C5",
+    "aliases": [
+      "IC0342",
+      "IC 342"
+    ],
+    "category": "galaxies",
+    "physical": {
+      "kind": "棒旋星系"
+    },
+    "sky": [
+      56.70208,
+      68.09636,
+      11000000
+    ],
+    "spanLy": 63259.4587,
+    "description": {
+      "science": "從地球望去，銀河系盤面裡的塵埃遮住了這座幾乎正面朝向我們的星系，讓它看起來比原本黯淡。",
+      "mythology": "Caldwell 5 是星表的索引。用 IC0342 也能找到這個天體。"
+    },
+    "details": [
+      "哈伯照片聚焦核心。金色星光和深色塵帶交錯，影像只涵蓋整座星系的一部分。",
+      "星表長軸約 19.77 角分，距離約 11,000,000 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 5",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-5/"
+      },
+      {
+        "title": "OpenNGC · IC0342 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "仙女座星系",
+        "url": "galaxies.html#m31"
+      }
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2022/11/hubble-c5-ic342-acs-3-final2-1.jpg?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-5/",
+      "credit": "NASA, ESA, and P. Kaaret (University of Iowa); Processing: Gladys Kober (NASA/Catholic University of America)",
+      "alt": "隱藏星系 IC 342的觀測影像"
+    }
   }
 ]

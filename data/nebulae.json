@@ -53,7 +53,8 @@
       "獵戶座腰帶下方的劍鞘裡藏著新生恆星。中心的四邊形星團照亮雲氣，強烈的紫外線也在侵蝕周圍年輕恆星的行星形成盤。",
       "以獵戶座大星雲約 1,500 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.436 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 24
   },
   {
     "id": "m16",
@@ -113,7 +114,8 @@
       "創生之柱只佔鷹星雲的一小角。密度較高的分子雲抵擋了部分輻射，柱頂後方的物質便留存下來。紅外線能穿透部分塵埃，找出包藏在裡面的年輕恆星。",
       "以鷹星雲約 7,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 2.04 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 70
   },
   {
     "id": "m1",
@@ -165,7 +167,8 @@
       "中心脈衝星快速自轉，向周圍送出高能粒子。粒子在磁場中偏轉時產生同步輻射，讓蟹狀星雲從電波到 X 光都能被看見。",
       "以蟹狀星雲約 6,500 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.89 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 11
   },
   {
     "id": "horsehead",
@@ -200,6 +203,11 @@
     ],
     "sources": [
       {
+        "title": "The Horsehead Nebula · eso0202a",
+        "publisher": "ESO",
+        "url": "https://www.eso.org/public/images/eso0202a/"
+      },
+      {
         "title": "The Horsehead Nebula",
         "publisher": "NASA",
         "url": "https://science.nasa.gov/image-article/apod-2025-december-10-the-horsehead-nebula/"
@@ -211,16 +219,18 @@
       1400.0
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=85.245&dec=-2.458&fov=0.65&format=jpg",
-      "alt": "馬頭星雲所在天區的數位巡天影像",
-      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=85.245&dec=-2.458&fov=0.65&format=jpg"
+      "src": "https://cdn.eso.org/images/screen/eso0202a.jpg",
+      "alt": "馬頭星雲的暗塵剪影與後方發光的 IC 434",
+      "credit": "ESO · VLT · eso0202a（CC BY 4.0）",
+      "catalogUrl": "https://www.eso.org/public/images/eso0202a/"
     },
     "details": [
+      "試著沿著亮背景找出向左伸出的馬鼻，再往下看馬頸。真正遮光的是近處的冷塵埃。模型以這張照片約 6.7 角分的視野換算寬度，前後厚度為推估。",
       "馬頭的剪影需要背後發光的氣體襯托。若換到另一個方向，同一團低溫塵埃可能就失去熟悉的輪廓。紅外影像則能讓部分背景星重新出現。",
       "以馬頭星雲約 1,400 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.407 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 2.73
   },
   {
     "id": "m57",
@@ -276,7 +286,8 @@
       "環中央仍然有稀薄的發光氣體。沿視線看過去，邊緣穿過的氣體比較多，因此顯得像一枚明亮的戒指。改從側面看，輪廓可能很不一樣。",
       "以環狀星雲約 2,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.582 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 1.3
   },
   {
     "id": "m8",
@@ -332,7 +343,8 @@
       "中央暗帶把明亮的發射區切成兩半，讓人聯想到潟湖。新生恆星附近的強烈輻射雕出細小邊緣，較冷的分子雲仍藏在可見光看不透的深處。",
       "以礁湖星雲約 5,200 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.51 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 100
   },
   {
     "id": "m20",
@@ -384,7 +396,8 @@
       "三裂的輪廓來自前景暗帶。紅色區域主要是受到激發的氫氣，附近的藍色則常來自塵埃散射。兩種發光過程在一個視野中就能比較。",
       "以三裂星雲約 5,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.45 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 40
   },
   {
     "id": "m17",
@@ -440,7 +453,8 @@
       "天鵝形的亮邊只是分子雲表面受到照射的一部分。沿著明暗交界往內看，塵埃會遮住不少新生恆星，紅外線照片因此能補足不同的細節。",
       "以天鵝星雲約 5,500 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 1.6 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 35
   },
   {
     "id": "m27",
@@ -492,7 +506,8 @@
       "啞鈴的亮瓣主要描出較稠密的氣體。把曝光延長，兩瓣之間和周圍會浮現更淡的外殼。中央恆星留下的熱核心仍然提供使氣體發光的能量。",
       "以啞鈴星雲約 1,200 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.349 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 2.5
   },
   {
     "id": "m76",
@@ -544,7 +559,8 @@
       "小啞鈴的腰部有一道較密集的環，兩側流出的物質形成翅膀。觀察角度讓環看來更像一條短棒，外形也因此和其他行星狀星雲不同。",
       "以小啞鈴星雲約 3,400 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.989 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "比較不同波段的影像時，先用周圍恆星確認方向，再找出亮邊和暗帶。氣體發光、塵埃散射與吸收都會改變輪廓，照片中的暗處有時反而是物質最密集的地方。"
-    ]
+    ],
+    "spanLy": 3.1
   },
   {
     "id": "cat",
@@ -583,10 +599,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=269.63912&dec=66.63319&fov=0.03075&format=jpg",
-      "alt": "貓眼星雲所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=269.63912&dec=66.63319&fov=0.03075&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c6-1-jpg.webp?w=800",
+      "alt": "貓眼星雲的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-6/",
+      "credit": "NASA, ESA, HEIC, and the Hubble Heritage Team (STScI/AURA); Acknowledgment: R. Corradi (Isaac Newton Group of Telescopes, Spain) and Z. Tsvetanov (NASA)"
     },
     "sky": [
       269.63912,
@@ -638,10 +654,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=161.28554&dec=-59.86669&fov=4.1&format=jpg",
-      "alt": "船底座星雲所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=161.28554&dec=-59.86669&fov=4.1&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c92-1-jpg.webp?w=800",
+      "alt": "船底座星雲的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-92/",
+      "credit": "NASA, ESA, N. Smith (University of California, Berkeley), and the Hubble Heritage Team (STScI/AURA); CTIO data: N. Smith (University of California, Berkeley) and NOAO/AURA/NSF"
     },
     "sky": [
       161.28554,
@@ -693,10 +709,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=337.41071&dec=-20.83733&fov=0.55794&format=jpg",
-      "alt": "螺旋星雲所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=337.41071&dec=-20.83733&fov=0.55794&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c63-1b.png?w=800",
+      "alt": "螺旋星雲的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-63/",
+      "credit": "NASA, NOAO, ESA, the Hubble Helix Nebula Team, M. Meixner (STScI), and T.A. Rector (NRAO)"
     },
     "sky": [
       337.41071,
@@ -803,10 +819,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=84.6765&dec=-69.10089&fov=0.54667&format=jpg",
-      "alt": "蜘蛛星雲所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=84.6765&dec=-69.10089&fov=0.54667&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/emission/Hubble_LMC_TarantulaNebula_potw2506a.jpg?w=800",
+      "alt": "蜘蛛星雲的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-103/",
+      "credit": "ESA/Hubble & NASA, C. Murray"
     },
     "sky": [
       84.6765,
@@ -858,10 +874,10 @@
       }
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=258.43596&dec=-37.10314&fov=0.1025&format=jpg",
-      "alt": "蝴蝶星雲所在天區巡天影像",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=258.43596&dec=-37.10314&fov=0.1025&format=jpg",
-      "credit": "DSS2 彩色巡天（STScI／CDS），無法載入時改用示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c69-1-jpg.webp?w=800",
+      "alt": "蝴蝶星雲的觀測影像",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-69/",
+      "credit": "NASA, ESA, and the Hubble SM4 ERO Team"
     },
     "sky": [
       258.43596,
@@ -905,10 +921,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=3.25429&dec=72.52194&fov=0.02733&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=3.25429&dec=72.52194&fov=0.02733&format=jpg",
-      "alt": "蝴蝶結星雲的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c2_ngc40_final3-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-2/",
+      "alt": "蝴蝶結星雲的觀測影像",
+      "credit": "NASA, ESA, and H. Bond (Pennsylvania State University); Processing: Gladys Kober (NASA/Catholic University of America)"
     },
     "related": [
       {
@@ -967,10 +983,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=315.39842&dec=68.16956&fov=0.34167&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=315.39842&dec=68.16956&fov=0.34167&format=jpg",
-      "alt": "鳶尾花星雲的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c4-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-4/",
+      "alt": "鳶尾花星雲的觀測影像",
+      "credit": "NASA & ESA"
     },
     "related": [
       {
@@ -1029,10 +1045,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=350.19&dec=61.21236&fov=0.5125&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=350.19&dec=61.21236&fov=0.5125&format=jpg",
-      "alt": "泡泡星雲的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c11-1-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-11/",
+      "alt": "泡泡星雲的觀測影像",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)"
     },
     "related": [
       {
@@ -1091,10 +1107,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=296.20046&dec=50.52503&fov=0.01435&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=296.20046&dec=50.52503&fov=0.01435&format=jpg",
-      "alt": "閃爍星雲的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c15-1-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-15/",
+      "alt": "閃爍星雲的觀測影像",
+      "credit": "NASA, ESA, B. Balick and J. Alexander (University of Washington), A. Hajian (U.S. Naval Observatory), Y. Terzian (Cornell University), M. Perinotto (University of Florence), and P. Patriarchi (Arcetri Observatory)"
     },
     "related": [
       {
@@ -1153,10 +1169,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=351.47458&dec=42.53494&fov=0.00957&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=351.47458&dec=42.53494&fov=0.00957&format=jpg",
-      "alt": "藍雪球星雲的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c22-1-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-22/",
+      "alt": "藍雪球星雲的觀測影像",
+      "credit": "NASA, ESA, and A. Hajian (University of Waterloo)"
     },
     "related": [
       {
@@ -1215,10 +1231,10 @@
       "地圖採用星表的中心方向和上述概略距離。選取目標後旋轉視角，能比較它和鄰近天體的前後關係。星點與雲氣的分布是形貌示意，實際邊緣請對照巡天影像。"
     ],
     "image": {
-      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=314.07946&dec=31.74275&fov=2.05&format=jpg",
-      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=314.07946&dec=31.74275&fov=2.05&format=jpg",
-      "alt": "東面紗星雲的巡天影像",
-      "credit": "DSS2／STScI · CDS HiPS2FITS，離線時為示意圖"
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c33-1-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-33/",
+      "alt": "東面紗星雲的觀測影像",
+      "credit": "NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration; Acknowledgment: J. Hester (Arizona State University)"
     },
     "related": [
       {
@@ -1247,5 +1263,119 @@
         "url": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     ]
+  },
+  {
+    "id": "m78",
+    "name": "獵戶座反射星雲 M78",
+    "englishName": "Messier 78",
+    "designation": "M78",
+    "aliases": [
+      "NGC2068",
+      "NGC 2068"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "反射星雲"
+    },
+    "sky": [
+      86.69092,
+      0.07931,
+      1600
+    ],
+    "spanLy": 2.0944,
+    "description": {
+      "science": "灰藍色的光從暗塵後方透出。附近的年輕恆星照亮塵埃，星光散射後便形成我們看到的亮區。",
+      "mythology": "Messier 78 是星表的索引。用 NGC2068 也能找到這個天體。"
+    },
+    "details": [
+      "比較 M78 和馬頭星雲，同樣是塵埃，放在光源旁邊能反射星光，擋在光源前面則投下暗影。",
+      "星表長軸約 4.5 角分，距離約 1,600 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 78",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-78/"
+      },
+      {
+        "title": "OpenNGC · NGC2068 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "馬頭星雲",
+        "url": "nebulae.html#horsehead"
+      }
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/m78_0-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-78/",
+      "credit": "NASA, ESA, J. Muzerolle (Space Telescope Science Institute) and S. Megeath (University of Toledo)",
+      "alt": "獵戶座反射星雲 M78的觀測影像"
+    }
+  },
+  {
+    "id": "c39",
+    "name": "雙子座星雲 NGC 2392",
+    "englishName": "Caldwell 39",
+    "designation": "C39",
+    "aliases": [
+      "NGC2392",
+      "NGC 2392"
+    ],
+    "category": "nebulae",
+    "physical": {
+      "kind": "行星狀星雲"
+    },
+    "sky": [
+      112.29483,
+      20.91183,
+      5000
+    ],
+    "spanLy": 1.2508,
+    "description": {
+      "science": "中心恆星周圍有兩層形狀不同的氣體殼，外圍還能看見一圈朝外伸展的細絲。",
+      "mythology": "Caldwell 39 是星表的索引。用 NGC2392 也能找到這個天體。"
+    },
+    "details": [
+      "看起來像兩個同心圓的亮邊，是不同時期向外膨脹的氣體沿著視線重疊的結果。",
+      "星表長軸約 0.86 角分，距離約 5,000 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 39",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-39/"
+      },
+      {
+        "title": "OpenNGC · NGC2392 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "馬頭星雲",
+        "url": "nebulae.html#horsehead"
+      }
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/c39-1-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-39/",
+      "credit": "NASA, Andrew Fruchter, and the ERO Team [Sylvia Baggett (STScI), Richard Hook (ST-ECF), Zoltan Levay (STScI)]",
+      "alt": "雙子座星雲 NGC 2392的觀測影像"
+    }
   }
 ]

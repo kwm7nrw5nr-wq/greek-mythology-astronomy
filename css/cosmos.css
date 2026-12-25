@@ -148,3 +148,20 @@ body[data-mode=sky] #selection{bottom:max(68px,env(safe-area-inset-bottom))}
 #sunArrow{display:inline-block;line-height:1;font-size:16px}
 #context{flex-wrap:wrap;max-width:calc(100vw - 76px)}
 @media(max-height:570px){#context{max-width:55vw;justify-content:end}}
+
+#inspect{display:flex;gap:8px;margin:5px 0 1px}
+body[data-mode=sky] #inspect{display:none}
+#inspect button{font-size:13px;color:#cceaff;border:1px solid #83caff4d;border-radius:24px;padding:5px 13px;background:#1831557a}
+#inspect button:hover,#peers button:hover{background:#264570}
+#photos{width:min(720px,94vw)}
+#photo{width:100%;display:block;max-height:51dvh;object-fit:contain;background:#040711;border-radius:12px}
+#credit{font-size:12px;color:var(--dim);overflow-wrap:anywhere}
+#peers button{width:100%;gap:10px;justify-content:space-between;text-align:left;padding:12px 4px;border-top:1px solid var(--line)}
+#peers small{color:var(--gold)}
+#neighbours h2,#photos h2{font-size:18px}
+#context #observation,#context #triple{color:#ffdc91;border-color:#ffce6970}
+
+#peers>div{display:flex;align-items:center;border-top:1px solid var(--line);gap:8px}
+#peers button{border-top:none;min-width:0;font-size:14px}
+#peers button+button{flex:0 0 54px;justify-content:center;border:1px solid #83caff4d;border-radius:24px;font-size:13px;padding:6px 0;color:#cceaff}
+#peers small{white-space:nowrap}

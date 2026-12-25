@@ -238,6 +238,11 @@
       "南門二 A的光譜型是 G2V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把南門二 A移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 4.37 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 1.493 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
+    ],
+    "aliases": [
+      "南門座A",
+      "半人馬座αA",
+      "南門二A"
     ]
   },
   {
@@ -313,6 +318,11 @@
       "南門二 B的光譜型是 K1V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把南門二 B移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 4.37 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 1.493 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
+    ],
+    "aliases": [
+      "南門座B",
+      "半人馬座αB",
+      "南門二B"
     ]
   },
   {
@@ -392,6 +402,10 @@
     },
     "related": [
       {
+        "label": "天狼星 B（伴星）",
+        "url": "stars.html#sirius-b"
+      },
+      {
         "label": "南河三",
         "url": "stars.html#procyon"
       },
@@ -438,6 +452,10 @@
       "天狼星的光譜型是 A1V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把天狼星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 8.6 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.7585 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
+    ],
+    "aliases": [
+      "天狼星 A",
+      "Sirius A"
     ]
   },
   {
@@ -970,6 +988,10 @@
     },
     "related": [
       {
+        "label": "南河三 B（伴星）",
+        "url": "stars.html#procyon-b"
+      },
+      {
         "label": "天狼星",
         "url": "stars.html#sirius"
       },
@@ -1016,6 +1038,10 @@
       "南河三的光譜型是 F5IV-V。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把南河三移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 11.4 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.5722 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
+    ],
+    "aliases": [
+      "南河三 A",
+      "Procyon A"
     ]
   },
   {
@@ -1321,6 +1347,105 @@
       "老人星的光譜型是 F0Ib。依 O、B、A、F、G、K、M 排列時，左端溫度較高，右端較低。同一個字母內再依數字細分。這套分類的依據是光譜裡一條條暗線的強弱，能分辨肉眼不容易看出的溫度差異。",
       "若把老人星移到目前距離的兩倍，發出的總光量不變，但同一束光會鋪在四倍大的面積上，地球收到的亮度只剩四分之一。因此要比較它和太陽本身誰更亮，需要把兩者換算到相同距離。",
       "以約 310 光年的距離估算，從地球軌道兩端各看一次，若觀測方向適合，背景星參照下的最大視差位移約 0.02104 角秒。數值越小，距離越難精確測量，還得扣除恆星本身在天空中的移動。"
+    ]
+  },
+  {
+    "id": "sirius-b",
+    "name": "天狼星 B",
+    "englishName": "Sirius B",
+    "designation": "Sirius B",
+    "category": "star",
+    "spectralType": "DA",
+    "physical": {
+      "kind": "白矮星",
+      "parentBody": null,
+      "diameterKm": 11268,
+      "orbitalPeriodDays": 18310,
+      "periodLabel": "雙星互繞週期",
+      "periodText": "約 50.13 地球年"
+    },
+    "description": {
+      "science": "這顆白矮星曾經是一顆恆星的核心。它的大氣以氫為主，體積接近地球，從地球看很容易被明亮的主星掩蓋。",
+      "mythology": "名稱的 B 用來區分同一恆星系統中的成員。"
+    },
+    "details": [
+      "按「雙星同框」後，兩個菱形標出這對恆星。地圖採約 20 天文單位的代表間距，方向與相位為示意。巡天照片只顯示所在天區，不一定能分辨伴星。"
+    ],
+    "sky": [
+      101.287,
+      -16.716,
+      8.6
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=101.287&dec=-16.716&fov=1.6&format=jpg",
+      "alt": "天狼星雙星所在天區，未分辨白矮星",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=101.287&dec=-16.716&fov=1.6&format=jpg"
+    },
+    "related": [
+      {
+        "label": "天狼星 A",
+        "url": "stars.html#sirius"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sirius B · 雙星軌道與質量",
+        "publisher": "Bond et al.",
+        "url": "https://arxiv.org/abs/1703.10625"
+      }
+    ]
+  },
+  {
+    "id": "procyon-b",
+    "name": "南河三 B",
+    "englishName": "Procyon B",
+    "designation": "Procyon B",
+    "category": "star",
+    "spectralType": "DQ",
+    "physical": {
+      "kind": "白矮星",
+      "parentBody": null,
+      "diameterKm": 17170,
+      "orbitalPeriodDays": 14917,
+      "periodLabel": "雙星互繞週期",
+      "periodText": "約 40.84 地球年"
+    },
+    "description": {
+      "science": "這顆白矮星曾經是一顆恆星的核心。它的大氣以氦為主，體積接近地球，從地球看很容易被明亮的主星掩蓋。",
+      "mythology": "名稱的 B 用來區分同一恆星系統中的成員。"
+    },
+    "details": [
+      "按「雙星同框」後，兩個菱形標出這對恆星。地圖採約 15 天文單位的代表間距，方向與相位為示意。巡天照片只顯示所在天區，不一定能分辨伴星。"
+    ],
+    "sky": [
+      114.825,
+      5.225,
+      11.4
+    ],
+    "image": {
+      "src": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=114.825&dec=5.225&fov=1.5&format=jpg",
+      "alt": "南河三雙星所在天區，未分辨白矮星",
+      "credit": "DSS2 彩色巡天合成（STScI／CDS HiPS2FITS），無法載入時顯示本站示意圖",
+      "catalogUrl": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FDSS2%2Fcolor&width=640&height=400&projection=TAN&coordsys=icrs&ra=114.825&dec=5.225&fov=1.5&format=jpg"
+    },
+    "related": [
+      {
+        "label": "南河三 A",
+        "url": "stars.html#procyon"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Procyon B · 雙星軌道與質量",
+        "publisher": "Bond et al.",
+        "url": "https://iopscience.iop.org/article/10.1088/0004-637X/813/2/106"
+      },
+      {
+        "title": "Procyon B · 白矮星半徑",
+        "publisher": "Provencal et al.",
+        "url": "https://doi.org/10.1086/338769"
+      }
     ]
   }
 ]

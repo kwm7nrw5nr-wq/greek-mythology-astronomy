@@ -19,11 +19,46 @@ function createSurfaces(refresh){
    remember(name,{w:c.width,h:c.height,p:b.getImageData(0,0,c.width,c.height).data});refresh()
   };img.src='media/'+name+'.webp'
  }
+ // Decode only the active map. Metadata borders fall outside the UV domain.
+ const failed=new Set();
+ function mapped(id){
+  const key='map/'+id;
+  if(typeof atlasIndex==='undefined'||!atlasIndex[key]||loading.has(key)||failed.has(key))return;
+  loading.add(key);
+  atlasPhoto(key).then(img=>{
+   const c=document.createElement('canvas'),w=c.width=img.width,h=c.height=w/2;
+   const g=c.getContext('2d'),[l,t,r,b]=({dione:[.05,.072,.973,.883],iapetus:[.042,.067,.964,.898],enceladus:[.024,.044,.98,.94]})[id]||[0,0,1,1];
+   g.drawImage(img,l*img.width,t*img.height,(r-l)*img.width,(b-t)*img.height,0,0,w,h);
+   const pixels=g.getImageData(0,0,w,h).data;
+   // Io's global mosaic is a simple cylindrical equal-area projection.
+   if(id==='io'){
+    const src=pixels.slice();
+    for(let j=0;j<h;j++){
+     const y=floor((.5-.5*cos(PI*(j+.5)/h))*h)*w*4;
+     pixels.set(src.subarray(y,y+w*4),j*w*4)
+    }
+   }
+   const base=maps.get(id);
+   if(base&&['triton','pluto','charon'].includes(id)){
+    for(let j=0;j<h;j++)for(let i=0;i<w;i++){
+     const a=4*(j*w+i),b=4*(floor(j*base.h/h)*base.w+floor(i*base.w/w));
+     const cover=sat((max(pixels[a],pixels[a+1],pixels[a+2])-12)/43);
+     for(let z=0;z<3;z++){
+      const tint=id==='pluto'?[1.08,.95,.84][z]:1;
+      pixels[a+z]=pixels[a+z]*cover*tint+base.p[b+z]*(1-cover)
+     }
+    }
+   }
+   remember(key,{w,h,p:pixels});refresh()
+  }).catch(()=>failed.add(key)).finally(()=>loading.delete(key))
+ }
  function material(o,preview){
   const id=o.id;
   const isStar=o.key==='stars';
   if(id==='earth'){load('day');load('night')}
   if(id==='moon')load('moon');
+  if(maps.has('map/'+id))return maps.get('map/'+id);
+  if(!preview)mapped(id);
   const key=preview?id+'-preview':id;
   if(maps.has(id))return maps.get(id);
   if(maps.has(key))return maps.get(key);
@@ -32,7 +67,10 @@ function createSurfaces(refresh){
   const b=c.getContext('2d'),buf=b.createImageData(w,h),p=buf.data;
   let seed=Array.from(id).reduce((s,k)=>(s*31+k.charCodeAt(0))>>>0,7);
   const random=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296);
-  const base=parseInt(o.color.slice(1),16),R=base>>16,G=base>>8&255,B=base&255;
+  const tone=({iapetus:'#ac9d87',callisto:'#756b62',ganymede:'#b4a084',titania:'#b8aaa4',oberon:'#918079',ariel:'#c5c2bd',umbriel:'#696967',
+   amalthea:'#a45a3a',thebe:'#925e47',vesta:'#a3988d',bennu:'#656468',eros:'#ad9c89',lutetia:'#938f88',ida:'#88807b',mathilde:'#6d625d',hygiea:'#767578',juno:'#a08876',gaspra:'#aa9181',pallas:'#928e85',psyche:'#a89784',arrokoth:'#b5674a',chiron:'#b6a393',varuna:'#ad7155',chariklo:'#79716b',
+   gonggong:'#ae7564',quaoar:'#bc8666',orcus:'#beb9ad',mani:'#b6aea9',salacia:'#998e83',kerberos:'#9e9486',nix:'#bdaca4','sat-hydra':'#d8d8cf'})[id]||o.color;
+  const base=parseInt(tone.slice(1),16),R=base>>16,G=base>>8&255,B=base&255;
   const giant=['jupiter','saturn','neptune','uranus','venus','titan'].includes(id);
   for(let j=0;j<h;j++)for(let i=0;i<w;i++){
    const x=tau*i/w,y=PI*(j/h-.5),k=(j*w+i)*4;
@@ -40,11 +78,14 @@ function createSurfaces(refresh){
    const f=latitude*(sin(9*x+sin(19*y)+2*sin(6*x+11*y))*.35+sin(6*y+4*cos(x*3))*.42+sin(27*x+9*sin(y*8))*.13)+(random()-.5)*.21;
    let v=.94+f*.27,r=R,a=G,l=B;
    if(isStar){
-    const giant=o.spectralType.includes('I'),cells=giant?5:34;
+    const giant=/I/.test(o.spectralType),cells=giant?6:o.spectralType.startsWith('D')?68:37;
     const u=latitude*cos(x)*cells,beltY=latitude*sin(x)*cells,z=sin(y)*cells;
     const filaments=sin(u+1.5*sin(3*beltY+z))+cos(z+beltY+.85*sin(2*u-beltY));
     v=1.05+f*(giant?.21:.1)+filaments*.061+(random()-.5)*.19;
-    if(o.spectralType[0]==='M'){a+=23;l+=8}
+    const grain=sin(3*u+2*cos(beltY*2))+cos(4*z+sin(beltY*2));
+    v+=.037*grain;
+    if(o.spectralType[0]==='M'){a+=10;l+=4;v-=.34*sat((filaments+f-1.35)*1.9)}
+    if(o.spectralType[0]==='D')v=.95+.09*(v-1)
    }else if(giant){
     const z=y+.011*sin(8*x+y*20)+.009*f,band=.58*sin(26*z)+.32*cos(56*z)+.24*sin(111*z+f)+.12*sin(232*z+f);
     v=1+band*(id==='jupiter'?.14:id==='saturn'?.09:.043)+.048*f;
@@ -100,6 +141,18 @@ function createSurfaces(refresh){
     b.beginPath();b.moveTo(x,y);b.quadraticCurveTo(x+random()*137-65,y+random()*112-56,x+random()*195-93,y+random()*182-91);b.stroke()
    }
   }
+  if(id==='callisto'||id==='ganymede'||id==='miranda'||id==='titania'){
+   for(let i=0;i<145;i++){
+    const x=random()*w,y=random()*h,r=1+random()**5*7;
+    oval(x,y,r,r*.92,'#fef3da57');oval(x,y,r*.4,r*.41,'#fff1dc87')
+   }
+   if(id==='callisto')for(let n=1;n<=9;n++){
+    b.strokeStyle='#dfcbb659';b.lineWidth=1.3;b.beginPath();b.ellipse(384,185,8*n,6*n,0,0,tau);b.stroke()
+   }
+  }
+  if(id==='miranda')for(let n=0;n<14;n++){
+   b.strokeStyle=n%2?'#d6d6db':'#5a5656';b.beginPath();b.moveTo(292+n*4,263);b.lineTo(385+n*2,177);b.lineTo(462,241-n*3);b.stroke()
+  }
   if(id==='io')for(let i=0;i<110;i++)oval(random()*w,random()*h,random()*6+1,random()*5+1,i%3?'#772a1cb0':'#301513');
   if(id==='pluto'){
    b.fillStyle='#eeddc8';b.beginPath();b.moveTo(390,263);b.bezierCurveTo(255,168,374,139,390,192);b.bezierCurveTo(439,133,523,180,390,263);b.fill()
@@ -118,6 +171,9 @@ function createSurfaces(refresh){
  // Body-fixed meshes. The scale of each axis is relative to the display radius.
  // Arrokoth uses two unequal lobes. Other irregular surfaces are illustrative.
  const profiles={
+  juno:[1.27,.97,.80,.062],hygiea:[1.02,1,.98,.012],psyche:[1.26,1.04,.80,.065],lutetia:[1.30,1,.77,.087],
+  kalliope:[1.25,1.02,.81,.06],euphrosyne:[1.05,.98,.97,.028],europa:[1.19,1,.82,.042],sylvia:[1.39,.92,.79,.058],
+  icarus:[1.09,.99,.94,.048],chiron:[1.14,.96,.92,.042],
   metis:[1.36,.95,.73,.095],adrastea:[1.25,1,.79,.083],
   vega:[1,1,2.418/2.726,0],altair:[1,1,1.565/2.008,0],
   pan:[1.03,.94,.75,.043],atlas:[1.04,1,.63,.025],
@@ -150,6 +206,8 @@ function createSurfaces(refresh){
      const width=id==='pan'?.15:.27;
      f+=(id==='pan'?.24:.32)*Math.exp(-abs(w)/width)
     }
+    if(id==='vesta')f+=.055*Math.exp(-26*(w+.8)**2)-.09*Math.exp(-25*(w+1)**2);
+    if(id==='lutetia'||id==='psyche')f-=.1*Math.exp(-14*((u-.54)**2+(v-.82)**2+w*w));
     if(id==='bennu')f+=.082*Math.exp(-abs(w)*9);
     if(id==='phobos'||id==='mathilde')f-=.14*Math.exp(-18*((u-.89)**2+(v+.42)**2+w*w));
     if(id==='eros'||id==='ida')f-=.21*Math.exp(-14*u*u);

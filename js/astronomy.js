@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const grid=document.getElementById("astro-grid"),status=document.getElementById("astro-status");if(!grid||!status)return;
-const catalog=document.currentScript?.dataset.catalog||"satellites";const url="data/"+catalog+".json?v=scale6";
+const catalog=document.currentScript?.dataset.catalog||"satellites";const url="data/"+catalog+".json?v=atlas7";
 const search=document.getElementById("astro-search"),parent=document.getElementById("astro-parent"),sort=document.getElementById("astro-sort");
 const labels={sun:"太陽",earth:"地球",mars:"火星",jupiter:"木星",saturn:"土星",uranus:"天王星",neptune:"海王星",pluto:"冥王星",haumea:"妊神星",makemake:"鳥神星",eris:"鬩神星"};
 let items=[],openId=null;const collator=new Intl.Collator("zh-Hant",{numeric:true,sensitivity:"base"});
@@ -110,7 +110,13 @@ function moonDiagram(x){
  ctx.font='22px system-ui';ctx.fillStyle='#f6d497';ctx.fillText('形貌示意',266,352);
  drawings.set(x.id,card);return card
 }
-function makeImage(x){if(x.modelColor&&typeof createSurfaces==='function')return moonDiagram(x);if(x.category==="structures"||x.category==="small-bodies"||x.id==="milky-way")return diagram(x);if(!x.image?.src)return el("div","astro-image-placeholder","尚無可確認的清晰實拍影像");const img=el("img");img.alt=x.image.alt||x.name;img.loading="lazy";img.addEventListener("error",()=>{if(x.image.fallbackSrc&&!img.dataset.fallback){img.dataset.fallback="1";img.src=x.image.fallbackSrc;img.alt=x.name+"替代影像"}else if(x.sky)img.replaceWith(diagram(x));else img.replaceWith(el("div","astro-image-placeholder","官方影像暫時無法載入 · 請查看來源連結"))});img.src=x.image.src;return img}
+function makeImage(x){if(!x.image?.src&&x.modelColor&&typeof createSurfaces==='function')return moonDiagram(x);if(x.category==="structures"||x.category==="small-bodies"&&!x.image?.src)return diagram(x);if(!x.image?.src)return el("div","astro-image-placeholder","尚無可確認的清晰實拍影像");const img=el("img");img.alt=x.image.alt||x.name;img.loading="lazy";img.addEventListener("error",async()=>{
+ const key=catalog==='satellites'&&['europa','hydra'].includes(x.id)?'sat-'+x.id:x.id;
+ if(typeof atlasIndex!=='undefined'&&atlasIndex[key]&&!img.dataset.packed){
+  img.dataset.packed='1';
+  try{const backup=await atlasPhoto(key);backup.alt=img.alt;img.replaceWith(backup);return}catch{}
+ }
+ if(x.image.fallbackSrc&&!img.dataset.fallback){img.dataset.fallback="1";img.src=x.image.fallbackSrc;img.alt=x.name+"替代影像"}else if(x.sky)img.replaceWith(diagram(x));else img.replaceWith(el("div","astro-image-placeholder","官方影像暫時無法載入 · 請查看來源連結"))});img.src=x.image.src;return img}
 function render(){const list=filtered();if(openId&&!list.some(x=>x.id===openId))openId=null;grid.replaceChildren();status.textContent="共顯示 "+list.length+" / "+items.length+" 個天體";if(!list.length){grid.append(el("p","astro-empty","找不到符合條件的天體。"));return}
 const columns=matchMedia("(max-width:550px)").matches?1:matchMedia("(max-width:850px)").matches?2:3;
 list.forEach((x,i)=>{const btn=el("button","astro-card");btn.type="button";btn.setAttribute("aria-expanded",String(openId===x.id));btn.setAttribute("aria-controls",x.id);const info=el("span","astro-card-info");info.append(el("span","astro-card-name",x.name),el("span","astro-card-sub",x.englishName+(x.designation&&x.designation!==x.englishName?" · "+x.designation:"")),el("span","astro-card-summary",(x.spectralType?"光譜型 "+x.spectralType+" · ":"")+x.description.science));btn.append(makeImage(x),info);btn.addEventListener("click",()=>{openId=openId===x.id?null:x.id;history.replaceState(null,"",openId?"#"+encodeURIComponent(openId):location.pathname+location.search);render();if(openId)document.getElementById(openId)?.scrollIntoView({block:"nearest"})});grid.append(btn);if(openId&&((i+1)%columns===0||i===list.length-1)&&list.slice(Math.floor(i/columns)*columns,i+1).some(z=>z.id===openId))grid.append(detail(list.find(z=>z.id===openId)))})}

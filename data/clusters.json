@@ -52,7 +52,8 @@
       "昴星團的藍霧來自星光照在塵埃上。較短波長的光容易被散射，讓靠近亮星的雲氣帶上藍色。把照片放大，可以分辨塵埃絲和恆星本身的光暈。",
       "以昴星團約 445 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.129 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
-    ]
+    ],
+    "spanLy": 16
   },
   {
     "id": "hyades",
@@ -103,7 +104,8 @@
       "畢宿五看起來正好落在牛臉上，卻比真正的星團成員近得多。把地圖轉個方向，原先連成一筆的 V 字就會分開。",
       "以畢星團約 153 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.0445 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
-    ]
+    ],
+    "spanLy": 22
   },
   {
     "id": "m13",
@@ -162,7 +164,8 @@
       "中心星點密集得難以逐顆分辨。從外圍往裡看，原先分立的恆星逐漸匯成一團光，解析度越好的望遠鏡就能把這條界線推得越靠近中心。",
       "以武仙座大星團約 25,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 7.27 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
-    ]
+    ],
+    "spanLy": 145
   },
   {
     "id": "m44",
@@ -216,7 +219,8 @@
       "蜂巢星團散布的範圍很大。用低倍率望遠鏡觀察時，周圍的暗天空提供對比，反而比只放大其中一小撮星點更容易看清蜂巢的輪廓。",
       "以蜂巢星團約 600 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 0.175 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
-    ]
+    ],
+    "spanLy": 16
   },
   {
     "id": "m22",
@@ -271,7 +275,8 @@
       "它位在人馬座的密集星野裡。若要分辨背景銀河和星團本身，天文學家能利用恆星在天空中的共同運動，把方向不同的前景與背景成員篩掉。",
       "以人馬座球狀星團約 10,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 2.91 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
-    ]
+    ],
+    "spanLy": 97
   },
   {
     "id": "m5",
@@ -326,7 +331,8 @@
       "部分成員會規律脈動。對著同一片星野反覆拍攝，量出每顆星的光變週期，就能將變星當成估計距離的工具，並與其他球狀星團比較。",
       "以巨蛇座球狀星團約 25,000 光年的距離換算，天空中相隔一角分的兩點，如果和我們等距，彼此就相隔約 7.27 光年。角分是角度單位，一度可以分成六十角分。這也解釋了為什麼同樣大小的照片可以容納尺度截然不同的景物。",
       "星團裡的恆星距離相近，適合比較亮度與顏色。質量大的成員消耗燃料較快，會先離開主序帶。找到主序帶開始轉折的位置，就能估計這一群恆星誕生至今過了多久。"
-    ]
+    ],
+    "spanLy": 160
   },
   {
     "id": "m2",
@@ -2228,5 +2234,176 @@
         "url": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     ]
+  },
+  {
+    "id": "m10",
+    "name": "蛇夫座球狀星團 M10",
+    "englishName": "Messier 10",
+    "designation": "M10",
+    "aliases": [
+      "NGC6254",
+      "NGC 6254"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      254.28746,
+      -4.09933,
+      15000
+    ],
+    "spanLy": 40.5789,
+    "description": {
+      "science": "中心的恆星擠得密不透光，往外便逐漸疏開。星團裡的恆星靠彼此的引力聚集。",
+      "mythology": "Messier 10 是星表的索引。用 NGC6254 也能找到這個天體。"
+    },
+    "details": [
+      "看看亮星之間較暗的星點。這些恆星的亮度和顏色有差異，反映出質量與演化階段的不同。",
+      "星表長軸約 9.3 角分，距離約 15,000 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Messier 10",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-10/"
+      },
+      {
+        "title": "OpenNGC · NGC6254 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座大星團",
+        "url": "clusters.html#m13"
+      }
+    ],
+    "image": {
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M10_WFC3UVIS_flat_FINAL_2026.jpg?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-10/",
+      "credit": "NASA, ESA, G. Piotto (Universita degli Studi di Padova); Image Processing: Gladys Kober (NASA/Catholic University of America)",
+      "alt": "蛇夫座球狀星團 M10的觀測影像"
+    }
+  },
+  {
+    "id": "c106",
+    "name": "杜鵑座 47",
+    "englishName": "Caldwell 106",
+    "designation": "C106",
+    "aliases": [
+      "NGC0104",
+      "NGC 104"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "球狀星團"
+    },
+    "sky": [
+      6.02233,
+      -72.08144,
+      16700
+    ],
+    "spanLy": 154.4791,
+    "description": {
+      "science": "肉眼看起來像一顆模糊恆星的杜鵑座 47，放大後可以看見大量恆星圍繞著密集的核心。",
+      "mythology": "Caldwell 106 是星表的索引。用 NGC0104 也能找到這個天體。"
+    },
+    "details": [
+      "它在天空中靠近小麥哲倫雲，實際上離我們近得多。沿視線排列的天體不一定彼此相鄰。",
+      "星表長軸約 31.8 角分，距離約 16,700 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 106",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-106/"
+      },
+      {
+        "title": "OpenNGC · NGC0104 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座大星團",
+        "url": "clusters.html#m13"
+      }
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2019/12/hubble-caldwell106-47tuc-heic1510a-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-106/",
+      "credit": "NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration Acknowledgment: J. Mack (STScI) and G. Piotto (University of Padova, Italy)",
+      "alt": "杜鵑座 47的觀測影像"
+    }
+  },
+  {
+    "id": "c14",
+    "name": "英仙座雙星團西團",
+    "englishName": "Caldwell 14",
+    "designation": "C14",
+    "aliases": [
+      "NGC0869",
+      "NGC 869"
+    ],
+    "category": "clusters",
+    "physical": {
+      "kind": "疏散星團"
+    },
+    "sky": [
+      34.744,
+      57.11725,
+      7500
+    ],
+    "spanLy": 31.4159,
+    "description": {
+      "science": "英仙座雙星團中的西團又稱 NGC 869。年輕的藍白色恆星散布其中，比起球狀星團，外圍較難畫出明確邊界。",
+      "mythology": "Caldwell 14 是星表的索引。用 NGC0869 也能找到這個天體。"
+    },
+    "details": [
+      "考德威爾星表把 NGC 869 和 NGC 884 合列為 C14。此處只標示西團的位置，照片呈現其中一片星野。",
+      "星表長軸約 14.4 角分，距離約 7,500 光年。亮度與顏色取自觀測影像，照片可能只拍到局部。沿視線的深度由模型估算。"
+    ],
+    "sources": [
+      {
+        "title": "Hubble · Caldwell 14",
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-14/"
+      },
+      {
+        "title": "OpenNGC · NGC0869 座標與長軸（換算單位）",
+        "publisher": "Mattia Verga",
+        "url": "https://github.com/mattiaverga/OpenNGC"
+      },
+      {
+        "title": "座標表授權 CC BY-SA 4.0",
+        "publisher": "Creative Commons",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "related": [
+      {
+        "label": "武仙座大星團",
+        "url": "clusters.html#m13"
+      }
+    ],
+    "image": {
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/04/ngc869_wfpc2_crop_final_blue-jpg.webp?w=800",
+      "catalogUrl": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-14/",
+      "credit": "NASA, ESA, and S. Casertano (Space Telescope Science Institute); Processing: Gladys Kober (NASA/Catholic University of America)",
+      "alt": "英仙座雙星團西團的觀測影像"
+    }
   }
 ]

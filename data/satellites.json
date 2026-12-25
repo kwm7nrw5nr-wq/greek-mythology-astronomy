@@ -1663,9 +1663,9 @@
       "mythology": "名稱取自希臘神話中能變換形態的海神普羅透斯。依國際天文聯合會行星命名資料，他是大洋泰坦俄刻阿諾斯與忒堤斯之子。"
     },
     "image": {
-      "src": "https://photojournal.jpl.nasa.gov/jpeg/PIA00055.jpg",
-      "alt": "NASA 航海家二號拍攝的海衛八普羅透斯（Proteus）實際影像",
-      "credit": "NASA/JPL · Voyager 2",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia00/pia00055/PIA00055.jpg",
+      "alt": "普羅透斯的觀測影像",
+      "credit": "NASA／JPL",
       "imageId": "PIA00055",
       "catalogUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA00055",
       "sourceUrl": "https://science.nasa.gov/neptune/moons/proteus/"
@@ -2274,7 +2274,10 @@
     "orbitalTilt": 0.4,
     "modelColor": "#ba664d",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/PIA02531_modest.jpg",
+      "catalogUrl": "https://science.nasa.gov/jupiter/jupiter-moons/amalthea/",
+      "alt": "伽利略號拍攝的三顆木星內衛星，從左到右為木衛十四、木衛五與木衛十六"
     },
     "related": [
       {
@@ -2339,7 +2342,10 @@
     "orbitalTilt": 1.1,
     "modelColor": "#957467",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/PIA02531_modest.jpg",
+      "catalogUrl": "https://science.nasa.gov/jupiter/jupiter-moons/amalthea/",
+      "alt": "伽利略號拍攝的三顆木星內衛星，從左到右為木衛十四、木衛五與木衛十六"
     },
     "related": [
       {
@@ -2404,7 +2410,10 @@
     "orbitalTilt": 0,
     "modelColor": "#eacda6",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/PIA21436_modest.jpg",
+      "catalogUrl": "https://science.nasa.gov/saturn/moons/pan/",
+      "alt": "潘的觀測影像"
     },
     "related": [
       {
@@ -2468,7 +2477,10 @@
     "orbitalTilt": 0,
     "modelColor": "#ddc4a1",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/PIA21449.jpg",
+      "catalogUrl": "https://science.nasa.gov/saturn/moons/atlas/",
+      "alt": "阿特拉斯的觀測影像"
     },
     "related": [
       {
@@ -2533,7 +2545,10 @@
     "orbitalTilt": 0,
     "modelColor": "#d6d8da",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/PIA00041.jpg",
+      "catalogUrl": "https://science.nasa.gov/uranus/moons/ariel/",
+      "alt": "艾瑞爾的觀測影像"
     },
     "related": [
       {
@@ -2598,7 +2613,10 @@
     "orbitalTilt": 0.1,
     "modelColor": "#79747b",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/PIA00040_umbriel.jpg",
+      "catalogUrl": "https://science.nasa.gov/uranus/moons/umbriel/",
+      "alt": "烏姆柏里爾的觀測影像"
     },
     "related": [
       {
@@ -2662,7 +2680,10 @@
     "orbitalTilt": 0.1,
     "modelColor": "#a9978a",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Oberon_732.jpg",
+      "catalogUrl": "https://science.nasa.gov/uranus/moons/oberon/",
+      "alt": "奧伯龍的觀測影像"
     },
     "related": [
       {
@@ -2726,7 +2747,10 @@
     "orbitalTilt": 0,
     "modelColor": "#a48874",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/PIA02531_modest-1.jpg",
+      "catalogUrl": "https://science.nasa.gov/jupiter/jupiter-moons/metis/",
+      "alt": "伽利略號拍攝的三顆木星內衛星，從左到右為木衛十四、木衛五與木衛十六"
     },
     "related": [
       {
@@ -2794,7 +2818,10 @@
     "orbitalTilt": 0,
     "modelColor": "#b09982",
     "image": {
-      "credit": "本站繪製的立體形貌示意，顏色與地貌為模擬"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Adrastea.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Adrastea.jpg",
+      "credit": "NASA/Cornell University · Wikimedia Commons",
+      "alt": "阿德拉斯忒亞的觀測影像"
     },
     "related": [
       {

@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050915">
 <title>宇宙尺度探索｜從神話到星空</title>
-<link rel="stylesheet" href="css/cosmos.css?v=scale6">
-<script src="js/body-gl.js?v=scale6" defer></script>
-<script src="js/surfaces.js?v=scale6" defer></script>
-<script src="js/cosmos.js?v=scale6" defer></script>
+<link rel="stylesheet" href="css/cosmos.css?v=atlas7">
+<script src="js/body-gl.js?v=atlas7" defer></script>
+<script src="js/atlas.js?v=atlas7" defer></script>
+<script src="js/volumes.js?v=atlas7" defer></script>
+<script src="js/surfaces.js?v=atlas7" defer></script>
+<script src="js/cosmos.js?v=atlas7" defer></script>
 </head>
 <body>
 <main>
@@ -23,7 +25,7 @@
 </div>
 </header>
 <section class="readout">
-<div class="eyebrow">COSMIC SCALE EXPLORER　/　04</div>
+<div class="eyebrow">COSMIC SCALE EXPLORER　/　05</div>
 <h1 id="stage">宇宙尺度探索</h1>
 <div class="measure"><span></span><output id="ruler"></output></div>
 </section>
@@ -32,7 +34,8 @@
 <button id="family" hidden>衛星同框</button>
 <button id="clock" hidden>時間與光照</button>
 <button id="pause" hidden>暫停</button>
-<button id="topView" hidden>俯視</button><button id="edgeView" hidden>側視</button>
+<button id="triple" hidden>三星同框</button><button id="binary" hidden>雙星同框</button>
+<button id="observation" hidden>觀測面</button><button id="topView" hidden>俯視</button><button id="edgeView" hidden>側視</button>
 <button id="story" hidden>星座故事</button>
 </div>
 <div class="tools">
@@ -45,6 +48,7 @@
 <aside id="selection" hidden><button id="dismiss" aria-label="收起天體介紹">×</button>
 <div id="classify" class="eyebrow"></div><h2 id="name"></h2>
 
+<div id="inspect"><button id="compare">影像對照</button><button id="nearby">鄰近天體</button></div>
 <a id="more">閱讀圖鑑 ↗</a><details id="reading"><summary>詳細介紹</summary><div id="article"></div></details><p id="intro"></p></aside>
 <footer>
 <div class="transport">
@@ -58,6 +62,10 @@
 <div id="stops"></div>
 </div>
 </footer>
+<dialog id="photos"><div class="heading"><h2 id="photoName"></h2><button aria-label="關閉">×</button></div>
+<img id="photo" alt=""><p id="photoInfo"></p><p id="credit"></p><a id="source" rel="noopener noreferrer" target="_blank">開啟影像來源 ↗</a></dialog>
+<dialog id="neighbours"><div class="heading"><h2 id="relatedTitle"></h2><button aria-label="關閉">×</button></div>
+<p>點名稱前往天體，或按「同框」比較兩者。依模型中兩個中心的距離排序。雙星間距取代表值，星表距離有誤差。</p><div id="peers"></div></dialog>
 <dialog id="modeMenu"><div class="heading"><h2>探索模式</h2><button aria-label="關閉">×</button></div>
 <div class="modes">
 <button data-mode="normal"><b>一般探索</b><span>一路從太陽拉遠到可觀測宇宙</span></button>
@@ -93,15 +101,18 @@
 <p>左上角線段表示焦點平面的長度。1 天文單位（AU）約為日地平均距離。1 光年約為 63,241 AU。點選標記或搜尋可移動焦點，按「返回」逐步還原上一個視角，按太陽鍵回到起點。</p>
 <h3>切換模式與時間</h3>
 <p>星座模式以地球為觀測點，拖曳改變方向，用雙指調整視野，點亮星座後按「星座故事」。星座連線是辨認圖案的輔助線。這裡展示整個天球，未套用當地時間或地平線。星表與連線取自 <a href="media/sky-license.txt">D3-Celestial（Olaf Frohn）</a>。</p>
-<p>選取行星或衛星後按「時間與光照」，可以控制自轉、公轉和觀察方向。地表亮度依朝向太陽的角度改變。地球使用 NASA Earth Observatory 的 <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/">Blue Marble（2004 年 7 月）</a> 和 <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble（2016 年）</a>，月球使用 <a href="https://svs.gsfc.nasa.gov/4720/">NASA／GSFC／Arizona State University 月面色圖</a>。影像經縮小，不代表即時天氣與燈火。其他表面紋理、轉軸和初始朝向採教學示意。</p>
+<p>選取行星或衛星後按「時間與光照」，可以控制自轉、公轉和觀察方向。地表亮度依朝向太陽的角度改變。地球使用 NASA Earth Observatory 的 <a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/">Blue Marble（2004 年 7 月）</a> 和 <a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Black Marble（2016 年）</a>，月球使用 <a href="https://svs.gsfc.nasa.gov/4720/">NASA／GSFC／Arizona State University 月面色圖</a>。影像經縮小，不代表即時天氣與燈火。太陽和其餘七顆行星採用 <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> 的縮製紋理（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>），包含推估地貌與增色。其他轉軸、初始朝向和未觀測地貌採教學示意。</p>
+<p>部分衛星與冥王星採用 <a href="https://science.nasa.gov/photojournal/">NASA Photojournal</a> 地圖取樣。木衛一為附有經緯線的增色地圖，來源為 NASA/JPL/University of Arizona（PIA00585），土星衛星為 NASA/JPL-Caltech/Space Science Institute（PIA17214、14931、12561、11116、08413、14937），海衛一為 NASA/JPL-Caltech/Lunar & Planetary Institute（PIA18668），冥王星及冥衛一為 NASA/JHUAPL/SwRI（PIA19858、19866）。未成像區以近似材質補足。</p>
+<p>銀河系的俯視模型取自 NASA/JPL-Caltech/ESO/R. Hurt 的藝術示意圖。星雲、星團和銀河系以外的星系依照片的色彩與亮度建立立體點雲。按「觀測面」回到原圖角度，按「影像對照」查看來源。單張照片無法測出每一點的深度，側視厚度、方位及遮擋是推估，局部特寫也可能未涵蓋全貌。地圖尺標對應模型視野，請勿用它量測照片中的細節。馬頭星雲採用 <a href="https://www.eso.org/public/images/eso0202a/">ESO 影像</a>（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>），經縮製並轉成立體點雲。</p>
 <p>衛星採簡化圓軌道，主要半徑依 <a href="https://ssd.jpl.nasa.gov/sats/elem/">JPL 平均軌道根數</a>，海王星外部分衛星為近似值。日食示範單獨設定月球相位與軌道面，依遮蔽幾何估算陰影漸層。其他衛星的食象與反射光未逐一模擬。</p>
 <p>近看行星、衛星或小天體時，金色箭頭指向太陽在畫面上的投影。按下箭頭即可與太陽同框，再按「返回」回到近景。太陽在鏡頭後方時，向陽面正對你。太陽在天體後方時，可能被遮住。太陽小到難以辨認時，可用金色菱形找到它。</p>
 <p>按「衛星同框」看行星和附近的衛星，或選取一顆衛星後按「母星同框」。播放時間可看它們繞行，按「返回」可還原視角。遠離母星的衛星可能超出群體視野，請搜尋名稱單獨定位。</p>
 <p>球體按資料中的直徑繪製，不規則天體以平均直徑或長軸為基準。拉遠時，天體可能小於一個像素。點選菱形或搜尋名稱即可飛近。未收錄直徑的恆星只標位置。日冕、地貌、環的亮度與細部紋理為示意。</p>
 <p>阿羅科特採兩瓣近似模型。妊神星、部分衛星和小行星的軸比與起伏為形貌示意，欠缺自轉資料時以示意速度展示。球形天體旋轉時仍然保持圓形輪廓。</p>
+<p>對照影像經縮製。個別作者與影像頁面列在「影像對照」，原圖授權包括 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 與 <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>。縮製版沿用各原圖授權。</p>
 <h3>哪些位置有觀測依據？</h3>
 <p>八大行星用 <a target="_blank" rel="noopener" href="https://ssd.jpl.nasa.gov/planets/approx_pos.html">JPL 軌道根數</a>從 J2000 近似位置按公轉週期推進，地球取地月質心。軌道環與行星使用同一尺度。矮行星及小天體採 JPL 小天體資料庫的密切軌道根數，各自按資料曆元顯示，並非同一天的位置。小天體上的細節及星球表面為示意。</p>
-<p>恆星和深空天體依赤經、赤緯與概略距離定位，詳見各圖鑑。南門二 A、B 共用系統位置。星點配色、背景星場、小行星帶、古柏帶、內外歐特雲、銀河旋臂及星系的姿態與外形為示意。</p>
+<p>恆星和深空天體依赤經、赤緯與概略距離定位，詳見各圖鑑。南門二 A、B 取約 23 天文單位的代表間距，連同比鄰星保留三顆獨立的星體。由於距離懸殊，兩顆星可能落在同一像素，請按「雙星同框」放大。雙星方向及相位為示意，參考 <a href="https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html">NASA 雙星介紹</a>。星點配色、背景星場、小行星帶、古柏帶、內外歐特雲、銀河旋臂及星系的姿態與外形為示意。</p>
 <p>從本星系群往外，結構的形狀與中心多為概念定位，金色曲線表示匯流方向。宇宙網由程序生成，未逐一還原巡天星系。帶狀區的亮度和粒子大小經放大，內外歐特雲的形狀與分界為假說。最外圈表示<a href="structures.html#observable">可觀測宇宙</a>的共動尺度。</p>
 <p><a href="small-bodies.html">小天體與外圍</a>　<a href="stars.html">恆星</a>　<a href="nebulae.html">星雲</a>　<a href="clusters.html">星團</a>　<a href="galaxies.html">星系</a>　<a href="structures.html">宇宙結構</a></p>
 </dialog>

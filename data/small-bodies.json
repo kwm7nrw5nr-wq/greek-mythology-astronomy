@@ -38,7 +38,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Potw1749a_Pallas_crop.png",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Potw1749a_Pallas_crop.png",
+      "credit": "ESO/Vernazza et al. · CC BY 4.0 · Wikimedia Commons",
+      "alt": "智神星的觀測影像"
     },
     "elements": [
       2.769559010737709,
@@ -95,7 +98,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/3_Juno_VLT_%282021%29.png",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:3_Juno_VLT_%282021%29.png",
+      "credit": "VSO Very Large Telescope SPHERE/ZIMPOL team · CC BY-SA 4.0 · Wikimedia Commons",
+      "alt": "婚神星的觀測影像"
     },
     "elements": [
       2.670989527103278,
@@ -157,7 +163,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "credit": "NASA／JPL-Caltech／UCLA／MPS／DLR／IDA",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/4_vesta_main.jpg",
+      "catalogUrl": "https://science.nasa.gov/solar-system/asteroids/4-vesta/",
+      "alt": "灶神星的觀測影像"
     },
     "elements": [
       2.361365965127599,
@@ -214,7 +223,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/SPHERE_image_of_Hygiea.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:SPHERE_image_of_Hygiea.jpg",
+      "credit": "ESO/P. Vernazza et al./MISTRAL (ONERA/CNRS) · CC BY 4.0 · Wikimedia Commons",
+      "alt": "健神星的觀測影像"
     },
     "elements": [
       3.150974033963701,
@@ -276,7 +288,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "credit": "NASA／JPL-Caltech／ASU（藝術想像圖）",
+      "src": "https://science.nasa.gov/wp-content/uploads/2023/08/psyche-asteroid-illustration-pia24472.jpg",
+      "catalogUrl": "https://science.nasa.gov/solar-system/asteroids/16-psyche/",
+      "alt": "靈神星的藝術想像圖"
     },
     "elements": [
       2.925720466462538,
@@ -333,7 +348,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rosetta_triumphs_at_asteroid_Lutetia.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_triumphs_at_asteroid_Lutetia.jpg",
+      "credit": "ESA 2010 MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA · CC BY-SA 2.0 · Wikimedia Commons",
+      "alt": "司琴星的觀測影像"
     },
     "elements": [
       2.434430742712361,
@@ -390,7 +408,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Kalliope_VLT.png",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Kalliope_VLT.png",
+      "credit": "ESO/Vernazza et al./MISTRAL (ONERA/CNRS) · CC BY 4.0 · Wikimedia Commons",
+      "alt": "司賦星的觀測影像"
     },
     "elements": [
       2.909165783133826,
@@ -447,7 +468,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/31_Euphrosyne_VLT_%282021%29%2C_deconvolved.pdf/page1-120px-31_Euphrosyne_VLT_%282021%29%2C_deconvolved.pdf.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:31_Euphrosyne_VLT_%282021%29%2C_deconvolved.pdf",
+      "credit": "VSO Very Large Telescope SPHERE/ZIMPOL team · CC BY-SA 4.0 · Wikimedia Commons",
+      "alt": "麗神星的觀測影像"
     },
     "elements": [
       3.161898681996629,
@@ -504,7 +528,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/52_Europa_VLT_%282021%29%2C_deconvolved.pdf/page1-120px-52_Europa_VLT_%282021%29%2C_deconvolved.pdf.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:52_Europa_VLT_%282021%29%2C_deconvolved.pdf",
+      "credit": "VSO Very Large Telescope SPHERE/ZIMPOL team · CC BY-SA 4.0 · Wikimedia Commons",
+      "alt": "歐羅巴小行星的觀測影像"
     },
     "elements": [
       3.094135859941014,
@@ -561,7 +588,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/87_Sylvia_VLT_%282021%29%2C_deconvolved.pdf/page1-120px-87_Sylvia_VLT_%282021%29%2C_deconvolved.pdf.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:87_Sylvia_VLT_%282021%29%2C_deconvolved.pdf",
+      "credit": "VSO Very Large Telescope SPHERE/ZIMPOL team · CC BY-SA 4.0 · Wikimedia Commons",
+      "alt": "林神星的觀測影像"
     },
     "elements": [
       3.490930821312107,
@@ -623,7 +653,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Ida_Dactyl_main.jpg",
+      "catalogUrl": "https://science.nasa.gov/solar-system/asteroids/243-ida/",
+      "alt": "艾達的觀測影像"
     },
     "elements": [
       2.863348031699649,
@@ -680,7 +713,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Mathilde1_main.jpg",
+      "catalogUrl": "https://science.nasa.gov/solar-system/asteroids/253-mathilde/",
+      "alt": "瑪蒂爾德的觀測影像"
     },
     "elements": [
       2.646901224932316,
@@ -742,7 +778,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "credit": "NASA／JPL",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/07/Eros_main.jpg",
+      "catalogUrl": "https://science.nasa.gov/solar-system/asteroids/433-eros/",
+      "alt": "愛神星的觀測影像"
     },
     "elements": [
       1.458243716760167,
@@ -804,7 +843,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/951_Gaspra.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:951_Gaspra.jpg",
+      "credit": "NASA · Wikimedia Commons",
+      "alt": "加斯普拉的觀測影像"
     },
     "elements": [
       2.209978353670737,
@@ -861,7 +903,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Icarus_Goldstone_radar_Jun17.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Icarus_Goldstone_radar_Jun17.jpg",
+      "credit": "NASA/JPL-Caltech/GSSR（雷達影像） · Wikimedia Commons",
+      "alt": "伊卡洛斯的觀測影像"
     },
     "elements": [
       1.077994212576463,
@@ -923,7 +968,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/2060_Chiron.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:2060_Chiron.jpg",
+      "credit": "HST/Karen Meech · Wikimedia Commons",
+      "alt": "凱龍的觀測影像"
     },
     "elements": [
       13.68426760850124,
@@ -985,7 +1033,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/10199_Chariklo_Hubble.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:10199_Chariklo_Hubble.jpg",
+      "credit": "HST/Bruno Sicardy · Wikimedia Commons",
+      "alt": "女凱龍星的觀測影像"
     },
     "elements": [
       15.73437332078415,
@@ -1042,7 +1093,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/20000-varuna_hst.jpg",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:20000-varuna_hst.jpg",
+      "credit": "HST/Michael E. Brown · Wikimedia Commons",
+      "alt": "伐樓那的觀測影像"
     },
     "elements": [
       43.2000227503935,
@@ -1109,7 +1163,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Reworked_composite_image_of_Arrokoth.png",
+      "catalogUrl": "https://commons.wikimedia.org/wiki/File:Reworked_composite_image_of_Arrokoth.png",
+      "credit": "NASA/JHUAPL/SwRI/Roman Tkachenko · Wikimedia Commons",
+      "alt": "阿羅科特的觀測影像"
     },
     "elements": [
       44.05257835991367,
@@ -1178,7 +1235,10 @@
       }
     ],
     "image": {
-      "credit": "本站繪製的形態示意，非實拍"
+      "credit": "NASA／Goddard／University of Arizona",
+      "src": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/5264/Asteroid_Bennu-1.jpeg",
+      "catalogUrl": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/",
+      "alt": "貝努的觀測影像"
     },
     "elements": [
       1.126391025894812,
