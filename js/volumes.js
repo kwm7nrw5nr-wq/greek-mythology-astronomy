@@ -1,4 +1,4 @@
-// V07. One deterministic object-space distribution per catalogue entry.
+// V07.1. One deterministic object-space distribution per catalogue entry.
 // Camera distance only changes the projected scale. The measured quantities
 // are image colours and sky-plane positions, not line-of-sight distances.
 function createVolumes(objects,refresh){
@@ -284,9 +284,13 @@ function createVolumes(objects,refresh){
   // Smooth over a larger area where the projected line of sight runs
   // along the reference plane. Interpolate radii to avoid angular steps.
   const side=hypot(a[2],a[5]);
-  const radius=cluster?2.8:width/448*(.25+(galaxy?2.35:3.15)*side);
+  // Depth jitter spans several screen pixels even at small tilts.
+  // Grow the gas footprint with projected depth and keep stars separate.
+  const gas=!cluster&&!galaxy;
+  const spread=gas?1-exp(-side*17):0;
+  const radius=cluster?2.8:width/448*(.25+(galaxy?2.35*side:spread*(1.91+1.52*side)));
   const attenuation=cluster||galaxy?3.3:3.3-1.36*side*side;
-  const mix=cluster?1:smooth(side*1.7);
+  const mix=cluster?1:gas?spread:smooth(side*1.7);
   if(c.width!==n){c.width=c.height=n;m.frame=context.createImageData(n,n)}
   const out=m.frame.data;
   blur(grid,temp,n,radius);blur(temp,grid,n,radius);
