@@ -178,10 +178,7 @@ function particles(){
   if((mode==='solar'&&width>2)||(mode==='web'&&width<1000)||(!fine&&blend==='dust'))continue;
   ctx.globalCompositeOperation=blend==='dust'?'source-over':'lighter';
   const density=clamp(S/800,.47,1);
-  const aspect=selected?.normal&&selected.pos===mid?abs(dot(axisZ,selected.normal)):1;
-  const opacity=blend==='dust'?(.085+.76*aspect):(.14+.86*smooth(aspect*3));
-  const fade=rendered.find(item=>item.o.pos===mid)?.alpha||0;
-  const a=(1-fade)*opacity*smooth((zoom-lo)/.68)*smooth((hi-zoom)/.75)*clamp(2.2*width/span,.15,1);
+  const a=smooth((zoom-lo)/.68)*smooth((hi-zoom)/.75)*clamp(2.2*width/span,.15,1);
   if(!a||hypot(...mid.map((x,i)=>x-center[i]))>width+4.5*span)continue;
   for(let j=0;j<pts.length;j+=fine?1:3){
    const [p,img,r,alpha]=pts[j];
@@ -205,136 +202,11 @@ for(const [r1,r2,n,thick,color] of [[2.1,3.4,3200,.13,'#ffc47a'],[30,50,4450,.18
 }
 const oort=field(origin,1.6,.13,25);
 for(let i=0;i<7900;i++)oort(sphere(.316+1.265*rand()**1.45),'#80caff',1.8+rand()*2.6,.51+rand()*.48);
-// World-space stellar discs. Major arms start at opposite ends of the bar.
-// The Milky Way's x-axis points toward the Sun projected into the Galactic plane.
-for(const o of objects.filter(o=>o.key==='galaxies')){
- const id=o.id,r=(o.spanLy||galaxySizes[id])/2,isMW=o===mw;
- const normal=isMW?equatorial([192.86,27.128,1]):unit([noise(),noise(),.36+rand()]);
- const side=isMW?unit(cross(normal,cross(normal,o.pos))):unit(cross(normal,[0,0,1]));
- const up=cross(normal,side),dusty=['m104','c23','c77','m108','c83','m31'].includes(id);
- o.normal=normal;o.side=side;
- o.edge=unit(cross(normal,cross([0,0,1],normal)));
- if(isMW){
-  // The reference is an artist's overhead view. Keep its disc in the
-  // Galactic plane, rather than orienting it toward the Solar System.
-  o.view=1.55e5;o.reference=normal;o.basis=[side,up,normal]
- }
- const at=(a,b,h)=>add(add(mul(side,r*a),mul(up,r*b)),mul(normal,r*h));
- const draw=field(o.pos,r*1.45,r*.05,r*36);
- const mist=field(o.pos,r*1.4,r*.13,r*16,'dust');
- const elliptical=o.physical.kind.includes('橢圓')||id==='m86',bar=isMW||o.physical.kind.includes('棒');
- const irregular=['lmc','smc'].includes(id),wide=isMW||['m51','m104','m31','c77'].includes(id);
- const arms=id==='m63'?9:['m101','m33','m99','c12'].includes(id)?3:2;
- const twist=isMW?3.86:id==='m51'?3.35:3.1+rand()*2.9;
- const angle=isMW?.47:.24+rand(),barEnd=bar?.293:.135;
- const number=isMW?26500:wide?9200:3200;
- for(let i=0;i<number;i++){
-  let t=rand(),az=TAU*rand(),p,color='#ffd2a2',size=.8+rand()*2.4,alpha=.43+rand()*.47;
-  const branch=rand();
-  if(elliptical||branch<(id==='m104'?.43:.135)){
-   const b=(elliptical?1:isMW?.32:.235)*t**1.43,[x,y,z]=sphere(b);
-   p=at(x,y*(elliptical?.82:.74),z*(elliptical?.73:isMW?.69:.6));
-   if(i%8===0)color='#fff3ce';else if(isMW)color='#ffae62'
-  }else if(irregular){
-   const a=i%5,clump=sin(a*5.7)*.45;
-   p=at(noise()*.67+clump,noise()*.45+.14*cos(a*7),noise()*.19);
-   color=i%6?'#91c8ff':'#ff8db5'
-  }else if(bar&&branch<.325){
-   const b=(2*t-1)*.325,h=noise()*(.091-.15*abs(b));
-   p=at(cos(angle)*b-sin(angle)*h,sin(angle)*b+cos(angle)*h,noise()*.054);
-   color=i%3?'#ffbb75':'#ffe6ad'
-  }else if(id==='m51'&&i%7===1){
-   p=add(at(.89,.38,.07),sphere(t**1.4*r*.221))
-  }else if(id==='m82'&&i%3===1){
-   p=at(noise()*.43,noise()*.29,(i%2?1:-1)*t);color='#ff5863'
-  }else if(branch>.96){
-   p=sphere((.17+t)*r);size=1.3;color='#fff0c7'
-  }else if(branch>.765||id==='m104'||id==='m82'){
-   const b=id==='m104'?.28+rand()*.7:sqrt(rand())*.96;
-   p=at(b*cos(az),b*sin(az),noise()*.036);
-   color=t>.4?'#899fcf':'#fed39e';alpha*=.63
-  }else{
-   const j=i%arms,minor=isMW&&i%5===0;
-   let b=barEnd+(1-barEnd)*t;
-   if(['m94','m95'].includes(id)&&i%3===1)b=.52+noise()*.043;
-   const a=angle+j*TAU/arms+Math.log(b/barEnd)*twist+(minor?PI*.48:0)+sin(18*b+j)*.08;
-   const w=(.051+.085*t)*noise(),h=noise()*.023+sin(2*a)*t**4*.042;
-   p=at((b+w)*cos(a),(b+w)*sin(a),h);
-   const knot=sin(47*b+j*7)+cos(73*b)+sin(129*b+j);
-   alpha*=(minor?.55:.68+.21*knot)*(1-.58*t**4);
-   color=i%12===0?'#fc84ac':i%5===0?'#f9ebd4':i%3?'#8eafff':'#bce4ff';
-   if(i%9===0){size=8+rand()*21;alpha*=.21}
-   if(i%3===0)mist(at((b+w*.65-.047)*cos(a),(b+w*.65-.047)*sin(a),h*.5),'#261420',3+rand()*9,.24)
-  }
-  if(i%43===0){size*=3;alpha*=.7}
-  draw(p,color,size,isMW?alpha*(branch<.325?.34:.74):alpha)
- }
- if(isMW){
-  const oldSeed=seed;
-  for(let i=0;i<2350;i++){
-   const [x,y,z]=sphere(.265*sqrt(rand()));
-   draw(at(1.24*x,y,.65*z),'#ffb572',rand()*5+4,.091)
-  }
-  seed=oldSeed;
-  for(let i=0;i<4900;i++){
-   const a=rand()*TAU,b=rand()**.65;
-   draw(at(b*cos(a),b*sin(a),noise()*.046),b<.37?'#ffd599':'#90aeed',8+rand()*18,.053*(1-b**3))
-  }
-  for(let i=0;i<980;i++){
-   const a=(rand()-.5)*.78,b=.52+a*.13+noise()*.032;
-   draw(at(b*cos(a),b*sin(a),noise()*.014),'#c0dbff',1.6+rand()*3,.19)
-  }
- }
- if(dusty)for(let i=0;i<2600;i++){
-  const a=TAU*rand(),b=(id==='m31'?(i%2?.51:.71):.69)+noise()*.24;
-  mist(at(b*cos(a),b*sin(a),noise()*.032),'#1c0d13',5+rand()*9,.74)
- }
- if(id==='c77')for(let i=0;i<720;i++){
-  const t=rand();draw(at(noise()*.046,noise()*.045,t*(i%2?1:-1)),'#80caff',rand()*4,.55)
- }
-}
-for(const o of objects.filter(o=>['clusters','nebulae'].includes(o.key))){
- const cloud=o.key==='nebulae',id=o.id,r=o.spanLy?o.spanLy/2:o.view*.2,draw=field(o.pos,2*r,r*.15,r*35);
- const loose=o.physical.kind.includes('疏散'),count=cloud?2300:loose?310:id==='c80'?6500:1950;
- const concentration=['m15','m30','m80','m75'].includes(id)?2.25:['m55','m71','m107'].includes(id)?.75:1.3;
- const dark=field(o.pos,2*r,r*.15,r*30,'dust');
- const phase=rand()*TAU;
- for(let i=0;i<count;i++){
-  const a=rand()*TAU,t=rand();let p=sphere(t**(loose?.51:concentration)),color=i%4?'#b3dbff':'#ffe6ad';
-  if(['c80','m19'].includes(id))p[2]*=.69;
-  let size=rand()*(loose?7:4)+1,alpha=.81;
-  if(cloud){
-   size=rand()*20+5;alpha=.19;
-   const b=.77+noise()*.14;
-   color=i%4?'#ff6a96':'#88a6ff';
-   if(['m57','helix','cat','c2','c15','c22'].includes(id)){
-    const w=id==='cat'?.3+.16*(i%5)+noise()*.04:i%3?b:.51+.07*noise();
-    p=[w*cos(a),w*sin(a)*(id==='cat'?.67:.93),noise()*.27+.13*cos(2*a)];
-    color=id==='c22'?'#5aafff':w>.72?'#ff7857':'#4fe2e6'
-   }else if(['butterfly','m27','m76'].includes(id)){
-    const d=id==='butterfly'?.72:.49;
-    p=[(i%2?1:-1)*t,d*b*t*sin(a),b*t*cos(a)*.62];color=t<.48?'#91f8fc':'#ff8555'
-   }else if(id==='veil'||id==='c33'){
-    p=[(id==='veil'?1:-1)*(.31*sin(t*5)+noise()*.033),t*2-1,.35*sin(t*8)+.09*(i%4)];color=i%2?'#ff6d57':'#6dfaff'
-   }else if(id==='c11'){
-    p=sphere(.76+noise()*.06);color=i%4?'#67d2fa':'#fe7b49'
-   }else if(id==='m1'){
-    p=sphere(.44+rand()*.48);p[2]*=.69;color=i%5?'#ff804d':'#7cdbff'
-   }else{
-    const angle=phase+TAU*(i%(id==='tarantula'?13:6))/(id==='tarantula'?13:6)+sin(t*6)*.32;
-    p=[cos(angle)*t+noise()*.27,sin(angle)*t+noise()*.25,noise()*.52];
-    if(id==='c4'||id==='m20'&&p[0]<-.1)color='#609cff';
-    if(id==='carina')color=t>.58?'#ff9c49':'#66d2ee';
-    if(id==='m42')color=t<.32?'#72e5ed':i%4?'#ff6d81':'#ab6dff';
-    if(i%4===0){
-     if(id==='m16')dark(mul([.27*(i%3-1)+noise()*.095,.2+t*.62,.16-t],r),'#16102c',17,.72);
-     else if(id==='horsehead')dark(mul([.32*sin(t*7),noise()*.28,.88*t-.5],r),'#110a1b',28,.97);
-     else if(id==='m20')dark(mul([t*cos(i%3*2.094),t*sin(i%3*2.094),noise()*.08],r),'#100921',12,.78)
-    }
-   }
-  }
-  draw(mul(p,r),color,size,alpha)
- }
+// The Galactic plane is fixed in world space. Its orientation and
+// morphology are shared by object selection, free exploration and the tour.
+{
+ const n=equatorial([192.86,27.128,1]),u=unit(cross(n,cross(n,mw.pos)));
+ mw.view=1.55e5;mw.reference=mw.normal=n;mw.side=u;mw.edge=unit(cross(n,cross([0,0,1],n)));mw.basis=[u,cross(n,u),n]
 }
 for(const o of objects.filter(o=>o.model)){
  const r=o.view*.39,dot=field(o.pos,r*1.5,r*.2,r*22),form=o.model.form;
@@ -644,8 +516,9 @@ function markers(){
  points=points.filter(([x,y,o,r,,depth])=>!globes.some(([u,v,body,R,,z])=>
   body!==o&&R>r&&hypot(u-x,v-y)+r<R*.9&&z>depth));
  for(const [x,y,o,r,a,d,mark] of points){
-  ctx.globalAlpha=a;
-  if(!(partner()&&(o===selected||o===partner()))&&((o===mw&&selected===mw&&abs(zoom-log10(o.view))<.6)||rendered.some(v=>v.o===o&&v.alpha>.45))){
+  const volume=rendered.find(v=>v.o===o);
+  ctx.globalAlpha=a*(partner()?1:1-(volume?.alpha||0));
+  if(!(partner()&&(o===selected||o===partner()))&&volume?.alpha>=1){
    hits.unshift([x-12,y-12,24,24,o]);continue
   }
   if(o.region||o.key==='structures'){
@@ -686,7 +559,7 @@ function markers(){
  }
  for(const [x,y,o,r,a,d,mark] of points){
   if(stacked&&(o===pair.A||o===pair.B))continue;
-  if(!(partner()&&(o===selected||o===partner()))&&((o===mw&&selected===mw&&abs(zoom-log10(o.view))<.6)||rendered.some(v=>v.o===o&&v.alpha>.45)))continue;
+  if(!(partner()&&(o===selected||o===partner()))&&rendered.some(v=>v.o===o&&v.alpha>.45))continue;
 
   if(a<.28||r<.15&&mark<.28||r>S*.48||(!(o.system&&o.system===selected?.system)&&seen.some(([u,v])=>hypot(u-x,v-y)<5)))continue;
   seen.push([x,y]);placeLabel(o,x,y,r,a)
@@ -712,7 +585,7 @@ function scene(){
  if(flowAlpha&&mode!=='solar'){ctx.globalAlpha=flowAlpha;for(const line of streams)path(line,'#efba6547',.85);ctx.globalAlpha=1}
  rendered=mode==='solar'?[]:volumes.prepare(selected,project,span,$('quality').value==='fine',inMode);
  particles();
- for(const item of rendered)volumes.draw(ctx,item,[axisX,axisY,axisZ],S,pointers.size||touring||flight||goal!==zoom);
+ for(const item of rendered)volumes.draw(ctx,item,[axisX,axisY,axisZ],dragging);
  if(zoom>10.4){
   ctx.globalAlpha=smooth((zoom-10.4)/.62);
   const r=4.65e10*scale/sqrt(1-(.48*4.65e10/span)**2);
@@ -868,7 +741,7 @@ $('compare').onclick=async()=>{
  img.removeAttribute('src');img.alt=ref.alt||o.name;
  $('credit').textContent=ref.credit||'';
  $('source').href=ref.catalogUrl||ref.src;
- $('photoInfo').textContent=o===mw?'我們位於銀河系內。這是俯視銀河系的藝術示意圖，模型依圖中的棒狀核心和旋臂取樣。':o.reference?'從這張影像取樣。旋轉後看見的厚度為推估，照片可能只呈現局部。':o.key==='stars'?'恆星外觀依光譜示意。參考影像可能呈現整個天區或藝術想像。':'參考圖與模型的視角、色彩及光照可能不同，未觀測區域採示意。';
+ $('photoInfo').textContent=o===mw?'我們位於銀河系內。這是俯視銀河系的藝術示意圖，模型依圖中的棒狀核心和旋臂取樣。':o.reference?'由這張影像取樣，旋轉與縮放共用一套結構。前後距離是推估值，照片可能只呈現局部。':o.key==='stars'?'恆星外觀依光譜示意。參考影像可能呈現整個天區或藝術想像。':'參考圖與模型的視角、色彩及光照可能不同，未觀測區域採示意。';
  show('photos');
  try{
   if(!atlasIndex[o.id])throw Error();
@@ -970,7 +843,7 @@ function results(){
 $('search').onclick=()=>{query.value='';results();show('finder');query.focus()};
 query.oninput=results;query.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();$('results').querySelector('button')?.click()}};
 const pointers=new Map();
-let travel=0,pinch=0;
+let travel=0,pinch=0,dragging=false;
 const gap=()=>{const [a,b]=pointers.values();return hypot(a[0]-b[0],a[1]-b[1])};
 function hit(x,y){
  // Labels are explicit targets. Resolve overlapping touch padding by proximity.
@@ -986,7 +859,7 @@ function hit(x,y){
 sky.onpointerdown=e=>{
  const paused=touring;stop();goal=zoom;sky.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);
  if(pointers.size===1)travel=paused?6:0;
- if(pointers.size===2){pinch=gap();travel=100}
+ if(pointers.size===2){dragging=false;pinch=gap();travel=100}
 };
 sky.onpointermove=e=>{
  const p=pointers.get(e.pointerId);
@@ -997,18 +870,18 @@ sky.onpointermove=e=>{
   const g=gap();if(g>2&&pinch>2){if(mode==='sky')fov=clamp(fov*pinch/g,6,165);else zoom=goal=clamp(zoom+log10(pinch/g),floor,high)}pinch=g
  }else if(mode==='sky'){
   az+=dx*fov*D/S;alt=clamp(alt+dy*fov*D/S,-PI/2,PI/2)
- }else if(pointers.size===1){yaw+=dx*.006;pitch=clamp(pitch+dy*.006,-1.565,1.565)}
+ }else if(pointers.size===1){dragging=true;yaw+=dx*.006;pitch=clamp(pitch+dy*.006,-1.565,1.565)}
  request()
 };
 sky.onpointerup=e=>{
- pointers.delete(e.pointerId);request();
+ pointers.delete(e.pointerId);dragging=false;request();
  if(travel<6&&mode==='sky'){
   const h=skyHits.find(([x,y,r])=>hypot(x-e.clientX,y-e.clientY)<r);
   if(h)pickPattern(h[3]);else clearCard();return
  }
  if(travel<6){const o=hit(e.clientX,e.clientY);if(o)select(o);else clearCard()}
 };
-sky.onlostpointercapture=sky.onpointercancel=e=>pointers.delete(e.pointerId);
+sky.onlostpointercapture=sky.onpointercancel=e=>{if(pointers.delete(e.pointerId)){dragging=false;request()}};
 sky.addEventListener('wheel',e=>{e.preventDefault();zoomBy(clamp(e.deltaY*(e.ctrlKey?.012:e.deltaMode?.036:.00165),-.5,.5))},{passive:false});
 addEventListener('keydown',e=>{
  if(document.querySelector('dialog[open]')||e.target===range||e.metaKey||e.ctrlKey)return;
@@ -1078,7 +951,7 @@ function orient(o){
   faceToward(unit(add(n,add(mul(right,.119),mul(down,-.106)))));return
  }
  if(o.normal){
-  const tilt=['m104','m82','c23','m108','c83'].includes(o.id)?.12:o.id==='m31'?.32:o.id==='c77'?.21:2.85;
+  const tilt=2.85;
   faceToward(unit(add(mul(o.normal,tilt),o.edge)))
  }
  if(o.orbit||o.parent){

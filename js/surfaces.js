@@ -52,18 +52,18 @@ function createSurfaces(refresh){
    remember(key,{w,h,p:pixels});refresh()
   }).catch(()=>failed.add(key)).finally(()=>loading.delete(key))
  }
- function material(o,preview){
+ function material(o,loadMap){
   const id=o.id;
   const isStar=o.key==='stars';
   if(id==='earth'){load('day');load('night')}
   if(id==='moon')load('moon');
   if(maps.has('map/'+id))return maps.get('map/'+id);
-  if(!preview)mapped(id);
-  const key=preview?id+'-preview':id;
+  if(loadMap)mapped(id);
+  const key=id;
   if(maps.has(id))return maps.get(id);
-  if(maps.has(key))return maps.get(key);
+
   // Body-fixed longitude and latitude textures. No lighting is baked into the material.
-  const w=preview?128:768,h=w/2,c=document.createElement('canvas');c.width=w;c.height=h;
+  const w=768,h=w/2,c=document.createElement('canvas');c.width=w;c.height=h;
   const b=c.getContext('2d'),buf=b.createImageData(w,h),p=buf.data;
   let seed=Array.from(id).reduce((s,k)=>(s*31+k.charCodeAt(0))>>>0,7);
   const random=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296);
@@ -103,7 +103,7 @@ function createSurfaces(refresh){
    else if(id==='earth'){r=26;a=79;l=144}
    p[k]=r*v;p[k+1]=a*v;p[k+2]=l*v;p[k+3]=255
   }
-  if(preview)return remember(key,{w,h,p});
+
   b.putImageData(buf,0,0);
   if(id==='sun'){
    // Active regions are attached to solar longitude and rotate with the photosphere.
@@ -281,7 +281,7 @@ function createSurfaces(refresh){
   const U=norm(cross([0,1,0],pole)),V=cross(pole,U);
   const cam=v=>[dot(X,v),dot(Y,v),dot(Z,v)];
   const [lx,ly,lz]=cam(light),[ax,ay,az]=cam(pole),[ux,uy,uz]=cam(U),[vx,vy,vz]=cam(V);
-  const tex=material(o,r<25),map=(id==='earth'?maps.get('day'):id==='moon'?maps.get('moon'):null)||tex;
+  const tex=material(o,r>=3),map=(id==='earth'?maps.get('day'):id==='moon'?maps.get('moon'):null)||tex;
   const mesh=buildShape(o,fine);
   const night=id==='earth'&&maps.get('night'),size=min(fine?560:192,max(36,Math.ceil((mesh?2*mesh.extent:2)*r*(fine?1.25:.82))));
   const atmos=id==='earth'||id==='titan'||id==='venus';
